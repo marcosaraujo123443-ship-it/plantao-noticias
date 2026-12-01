@@ -1,6 +1,6 @@
 {
  "data": "2026-12-01",
- "atualizado": "2026-12-01T04:01:14-0300",
+ "atualizado": "2026-12-01T07:03:36-0300",
  "itens": [
   {
    "hora": "09:07",
@@ -65,5 +65,7 @@
   ],
   "copom": []
  },
- "erros": []
+ "erros": [
+  "copom: <HTTPError 304: 'Not Modified'>"
+ ]
 }
