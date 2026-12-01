@@ -1,29 +1,29 @@
 {
- "atualizado_utc": "2026-11-30T04:30:38Z",
+ "atualizado_utc": "2026-12-01T01:34:43Z",
  "itens": {
   "caged": {
    "id": "caged",
    "tag": "Brasil · Trabalho",
    "titulo": "Empregos com carteira",
    "sub": "Saldo do mês · Novo Caged",
-   "ref": "2026-09",
-   "ref_txt": "setembro de 2026",
-   "valor": "+121 mil",
+   "ref": "2026-10",
+   "ref_txt": "outubro de 2026",
+   "valor": "+3,3 mil",
    "cor": "bom",
    "selo": [
-    "▼ ABAIXO DE SET/25",
+    "▼ ABAIXO DE OUT/25",
     "ruim"
    ],
-   "frase": "vagas criadas em setembro de 2026: contratações menos demissões. Em set/25, o saldo foi de +215 mil.",
+   "frase": "vagas criadas em outubro de 2026: contratações menos demissões. Em out/25, o saldo foi de +92 mil.",
    "apoio": [
     [
      "No ano",
-     "+1.249 mil",
+     "+1.264 mil",
      "saldo desde janeiro de 2026"
     ],
     [
      "Em 12 meses",
-     "+787 mil",
+     "+708 mil",
      "vagas com carteira"
     ],
     [
@@ -35,20 +35,16 @@
    "graf_tit": "Saldo mês a mês · mil vagas",
    "graf": [
     [
-     "out/25",
-     93
-    ],
-    [
      "nov/25",
      81
     ],
     [
      "dez/25",
-     -636
+     -637
     ],
     [
      "jan/26",
-     118
+     117
     ],
     [
      "fev/26",
@@ -60,27 +56,31 @@
     ],
     [
      "abr/26",
-     79
+     80
     ],
     [
      "mai/26",
-     81
+     82
     ],
     [
      "jun/26",
-     136
+     138
     ],
     [
      "jul/26",
-     56
+     58
     ],
     [
      "ago/26",
-     161
+     166
     ],
     [
      "set/26",
-     121
+     124
+    ],
+    [
+     "out/26",
+     3
     ]
    ],
    "graf_fmt": "num0",
@@ -529,15 +529,15 @@
    "tag": "Brasil · Expectativas",
    "titulo": "Boletim Focus",
    "sub": "Mercado espera inflação de 2026 de",
-   "ref": "2026-11-13",
-   "ref_txt": "divulgado em 16/11",
-   "valor": "5,11%",
-   "cor": "bom",
+   "ref": "2026-11-27",
+   "ref_txt": "divulgado em 30/11",
+   "valor": "5,17%",
+   "cor": "ruim",
    "selo": [
-    "▼ CAI NA SEMANA",
-    "bom"
+    "▲ SOBE NA SEMANA",
+    "ruim"
    ],
-   "frase": "para o IPCA de 2026, ante 5,22% na semana anterior. A meta de inflação é de 3%, com tolerância até 4,5%.",
+   "frase": "para o IPCA de 2026, ante 5,11% na semana anterior. A meta de inflação é de 3%, com tolerância até 4,5%.",
    "apoio": [
     [
      "Selic no fim do ano",
@@ -546,21 +546,17 @@
     ],
     [
      "PIB",
-     "+1,72%",
+     "+1,70%",
      "crescimento em 2026"
     ],
     [
      "Dólar no fim do ano",
-     "R$ 5,40",
+     "R$ 5,60",
      "mediana"
     ]
    ],
    "graf_tit": "IPCA 2026 esperado nas últimas semanas · %",
    "graf": [
-    [
-     "09/10",
-     5.2245
-    ],
     [
      "16/10",
      5.219
@@ -580,6 +576,10 @@
     [
      "13/11",
      5.1082
+    ],
+    [
+     "27/11",
+     5.1715
     ]
    ],
    "graf_fmt": "num2",
@@ -1318,9 +1318,9 @@
    "tag": "EUA · Mercado",
    "titulo": "Juro de 10 anos dos EUA",
    "sub": "Rendimento do título do Tesouro americano",
-   "ref": "2026-11-25",
-   "ref_txt": "25/11/2026",
-   "valor": "4,85%",
+   "ref": "2026-11-27",
+   "ref_txt": "27/11/2026",
+   "valor": "4,94%",
    "cor": "neutro",
    "selo": [
     "▼ CAI",
@@ -1330,7 +1330,7 @@
    "apoio": [
     [
      "Anterior",
-     "5,00%",
+     "5,05%",
      "há 1 mês"
     ],
     [
@@ -1392,7 +1392,7 @@
     ],
     [
      "nov/26",
-     4.85
+     4.94
     ]
    ],
    "graf_fmt": "num1",
