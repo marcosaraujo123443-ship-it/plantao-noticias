@@ -1,6 +1,6 @@
 {
  "data": "2026-12-02",
- "atualizado": "2026-12-02T12:02:57-0300",
+ "atualizado": "2026-12-02T13:01:53-0300",
  "itens": [
   {
    "hora": "09:10",
@@ -25,21 +25,21 @@
    "estado": ""
   },
   {
-   "hora": "10:00",
-   "tipo": "politica",
-   "rotulo": "Câmara",
-   "titulo": "Sessão Não Deliberativa Solene no Plenário",
-   "detalhe": [],
-   "link": "https://www.camara.leg.br/agenda",
-   "estado": "Convocada"
-  },
-  {
    "hora": "10:30",
    "tipo": "politica",
    "rotulo": "Senado",
    "titulo": "Sessão especial no Plenário",
    "detalhe": [],
    "link": "https://www25.senado.leg.br/web/atividade/plenario",
+   "estado": "Encerrada"
+  },
+  {
+   "hora": "11:10",
+   "tipo": "politica",
+   "rotulo": "Câmara",
+   "titulo": "Sessão Não Deliberativa Solene no Plenário",
+   "detalhe": [],
+   "link": "https://www.camara.leg.br/agenda",
    "estado": "Encerrada"
   },
   {
@@ -179,13 +179,13 @@
  "fontes": {
   "camara": [
    {
-    "hora": "10:00",
+    "hora": "11:10",
     "tipo": "politica",
     "rotulo": "Câmara",
     "titulo": "Sessão Não Deliberativa Solene no Plenário",
     "detalhe": [],
     "link": "https://www.camara.leg.br/agenda",
-    "estado": "Convocada"
+    "estado": "Encerrada"
    },
    {
     "hora": "13:55",
