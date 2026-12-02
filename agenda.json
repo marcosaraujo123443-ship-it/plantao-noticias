@@ -1,6 +1,6 @@
 {
  "data": "2026-12-02",
- "atualizado": "2026-12-02T17:01:29-0300",
+ "atualizado": "2026-12-02T18:03:03-0300",
  "itens": [
   {
    "hora": "09:10",
@@ -60,7 +60,11 @@
    "tipo": "politica",
    "rotulo": "Câmara",
    "titulo": "Sessão Deliberativa no Plenário",
-   "detalhe": [],
+   "detalhe": [
+    "REQ 3538/2025: Requer urgência para o 5875/2013 e seus apensados",
+    "REQ 1366/2026: Requer regime de urgência para apreciação do Projeto de Lei 6052/2025.",
+    "REQ 3561/2026: Nos termos do art. 155 do Regimento Interno da Câmara dos Deputados, requeremos regime de urgência na…"
+   ],
    "link": "https://www.youtube.com/watch?v=PB745_hD-HY",
    "estado": "Em Andamento"
   },
@@ -192,7 +196,11 @@
     "tipo": "politica",
     "rotulo": "Câmara",
     "titulo": "Sessão Deliberativa no Plenário",
-    "detalhe": [],
+    "detalhe": [
+     "REQ 3538/2025: Requer urgência para o 5875/2013 e seus apensados",
+     "REQ 1366/2026: Requer regime de urgência para apreciação do Projeto de Lei 6052/2025.",
+     "REQ 3561/2026: Nos termos do art. 155 do Regimento Interno da Câmara dos Deputados, requeremos regime de urgência na…"
+    ],
     "link": "https://www.youtube.com/watch?v=PB745_hD-HY",
     "estado": "Em Andamento"
    }
@@ -223,5 +231,7 @@
   ],
   "copom": []
  },
- "erros": []
+ "erros": [
+  "copom: <HTTPError 304: 'Not Modified'>"
+ ]
 }
