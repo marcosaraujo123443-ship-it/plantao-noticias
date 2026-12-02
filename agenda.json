@@ -1,12 +1,34 @@
 {
- "data": "2026-12-01",
- "atualizado": "2026-12-01T23:01:17-0300",
+ "data": "2026-12-02",
+ "atualizado": "2026-12-02T01:01:31-0300",
  "itens": [
   {
-   "hora": "09:28",
+   "hora": "00:00",
    "tipo": "tempo",
    "rotulo": "Alerta INMET",
-   "titulo": "Tempestade (perigo) em PR, RS, SC",
+   "titulo": "Ventos Costeiros (perigo) em RS, SC",
+   "detalhe": [
+    "Intensificação dos ventos nas regiões litorâneas, movimentando dunas de areia sobre construções na orla."
+   ],
+   "link": "#tempo",
+   "estado": ""
+  },
+  {
+   "hora": "00:00",
+   "tipo": "tempo",
+   "rotulo": "Alerta INMET",
+   "titulo": "Tempestade (perigo) em RS, SC",
+   "detalhe": [
+    "Chuva entre 30 e 60 mm/h ou 50 e 100 mm/dia, ventos intensos (60-100 km/h), e queda de granizo. Risco de corte de energia elétrica,…"
+   ],
+   "link": "#tempo",
+   "estado": ""
+  },
+  {
+   "hora": "00:00",
+   "tipo": "tempo",
+   "rotulo": "Alerta INMET",
+   "titulo": "Tempestade (perigo) em GO, MG, MS, PR, SP",
    "detalhe": [
     "Chuva entre 30 e 60 mm/h ou 50 e 100 mm/dia, ventos intensos (60-100 km/h), e queda de granizo. Risco de corte de energia elétrica,…"
    ],
@@ -16,11 +38,29 @@
   {
    "hora": "10:00",
    "tipo": "politica",
+   "rotulo": "Câmara",
+   "titulo": "Sessão Não Deliberativa Solene no Plenário",
+   "detalhe": [],
+   "link": "https://www.camara.leg.br/agenda",
+   "estado": "Convocada"
+  },
+  {
+   "hora": "10:30",
+   "tipo": "politica",
    "rotulo": "Senado",
    "titulo": "Sessão especial no Plenário",
    "detalhe": [],
    "link": "https://www25.senado.leg.br/web/atividade/plenario",
-   "estado": "Cancelada"
+   "estado": "Agendada"
+  },
+  {
+   "hora": "13:55",
+   "tipo": "politica",
+   "rotulo": "Câmara",
+   "titulo": "Sessão Deliberativa no Plenário",
+   "detalhe": [],
+   "link": "https://www.camara.leg.br/agenda",
+   "estado": "Convocada"
   },
   {
    "hora": "14:00",
@@ -33,21 +73,150 @@
     "PL 2896/2022: Altera a Lei nº 13.303, de 30 de junho de 2016, para dispor sobre as vedações a serem observadas na indicação…"
    ],
    "link": "https://www25.senado.leg.br/web/atividade/plenario",
-   "estado": "Cancelada"
+   "estado": "Agendada"
+  },
+  {
+   "hora": "21:30",
+   "tipo": "futebol",
+   "rotulo": "Brasileirão",
+   "titulo": "Athletico-PR × São Paulo",
+   "detalhe": [
+    "38ª rodada"
+   ],
+   "estado": "",
+   "link": "tabelas/"
+  },
+  {
+   "hora": "21:30",
+   "tipo": "futebol",
+   "rotulo": "Brasileirão",
+   "titulo": "Bahia × Atlético-MG",
+   "detalhe": [
+    "38ª rodada"
+   ],
+   "estado": "",
+   "link": "tabelas/"
+  },
+  {
+   "hora": "21:30",
+   "tipo": "futebol",
+   "rotulo": "Brasileirão",
+   "titulo": "Cruzeiro × Internacional",
+   "detalhe": [
+    "38ª rodada"
+   ],
+   "estado": "",
+   "link": "tabelas/"
+  },
+  {
+   "hora": "21:30",
+   "tipo": "futebol",
+   "rotulo": "Brasileirão",
+   "titulo": "Flamengo × Chapecoense",
+   "detalhe": [
+    "38ª rodada"
+   ],
+   "estado": "",
+   "link": "tabelas/"
+  },
+  {
+   "hora": "21:30",
+   "tipo": "futebol",
+   "rotulo": "Brasileirão",
+   "titulo": "Grêmio × Mirassol",
+   "detalhe": [
+    "38ª rodada"
+   ],
+   "estado": "",
+   "link": "tabelas/"
+  },
+  {
+   "hora": "21:30",
+   "tipo": "futebol",
+   "rotulo": "Brasileirão",
+   "titulo": "Palmeiras × Coritiba",
+   "detalhe": [
+    "38ª rodada"
+   ],
+   "estado": "",
+   "link": "tabelas/"
+  },
+  {
+   "hora": "21:30",
+   "tipo": "futebol",
+   "rotulo": "Brasileirão",
+   "titulo": "Bragantino × Fluminense",
+   "detalhe": [
+    "38ª rodada"
+   ],
+   "estado": "",
+   "link": "tabelas/"
+  },
+  {
+   "hora": "21:30",
+   "tipo": "futebol",
+   "rotulo": "Brasileirão",
+   "titulo": "Remo × Corinthians",
+   "detalhe": [
+    "38ª rodada"
+   ],
+   "estado": "",
+   "link": "tabelas/"
+  },
+  {
+   "hora": "21:30",
+   "tipo": "futebol",
+   "rotulo": "Brasileirão",
+   "titulo": "Santos × Botafogo",
+   "detalhe": [
+    "38ª rodada"
+   ],
+   "estado": "",
+   "link": "tabelas/"
+  },
+  {
+   "hora": "21:30",
+   "tipo": "futebol",
+   "rotulo": "Brasileirão",
+   "titulo": "Vasco × Vitória",
+   "detalhe": [
+    "38ª rodada"
+   ],
+   "estado": "",
+   "link": "tabelas/"
   }
  ],
- "outros_jogos": 1,
+ "outros_jogos": 8,
  "fontes": {
-  "camara": [],
-  "senado": [
+  "camara": [
    {
     "hora": "10:00",
+    "tipo": "politica",
+    "rotulo": "Câmara",
+    "titulo": "Sessão Não Deliberativa Solene no Plenário",
+    "detalhe": [],
+    "link": "https://www.camara.leg.br/agenda",
+    "estado": "Convocada"
+   },
+   {
+    "hora": "13:55",
+    "tipo": "politica",
+    "rotulo": "Câmara",
+    "titulo": "Sessão Deliberativa no Plenário",
+    "detalhe": [],
+    "link": "https://www.camara.leg.br/agenda",
+    "estado": "Convocada"
+   }
+  ],
+  "senado": [
+   {
+    "hora": "10:30",
     "tipo": "politica",
     "rotulo": "Senado",
     "titulo": "Sessão especial no Plenário",
     "detalhe": [],
     "link": "https://www25.senado.leg.br/web/atividade/plenario",
-    "estado": "Cancelada"
+    "estado": "Agendada"
    },
    {
     "hora": "14:00",
@@ -60,7 +229,7 @@
      "PL 2896/2022: Altera a Lei nº 13.303, de 30 de junho de 2016, para dispor sobre as vedações a serem observadas na indicação…"
     ],
     "link": "https://www25.senado.leg.br/web/atividade/plenario",
-    "estado": "Cancelada"
+    "estado": "Agendada"
    }
   ],
   "copom": []
