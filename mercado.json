@@ -1,5 +1,5 @@
 {
- "atualizado_utc": "2026-12-02T12:46:03Z",
+ "atualizado_utc": "2026-12-02T13:01:29Z",
  "indicadores": [
   {
    "nome": "Ibovespa",
@@ -9,21 +9,27 @@
   },
   {
    "nome": "Dólar",
-   "valor": 5.5699,
-   "var": -0.39876971496013436,
+   "valor": 5.5809,
+   "var": -0.20206716497980226,
    "tipo": "brl"
   },
   {
    "nome": "Euro",
-   "valor": 6.0488,
-   "var": -0.36403169217085196,
+   "valor": 6.055,
+   "var": -0.2619051540957762,
    "tipo": "brl"
   },
   {
    "nome": "Bitcoin",
-   "valor": 333743.28369199997,
-   "var": 0.48066111655651333,
+   "valor": 333713.31984899996,
+   "var": 0.2736094190327609,
    "tipo": "brl"
+  },
+  {
+   "nome": "Selic",
+   "valor": 13.75,
+   "var": null,
+   "tipo": "pct"
   },
   {
    "nome": "IPCA 12m",
@@ -115,7 +121,7 @@
    "ticker": "EMBJ3",
    "nome": "Embraer",
    "preco": 106.69,
-   "var": -0.3083535787703262
+   "var": 0.0
   },
   {
    "ticker": "GGBR4",
@@ -264,12 +270,6 @@
    "var": -5.025125628140703
   },
   {
-   "ticker": "CPLE3",
-   "nome": "Copel",
-   "preco": 15.87,
-   "var": -1.3673088875077677
-  },
-  {
    "ticker": "CSAN3",
    "nome": "Cosan",
    "preco": 3.84,
@@ -321,37 +321,37 @@
    "ticker": "EMBJ3",
    "nome": "Embraer",
    "preco": 106.69,
-   "var": -0.3083535787703262
+   "var": 0.0
   },
   {
    "ticker": "ENGI11",
    "nome": "Energisa",
    "preco": 54.93,
-   "var": -1.9107142857142878
+   "var": 0.0
   },
   {
    "ticker": "ENEV3",
    "nome": "Eneva",
    "preco": 29.25,
-   "var": -2.2393048128342308
+   "var": 0.0
   },
   {
    "ticker": "EGIE3",
    "nome": "Engie",
    "preco": 26.34,
-   "var": -2.6247689463955615
+   "var": 0.0
   },
   {
    "ticker": "EQTL3",
    "nome": "Equatorial",
    "preco": 38.03,
-   "var": -2.110682110682116
+   "var": 0.0
   },
   {
    "ticker": "FLRY3",
    "nome": "Fleury",
    "preco": 23.8,
-   "var": -1.1627906976744096
+   "var": 0.0
   },
   {
    "ticker": "GGBR4",
@@ -542,8 +542,8 @@
   {
    "ticker": "SMFT3",
    "nome": "Smart Fit",
-   "preco": 20.763,
-   "var": -2.7949438202247046
+   "preco": 21.11,
+   "var": -1.1704119850187267
   },
   {
    "ticker": "SUZB3",
@@ -639,7 +639,19 @@
    "ticker": "EZTC3",
    "nome": "EZTec",
    "preco": 10.63,
-   "var": -5.9292035398230025
+   "var": 0.0
+  },
+  {
+   "ticker": "CPLE3",
+   "nome": "Copel",
+   "preco": 16.22,
+   "var": 0.807955251709136
+  },
+  {
+   "ticker": "RAIZ4",
+   "nome": "Raízen",
+   "preco": 0.3,
+   "var": 0.0
   }
  ],
  "maiores": [
@@ -752,7 +764,7 @@
    "ticker": "EMBJ3",
    "nome": "Embraer",
    "preco": 106.69,
-   "var": -0.3083535787703262,
+   "var": 0.0,
    "vm": 79000246439.91777
   },
   {
@@ -780,7 +792,7 @@
    "ticker": "ENEV3",
    "nome": "Eneva",
    "preco": 29.25,
-   "var": -2.2393048128342308,
+   "var": 0.0,
    "vm": 56873457553.47593
   }
  ],
@@ -1750,6 +1762,6 @@
  },
  "erros": [
   "moedas (awesomeapi): HTTP Error 429: Too Many Requests",
-  "Selic: HTTP Error 304: Not Modified"
+  "fiis: <urlopen error timed out>"
  ]
 }
