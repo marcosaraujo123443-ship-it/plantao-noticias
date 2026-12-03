@@ -1,12 +1,12 @@
 {
- "data": "2026-12-02",
- "atualizado": "2026-12-02T23:01:27-0300",
+ "data": "2026-12-03",
+ "atualizado": "2026-12-03T01:01:20-0300",
  "itens": [
   {
-   "hora": "09:22",
+   "hora": "00:00",
    "tipo": "tempo",
    "rotulo": "Alerta INMET",
-   "titulo": "Tempestade (perigo) em MG, MS, PR, RJ, SC, SP",
+   "titulo": "Tempestade (perigo) em ES, MG, RJ, SP",
    "detalhe": [
     "Chuva entre 30 e 60 mm/h ou 50 e 100 mm/dia, ventos intensos (60-100 km/h), e queda de granizo. Risco de corte de energia elétrica,…"
    ],
@@ -14,208 +14,98 @@
    "estado": ""
   },
   {
-   "hora": "10:30",
+   "hora": "10:00",
+   "tipo": "politica",
+   "rotulo": "Congresso",
+   "titulo": "Sessão solene no Plenário",
+   "detalhe": [],
+   "link": "https://www25.senado.leg.br/web/atividade/plenario",
+   "estado": "Convocada"
+  },
+  {
+   "hora": "11:00",
+   "tipo": "politica",
+   "rotulo": "Câmara",
+   "titulo": "Sessão Deliberativa no Plenário",
+   "detalhe": [
+    "REQ 4437/2026: Requer, nos termos do artigo 155 do Regimento Interno, tramitação sob o regime urgência do Projeto de Lei…",
+    "REQ 4559/2026: Requer, nos termos do art. 155 do Regimento Interno da Câmara dos Deputados, regime de urgência para…",
+    "REQ 4603/2026: Requer regime de urgência para do Projeto de Lei nº 6.063, de 2026, que “altera o art. 40 da Lei nº 9.096, de…"
+   ],
+   "link": "https://www.camara.leg.br/agenda",
+   "estado": "Convocada"
+  },
+  {
+   "hora": "11:00",
+   "tipo": "politica",
+   "rotulo": "Senado",
+   "titulo": "Sessão deliberativa extraordinária no Plenário",
+   "detalhe": [
+    "PLP 80/2026: Altera a Lei nº 14.301, de 7 de janeiro de 2022, para prorrogar o prazo de vigência da não incidência do…",
+    "PL 2896/2022: Altera a Lei nº 13.303, de 30 de junho de 2016, para dispor sobre as vedações a serem observadas na indicação…",
+    "PL 1134/2025: Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para dispor sobre os…"
+   ],
+   "link": "https://www25.senado.leg.br/web/atividade/plenario",
+   "estado": "Agendada"
+  },
+  {
+   "hora": "15:00",
    "tipo": "politica",
    "rotulo": "Senado",
    "titulo": "Sessão especial no Plenário",
    "detalhe": [],
    "link": "https://www25.senado.leg.br/web/atividade/plenario",
-   "estado": "Encerrada"
-  },
-  {
-   "hora": "11:10",
-   "tipo": "politica",
-   "rotulo": "Câmara",
-   "titulo": "Sessão Não Deliberativa Solene no Plenário",
-   "detalhe": [],
-   "link": "https://www.camara.leg.br/agenda",
-   "estado": "Encerrada"
-  },
-  {
-   "hora": "14:00",
-   "tipo": "politica",
-   "rotulo": "Senado",
-   "titulo": "Sessão deliberativa ordinária no Plenário",
-   "detalhe": [
-    "PL 4606/2019: Veda qualquer alteração, adaptação, edição, supressão ou adição nos textos da Bíblia Sagrada, para manter a…",
-    "PEC 1/2025: Altera a Constituição Federal para garantir que os recursos transferidos pela União ao Fundo Constitucional…",
-    "MPV 1383/2026: Abre crédito extraordinário, em favor do Ministério da Integração e do Desenvolvimento Regional, no valor de…"
-   ],
-   "link": "https://www25.senado.leg.br/web/atividade/plenario",
-   "estado": "Encerrada"
-  },
-  {
-   "hora": "14:59",
-   "tipo": "politica",
-   "rotulo": "Câmara",
-   "titulo": "Sessão Deliberativa no Plenário",
-   "detalhe": [
-    "REQ 3538/2025: Requer urgência para o 5875/2013 e seus apensados",
-    "REQ 1366/2026: Requer regime de urgência para apreciação do Projeto de Lei 6052/2025.",
-    "REQ 3561/2026: Nos termos do art. 155 do Regimento Interno da Câmara dos Deputados, requeremos regime de urgência na…"
-   ],
-   "link": "https://www.youtube.com/watch?v=PB745_hD-HY",
-   "estado": "Encerrada"
-  },
-  {
-   "hora": "21:30",
-   "tipo": "futebol",
-   "rotulo": "Brasileirão",
-   "titulo": "Athletico-PR 1 × 1 São Paulo",
-   "detalhe": [
-    "38ª rodada"
-   ],
-   "estado": "ao vivo",
-   "link": "tabelas/"
-  },
-  {
-   "hora": "21:30",
-   "tipo": "futebol",
-   "rotulo": "Brasileirão",
-   "titulo": "Bahia 1 × 1 Atlético-MG",
-   "detalhe": [
-    "38ª rodada"
-   ],
-   "estado": "ao vivo",
-   "link": "tabelas/"
-  },
-  {
-   "hora": "21:30",
-   "tipo": "futebol",
-   "rotulo": "Brasileirão",
-   "titulo": "Cruzeiro 0 × 1 Internacional",
-   "detalhe": [
-    "38ª rodada"
-   ],
-   "estado": "ao vivo",
-   "link": "tabelas/"
-  },
-  {
-   "hora": "21:30",
-   "tipo": "futebol",
-   "rotulo": "Brasileirão",
-   "titulo": "Flamengo 0 × 0 Chapecoense",
-   "detalhe": [
-    "38ª rodada"
-   ],
-   "estado": "ao vivo",
-   "link": "tabelas/"
-  },
-  {
-   "hora": "21:30",
-   "tipo": "futebol",
-   "rotulo": "Brasileirão",
-   "titulo": "Grêmio 0 × 0 Mirassol",
-   "detalhe": [
-    "38ª rodada"
-   ],
-   "estado": "ao vivo",
-   "link": "tabelas/"
-  },
-  {
-   "hora": "21:30",
-   "tipo": "futebol",
-   "rotulo": "Brasileirão",
-   "titulo": "Palmeiras 0 × 0 Coritiba",
-   "detalhe": [
-    "38ª rodada"
-   ],
-   "estado": "ao vivo",
-   "link": "tabelas/"
-  },
-  {
-   "hora": "21:30",
-   "tipo": "futebol",
-   "rotulo": "Brasileirão",
-   "titulo": "Bragantino 0 × 0 Fluminense",
-   "detalhe": [
-    "38ª rodada"
-   ],
-   "estado": "ao vivo",
-   "link": "tabelas/"
-  },
-  {
-   "hora": "21:30",
-   "tipo": "futebol",
-   "rotulo": "Brasileirão",
-   "titulo": "Remo 0 × 0 Corinthians",
-   "detalhe": [
-    "38ª rodada"
-   ],
-   "estado": "ao vivo",
-   "link": "tabelas/"
-  },
-  {
-   "hora": "21:30",
-   "tipo": "futebol",
-   "rotulo": "Brasileirão",
-   "titulo": "Santos 3 × 0 Botafogo",
-   "detalhe": [
-    "38ª rodada"
-   ],
-   "estado": "ao vivo",
-   "link": "tabelas/"
-  },
-  {
-   "hora": "21:30",
-   "tipo": "futebol",
-   "rotulo": "Brasileirão",
-   "titulo": "Vasco 1 × 0 Vitória",
-   "detalhe": [
-    "38ª rodada"
-   ],
-   "estado": "ao vivo",
-   "link": "tabelas/"
+   "estado": "Agendada"
   }
  ],
- "outros_jogos": 8,
+ "outros_jogos": 1,
  "fontes": {
   "camara": [
    {
-    "hora": "11:10",
-    "tipo": "politica",
-    "rotulo": "Câmara",
-    "titulo": "Sessão Não Deliberativa Solene no Plenário",
-    "detalhe": [],
-    "link": "https://www.camara.leg.br/agenda",
-    "estado": "Encerrada"
-   },
-   {
-    "hora": "14:59",
+    "hora": "11:00",
     "tipo": "politica",
     "rotulo": "Câmara",
     "titulo": "Sessão Deliberativa no Plenário",
     "detalhe": [
-     "REQ 3538/2025: Requer urgência para o 5875/2013 e seus apensados",
-     "REQ 1366/2026: Requer regime de urgência para apreciação do Projeto de Lei 6052/2025.",
-     "REQ 3561/2026: Nos termos do art. 155 do Regimento Interno da Câmara dos Deputados, requeremos regime de urgência na…"
+     "REQ 4437/2026: Requer, nos termos do artigo 155 do Regimento Interno, tramitação sob o regime urgência do Projeto de Lei…",
+     "REQ 4559/2026: Requer, nos termos do art. 155 do Regimento Interno da Câmara dos Deputados, regime de urgência para…",
+     "REQ 4603/2026: Requer regime de urgência para do Projeto de Lei nº 6.063, de 2026, que “altera o art. 40 da Lei nº 9.096, de…"
     ],
-    "link": "https://www.youtube.com/watch?v=PB745_hD-HY",
-    "estado": "Encerrada"
+    "link": "https://www.camara.leg.br/agenda",
+    "estado": "Convocada"
    }
   ],
   "senado": [
    {
-    "hora": "10:30",
+    "hora": "10:00",
+    "tipo": "politica",
+    "rotulo": "Congresso",
+    "titulo": "Sessão solene no Plenário",
+    "detalhe": [],
+    "link": "https://www25.senado.leg.br/web/atividade/plenario",
+    "estado": "Convocada"
+   },
+   {
+    "hora": "11:00",
+    "tipo": "politica",
+    "rotulo": "Senado",
+    "titulo": "Sessão deliberativa extraordinária no Plenário",
+    "detalhe": [
+     "PLP 80/2026: Altera a Lei nº 14.301, de 7 de janeiro de 2022, para prorrogar o prazo de vigência da não incidência do…",
+     "PL 2896/2022: Altera a Lei nº 13.303, de 30 de junho de 2016, para dispor sobre as vedações a serem observadas na indicação…",
+     "PL 1134/2025: Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para dispor sobre os…"
+    ],
+    "link": "https://www25.senado.leg.br/web/atividade/plenario",
+    "estado": "Agendada"
+   },
+   {
+    "hora": "15:00",
     "tipo": "politica",
     "rotulo": "Senado",
     "titulo": "Sessão especial no Plenário",
     "detalhe": [],
     "link": "https://www25.senado.leg.br/web/atividade/plenario",
-    "estado": "Encerrada"
-   },
-   {
-    "hora": "14:00",
-    "tipo": "politica",
-    "rotulo": "Senado",
-    "titulo": "Sessão deliberativa ordinária no Plenário",
-    "detalhe": [
-     "PL 4606/2019: Veda qualquer alteração, adaptação, edição, supressão ou adição nos textos da Bíblia Sagrada, para manter a…",
-     "PEC 1/2025: Altera a Constituição Federal para garantir que os recursos transferidos pela União ao Fundo Constitucional…",
-     "MPV 1383/2026: Abre crédito extraordinário, em favor do Ministério da Integração e do Desenvolvimento Regional, no valor de…"
-    ],
-    "link": "https://www25.senado.leg.br/web/atividade/plenario",
-    "estado": "Encerrada"
+    "estado": "Agendada"
    }
   ],
   "copom": []
