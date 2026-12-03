@@ -1,5 +1,5 @@
 {
- "atualizado_utc": "2026-12-03T06:16:06Z",
+ "atualizado_utc": "2026-12-03T09:15:59Z",
  "indicadores": [
   {
    "nome": "Ibovespa",
@@ -9,20 +9,20 @@
   },
   {
    "nome": "Dólar",
-   "valor": 5.5895,
-   "var": 0.0,
+   "valor": 5.5916,
+   "var": 0.037570444583590046,
    "tipo": "brl"
   },
   {
    "nome": "Euro",
-   "valor": 6.0439,
-   "var": -0.23275008253549334,
+   "valor": 6.0461,
+   "var": -0.1964344668207274,
    "tipo": "brl"
   },
   {
    "nome": "Bitcoin",
-   "valor": 314781.52391,
-   "var": -4.334608666227602,
+   "valor": 312044.77368399996,
+   "var": -5.201951678908978,
    "tipo": "brl"
   },
   {
@@ -268,6 +268,12 @@
    "nome": "Cogna",
    "preco": 1.8,
    "var": -4.761904761904756
+  },
+  {
+   "ticker": "CPLE3",
+   "nome": "Copel",
+   "preco": 15.74,
+   "var": -2.1752641392169036
   },
   {
    "ticker": "CSAN3",
@@ -640,18 +646,6 @@
    "nome": "EZTec",
    "preco": 10.32,
    "var": -2.9162746942615336
-  },
-  {
-   "ticker": "CPLE3",
-   "nome": "Copel",
-   "preco": 16.22,
-   "var": 0.807955251709136
-  },
-  {
-   "ticker": "RAIZ4",
-   "nome": "Raízen",
-   "preco": 0.3,
-   "var": 0.0
   }
  ],
  "maiores": [
@@ -1279,12 +1273,12 @@
   {
    "papel": "RBRR11",
    "segmento": "Multicategoria",
-   "cotacao": 0.0,
+   "cotacao": 63.0,
    "dy": 15.45,
    "pvp": 0.68,
    "vm": 1026920000.0,
    "liq": 2678710.0,
-   "var": -100.0
+   "var": 0.0
   },
   {
    "papel": "VRTA11",
@@ -1339,12 +1333,12 @@
   {
    "papel": "VCJR11",
    "segmento": "Outros",
-   "cotacao": 0.0,
+   "cotacao": 63.0,
    "dy": 16.29,
    "pvp": 0.66,
    "vm": 927610000.0,
    "liq": 2381290.0,
-   "var": -100.0
+   "var": 0.0
   },
   {
    "papel": "GTWR11",
