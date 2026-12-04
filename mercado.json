@@ -1,5 +1,5 @@
 {
- "atualizado_utc": "2026-12-04T08:41:19Z",
+ "atualizado_utc": "2026-12-04T09:16:00Z",
  "indicadores": [
   {
    "nome": "Ibovespa",
@@ -21,8 +21,8 @@
   },
   {
    "nome": "Bitcoin",
-   "valor": 287889.78160800005,
-   "var": -3.7050816772590145,
+   "valor": 287671.738536,
+   "var": -3.7780138935113894,
    "tipo": "brl"
   },
   {
@@ -268,6 +268,12 @@
    "nome": "Cogna",
    "preco": 1.8,
    "var": 0.0
+  },
+  {
+   "ticker": "CPLE3",
+   "nome": "Copel",
+   "preco": 15.57,
+   "var": -3.231821006836544
   },
   {
    "ticker": "CSAN3",
@@ -640,18 +646,6 @@
    "nome": "EZTec",
    "preco": 10.22,
    "var": -0.9689922480620172
-  },
-  {
-   "ticker": "CPLE3",
-   "nome": "Copel",
-   "preco": 16.22,
-   "var": 0.807955251709136
-  },
-  {
-   "ticker": "RAIZ4",
-   "nome": "Raízen",
-   "preco": 0.3,
-   "var": 0.0
   }
  ],
  "maiores": [
@@ -900,12 +894,12 @@
   {
    "papel": "KNHY11",
    "segmento": "Multicategoria",
-   "cotacao": 91.03,
+   "cotacao": 90.68,
    "dy": 13.38,
    "pvp": 0.92,
    "vm": 2837690000.0,
    "liq": 5655890.0,
-   "var": 0.07695690413369594
+   "var": -0.30782761653472823
   },
   {
    "papel": "HGRU11",
@@ -1279,12 +1273,12 @@
   {
    "papel": "RBRR11",
    "segmento": "Multicategoria",
-   "cotacao": 0.0,
+   "cotacao": 63.0,
    "dy": 15.45,
    "pvp": 0.68,
    "vm": 1026920000.0,
    "liq": 2499820.0,
-   "var": -100.0
+   "var": 0.0
   },
   {
    "papel": "VRTA11",
@@ -1309,12 +1303,12 @@
   {
    "papel": "RBRY11",
    "segmento": "Multicategoria",
-   "cotacao": 74.56,
+   "cotacao": 74.38,
    "dy": 16.95,
    "pvp": 0.75,
    "vm": 952095000.0,
    "liq": 4759650.0,
-   "var": -2.2163934426229437
+   "var": -2.452459016393449
   },
   {
    "papel": "HSLG11",
@@ -1339,12 +1333,12 @@
   {
    "papel": "VCJR11",
    "segmento": "Outros",
-   "cotacao": 0.0,
+   "cotacao": 63.0,
    "dy": 16.29,
    "pvp": 0.66,
    "vm": 927610000.0,
    "liq": 2304600.0,
-   "var": -100.0
+   "var": 0.0
   },
   {
    "papel": "GTWR11",
@@ -1448,12 +1442,12 @@
   {
    "papel": "BROF11",
    "segmento": "Multicategoria",
-   "cotacao": 56.75,
+   "cotacao": 56.8,
    "dy": 11.76,
    "pvp": 0.52,
    "vm": 658914000.0,
    "liq": 1517870.0,
-   "var": -1.0462074978204061
+   "var": -0.959023539668713
   },
   {
    "papel": "CPOF11",
