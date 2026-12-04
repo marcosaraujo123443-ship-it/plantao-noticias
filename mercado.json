@@ -1,33 +1,39 @@
 {
- "atualizado_utc": "2026-12-04T12:45:58Z",
+ "atualizado_utc": "2026-12-04T13:01:03Z",
  "indicadores": [
   {
    "nome": "Ibovespa",
    "valor": 170703.08,
-   "var": -1.1135273269024193,
+   "var": 0.0,
    "tipo": "pts"
   },
   {
    "nome": "Dólar",
-   "valor": 5.6948,
-   "var": 0.8464671506994703,
+   "valor": 5.6896,
+   "var": 0.7543828581547674,
    "tipo": "brl"
   },
   {
    "nome": "Euro",
-   "valor": 6.1505,
-   "var": 0.5575174939506988,
+   "valor": 6.1472,
+   "var": 0.5035641880845043,
    "tipo": "brl"
   },
   {
    "nome": "Bitcoin",
-   "valor": 298271.41427999997,
-   "var": -0.7301182002269813,
+   "valor": 294834.047872,
+   "var": -1.7844511850726996,
    "tipo": "brl"
   },
   {
    "nome": "Selic",
    "valor": 13.75,
+   "var": null,
+   "tipo": "pct"
+  },
+  {
+   "nome": "IPCA 12m",
+   "valor": 4.63,
    "var": null,
    "tipo": "pct"
   }
@@ -262,12 +268,6 @@
    "nome": "Cogna",
    "preco": 1.8,
    "var": 0.0
-  },
-  {
-   "ticker": "CPLE3",
-   "nome": "Copel",
-   "preco": 15.57,
-   "var": -3.231821006836544
   },
   {
    "ticker": "CSAN3",
@@ -640,6 +640,18 @@
    "nome": "EZTec",
    "preco": 10.22,
    "var": -0.9689922480620172
+  },
+  {
+   "ticker": "CPLE3",
+   "nome": "Copel",
+   "preco": 16.22,
+   "var": 0.807955251709136
+  },
+  {
+   "ticker": "RAIZ4",
+   "nome": "Raízen",
+   "preco": 0.3,
+   "var": 0.0
   }
  ],
  "maiores": [
@@ -888,12 +900,12 @@
   {
    "papel": "KNHY11",
    "segmento": "Multicategoria",
-   "cotacao": 90.68,
+   "cotacao": 91.03,
    "dy": 13.38,
    "pvp": 0.92,
    "vm": 2837690000.0,
    "liq": 5655890.0,
-   "var": -0.30782761653472823
+   "var": 0.07695690413369594
   },
   {
    "papel": "HGRU11",
@@ -1267,12 +1279,12 @@
   {
    "papel": "RBRR11",
    "segmento": "Multicategoria",
-   "cotacao": 63.0,
+   "cotacao": 0.0,
    "dy": 15.45,
    "pvp": 0.68,
    "vm": 1026920000.0,
    "liq": 2499820.0,
-   "var": 0.0
+   "var": -100.0
   },
   {
    "papel": "VRTA11",
@@ -1297,12 +1309,12 @@
   {
    "papel": "RBRY11",
    "segmento": "Multicategoria",
-   "cotacao": 74.38,
+   "cotacao": 74.56,
    "dy": 16.95,
    "pvp": 0.75,
    "vm": 952095000.0,
    "liq": 4759650.0,
-   "var": -2.452459016393449
+   "var": -2.2163934426229437
   },
   {
    "papel": "HSLG11",
@@ -1327,12 +1339,12 @@
   {
    "papel": "VCJR11",
    "segmento": "Outros",
-   "cotacao": 63.0,
+   "cotacao": 0.0,
    "dy": 16.29,
    "pvp": 0.66,
    "vm": 927610000.0,
    "liq": 2304600.0,
-   "var": 0.0
+   "var": -100.0
   },
   {
    "papel": "GTWR11",
@@ -1436,12 +1448,12 @@
   {
    "papel": "BROF11",
    "segmento": "Multicategoria",
-   "cotacao": 56.8,
+   "cotacao": 56.75,
    "dy": 11.76,
    "pvp": 0.52,
    "vm": 658914000.0,
    "liq": 1517870.0,
-   "var": -0.959023539668713
+   "var": -1.0462074978204061
   },
   {
    "papel": "CPOF11",
@@ -1749,7 +1761,6 @@
   }
  },
  "erros": [
-  "moedas (awesomeapi): HTTP Error 429: Too Many Requests",
-  "IPCA 12m: HTTP Error 304: Not Modified"
+  "moedas (awesomeapi): HTTP Error 429: Too Many Requests"
  ]
 }
