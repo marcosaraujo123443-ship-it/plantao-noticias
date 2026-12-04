@@ -1,5 +1,5 @@
 {
- "atualizado_utc": "2026-12-04T11:40:22Z",
+ "atualizado_utc": "2026-12-04T20:34:07Z",
  "itens": {
   "caged": {
    "id": "caged",
@@ -615,8 +615,8 @@
     ],
     [
      "Desemprego nos EUA",
-     "4,1%",
-     "out/26"
+     "4,0%",
+     "nov/26"
     ]
    ],
    "graf_tit": "Taxa a cada mudança · % ao ano",
@@ -975,38 +975,34 @@
    "tag": "EUA · Emprego",
    "titulo": "Payroll",
    "sub": "Vagas criadas fora do campo · EUA",
-   "ref": "2026-10",
-   "ref_txt": "outubro de 2026",
-   "valor": "+165 mil",
-   "cor": "bom",
+   "ref": "2026-11",
+   "ref_txt": "novembro de 2026",
+   "valor": "−6,0 mil",
+   "cor": "ruim",
    "selo": [
-    "▲ ACIMA DE SET/26",
-    "bom"
+    "▼ ABAIXO DE OUT/26",
+    "ruim"
    ],
-   "frase": "vagas em outubro de 2026 nos Estados Unidos, fora do setor agrícola. No mês anterior, +60 mil.",
+   "frase": "vagas em novembro de 2026 nos Estados Unidos, fora do setor agrícola. No mês anterior, +144 mil.",
    "apoio": [
     [
      "Desemprego",
-     "4,1%",
-     "out/26"
+     "4,0%",
+     "nov/26"
     ],
     [
      "Média de 3 meses",
-     "+137 mil",
+     "+47 mil",
      "vagas por mês"
     ],
     [
      "Total empregado",
-     "159,3 mi",
+     "159,2 mi",
      "fora do campo"
     ]
    ],
    "graf_tit": "Vagas criadas por mês · mil",
    "graf": [
-    [
-     "nov/25",
-     41.0
-    ],
     [
      "dez/25",
      -17.0
@@ -1045,11 +1041,15 @@
     ],
     [
      "set/26",
-     60.0
+     3.0
     ],
     [
      "out/26",
-     165.0
+     144.0
+    ],
+    [
+     "nov/26",
+     -6.0
     ]
    ],
    "graf_fmt": "num0",
