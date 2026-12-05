@@ -596,6 +596,11 @@ main.gut{gap:38px;grid-template-columns:minmax(0,1fr)}.pagina{grid-template-colu
 .ferr .bt-res svg rect{fill:currentColor;stroke:none}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .ferr .bt-res{color:#1a0a0e}}:root[data-theme="dark"] .ferr .bt-res{color:#1a0a0e}
 #resumo{scroll-margin-top:70px}
+
+.pv-q{margin:8px 0 0;width:100%;font:inherit;font-size:14.5px;padding:9px 12px;border:1px solid var(--rule);border-radius:10px;background:var(--card);color:var(--ink)}
+.pv-f{justify-self:start;font:700 11px var(--f-body);letter-spacing:.04em;text-transform:uppercase;padding:2px 9px;border-radius:999px;background:#e7ecf3;color:#475569}
+.pv-edital{background:#dcfce7;color:#166534}.pv-banca{background:#dbeafe;color:#1e40af}.pv-autorizado{background:#fef3c7;color:#92400e}
+[data-prev] .nota{padding:6px 16px 16px}[data-prev] .per{margin:0;font-size:13.5px;color:var(--ink-2)}
 </style>
 
 <header class="topo">
@@ -1317,6 +1322,43 @@ main.gut{gap:38px;grid-template-columns:minmax(0,1fr)}.pagina{grid-template-colu
     }).catch(function(){document.querySelector('[data-ct2]').textContent='Não foi possível carregar os concursos agora.';CONC=null});
   };
   if((location.hash||'')==='#concursos') window.carregarConc();
+
+  /* Próximos concursos (previstos.json: autorizados e previstos, do JC Concursos) */
+  var PRV=null, PN=15;
+  function fasePrev(c){ var t=(c.noticia||'').toLowerCase();
+    if(/edital (iminente|publicado|sai|deve sair|pode sair|previsto|em breve|até)|pode sair|sai (ainda|até|este|neste|em)|deve sair|publicação do edital|iminente/.test(t)) return ['edital','Edital próximo'];
+    if(/banca (já )?(definida|oficializada|contratada|escolhida|confirmada)|banca preliminarmente|(assinad|ratificad|firmad)[oa] (o )?contrato|contrato (com|da) (a )?banca|organizadora (definida|contratada|escolhida)/.test(t)) return ['banca','Banca definida'];
+    if(/autoriza(do|ção|da)|aprovad[oa]|sancion/.test(t)||/autoriz/i.test(c.situacao||'')) return ['autorizado','Autorizado'];
+    return ['pedido','Em preparação']; }
+  function listaPrev(){
+    var ul=document.querySelector('[data-pl]'); if(!ul||!PRV||!PRV.concursos) return;
+    var uf=document.querySelector('[data-puf]').value, fa=document.querySelector('[data-pfa]').value, q=(document.querySelector('[data-pq]').value||'').trim().toLowerCase();
+    var l=PRV.concursos.filter(function(c){ var f=fasePrev(c)[0];
+      return (!uf||c.uf===uf)&&(!fa||f===fa)&&(!q||(c.nome+' '+c.noticia).toLowerCase().indexOf(q)>=0)});
+    document.querySelector('[data-pt]').textContent=l.length+' concurso'+(l.length===1?'':'s')+' a caminho'+(uf?(uf==='BR'?' (nacionais)':' em '+NOMES_UF[uf]):'')+'.';
+    ul.innerHTML=l.slice(0,PN).map(function(c){ var f=fasePrev(c), meta=[];
+      if(c.nivel) meta.push(esc(c.nivel.replace(/\s*\|\s*/g,' / '))); if(c.salario) meta.push('até '+reais(c.salario)); if(c.vagas) meta.push(c.vagas.toLocaleString('pt-BR')+' vaga'+(c.vagas>1?'s':''));
+      var onde=c.uf==='BR'?'Nacional':(c.uf||'');
+      return '<li><a href="'+esc(c.link)+'" target="_blank" rel="noopener">'+esc(c.nome)+(onde?'<span class="cc-uf">'+esc(onde)+'</span>':'')+'</a>'+
+        '<span class="pv-f pv-'+f[0]+'">'+f[1]+'</span><span class="cc-c">'+esc(c.noticia)+'</span>'+(meta.length?'<span class="cc-v">'+meta.join(' · ')+'</span>':'')+'</li>';
+    }).join('')||'<li class="cc-c">Nenhum próximo concurso com esse filtro.</li>';
+    document.querySelector('[data-pmais]').hidden=l.length<=PN;
+  }
+  document.addEventListener('change',function(ev){ if(ev.target.matches('[data-puf],[data-pfa]')){PN=15;listaPrev();} });
+  document.addEventListener('input',function(ev){ if(ev.target.matches('[data-pq]')){PN=15;listaPrev();} });
+  document.addEventListener('click',function(ev){ if(ev.target.closest('[data-pmais]')){PN+=20;listaPrev()} });
+  window.carregarPrev=function(){
+    if(PRV||!/^https?:/.test(location.protocol)) return; PRV={};
+    json('previstos.json').then(function(d){
+      PRV=d||{concursos:[]}; var n={}; PRV.concursos.forEach(function(c){if(c.uf) n[c.uf]=(n[c.uf]||0)+1});
+      var sel=document.querySelector('[data-puf]'), ufs=Object.keys(n).filter(function(u){return u!=='BR'}).sort(function(a,b){return NOMES_UF[a].localeCompare(NOMES_UF[b])});
+      sel.innerHTML='<option value="">Todo o Brasil ('+PRV.concursos.length+')</option>'+(n.BR?'<option value="BR">Nacionais ('+n.BR+')</option>':'')+
+        ufs.map(function(u){return '<option value="'+u+'">'+NOMES_UF[u]+' ('+n[u]+')</option>'}).join('');
+      listaPrev();
+    }).catch(function(){document.querySelector('[data-pt]').textContent='Não foi possível carregar os próximos concursos agora.';PRV=null});
+  };
+  var _cc=window.carregarConc; window.carregarConc=function(){ _cc&&_cc(); window.carregarPrev(); };
+  if((location.hash||'')==='#concursos') window.carregarPrev();
 
   /* Tempo (tempo.json, previsões e avisos do INMET) */
   var TP=null, TD=0, TC=ler('plantao-tempo-cap')||'SP', TDC=0;

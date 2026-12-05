@@ -425,6 +425,18 @@ for s in SECOES:
     <button type="button" class="cc-mais" data-cmais hidden>Mostrar mais</button>
     <p class="nota">Fonte: PCI Concursos. Confira sempre o edital oficial antes de se inscrever; prazos podem ser prorrogados ou alterados.</p>
   </section>
+  <section class="quadro" data-prev>
+    <header><h3>Próximos concursos</h3>
+      <div class="filtros-uf cc-f">
+        <label>Onde <select data-puf aria-label="Escolher a abrangência ou o estado dos próximos concursos"><option value="">Todo o Brasil</option></select></label>
+        <label>Fase <select data-pfa aria-label="Escolher a fase"><option value="">Todas</option><option value="edital">Edital próximo</option><option value="banca">Banca definida</option><option value="autorizado">Autorizado</option><option value="pedido">Em preparação</option></select></label>
+      </div>
+      <input type="search" class="pv-q" data-pq placeholder="Buscar órgão ou cargo (ex.: INSS, PM, tribunal)" aria-label="Buscar nos próximos concursos">
+      <p class="per" data-pt>''' + sk_txt("Carregando os próximos concursos…", "55%") + '''</p></header>
+    <ul class="cc-l pv-l" data-pl>''' + SK_LISTA(5) + '''</ul>
+    <button type="button" class="cc-mais" data-pmais hidden>Mostrar mais</button>
+    <p class="nota">Concursos autorizados ou previstos, ainda sem inscrições abertas, ordenados pela novidade mais recente. Fonte: JC Concursos. A fase é uma leitura da última notícia de cada concurso; datas e números só valem quando o edital sair.</p>
+  </section>
 </div>'''
     lista = f'<ol class="lista">{li or "<li><p>Sem notícias nesta atualização.</p></li>"}</ol>'
     corpo = f'<div class="dupla">{painel}{lista}</div>' if s in ("Política", "Agro", "Mercado", "Concursos") or (s == "IA" and painel) else painel + lista
