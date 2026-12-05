@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="pt-br" itemscope itemtype="https://schema.org/WebPage">
+<head>
+    <meta charset="utf-8">
+    <title></title>
+            <meta name="description" content="Concursos Públicos com inscrições abertas e previstas, empregos, estágios, provas, simulados e apostilas preparatórias.">
+                    <meta name="keywords" content="concursos, concurso, concursos publicos, empregos, estagios, curriculo, apostila">
+                        <meta name="robots" content="index,follow,noarchive">
+                <meta name="viewport" content="width=device-width">
+                <meta name="theme-color" content="#205c98">
+        <meta name="msapplication-TileColor" content="#205c98">
+        <meta name="msapplication-TileImage" content="https://www.pciconcursos.com.br/logo.png">
+                <meta itemprop="name" content="">
+        <meta itemprop="description" content="Concursos Públicos com inscrições abertas e previstas, empregos, estágios, provas, simulados e apostilas preparatórias.">
+        <meta itemprop="image" content="https://www.pciconcursos.com.br/logo.png">
+                <meta property="og:type" content="webpage">
+        <meta property="og:title" content="">
+        <meta property="og:site_name" content="PCI Concursos">
+                <meta property="og:description" content="Concursos Públicos com inscrições abertas e previstas, empregos, estágios, provas, simulados e apostilas preparatórias.">
+                    <meta property="fb:app_id" content="211905988988008">
+                <meta property="fb:pages" content="115036158551264">
+        <meta property="og:locale" content="pt_BR">
+        <meta property="og:image" content="https://www.pciconcursos.com.br/logo.png">
+                    <meta property="article:publisher" content="https://www.facebook.com/pciconcursos">
+                <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="#205c98">
+    <meta name="apple-mobile-web-app-title" content="PCI Concursos">
+            <link rel="apple-touch-icon" href="https://www.pciconcursos.com.br/logo.png">
+                <link rel="search" type="application/opensearchdescription+xml" title="PCI Concursos"
+              href="https://www.pciconcursos.com.br/pesquisa.xml">
+                <link rel="manifest" href="https://www.pciconcursos.com.br/manifest.json">
+                <link rel="shortcut icon" href="https://www.pciconcursos.com.br/favicon.ico">
+            <base target="_top">
+<link rel="dns-prefetch" href="https://cdn.pci.app.br">
+<link rel="preconnect" href="https://cdn.pci.app.br">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap">
+<link rel="stylesheet" href="https://www.pciconcursos.com.br/css/bootstrap.css?31996100">
+<link rel="stylesheet" href="https://www.pciconcursos.com.br/css/custom.css?31996100?31996100">
+<link rel="stylesheet" href="https://www.pciconcursos.com.br/css/all.min.css?31996100">
+<link rel="stylesheet" href="https://www.pciconcursos.com.br/css/slicknav.min.css?31996100">
+<link rel="stylesheet" href="https://www.pciconcursos.com.br/css/site.css?31996100?31996100">
+<link rel="stylesheet" href="https://www.pciconcursos.com.br/css/concursos.css?31996100?31996100">
+<script src="https://www.pciconcursos.com.br/js/jquery.js"></script>
+</head>
+<body>
+<div id="menu_nav"></div>
+
+<div id="center">
+    <div id="g-login">
+    <div class="header-bar">
+                    <i class="fab fa-google google-icon"></i>
+            <span id="btn-login" class="login-btn">Entrar com Google</span>
+            </div>
+</div>
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const btnLogin = document.getElementById('btn-login');
+        if (btnLogin) {
+            btnLogin.addEventListener('click', function () {
+                fazerLogin();
+            });
+        }
+        const btnLogout = document.getElementById('btn-logout');
+        if (btnLogout) {
+            btnLogout.addEventListener('click', function () {
+                fazerLogout();
+            });
+        }
+    });
+
+    function fazerLogin() {
+        fetch('/google-auth-api?action=getAuthUrl')
+            .then(response => response.json())
+            .then(data => {
+                if (data.success) {
+                    window.open(data.authUrl, 'googleLogin', 'width=500,height=600');
+                    const verificar = setInterval(() => {
+                        fetch('/google-auth-api?action=checkLogin')
+                            .then(r => r.json())
+                            .then(resultado => {
+                                if (resultado.success && resultado.logged_in) {
+                                    clearInterval(verificar);
+                                    window.location.reload();
+                                }
+                            });
+                    }, 3000);
+                    setTimeout(() => clearInterval(verificar), 300000);
+                }
+            })
+            .catch(error => {
+                console.error('Erro:', error);
+            });
+    }
+
+    function fazerLogout() {
+        fetch('/google-auth-api?action=logout')
+            .then(response => response.json())
+            .then(data => {
+                if (data.success) {
+                    window.location.reload();
+                }
+            })
+            .catch(error => {
+                console.error('Erro:', error);
+            });
+    }
+</script>    <div id="header">
+        <h1 id="logo"><a href="https://www.pciconcursos.com.br/"><img src="https://www.pciconcursos.com.br/img/pcitopo.svg" alt="PCI Concursos"
+                                                       title="PCI Concursos" width="150" height="81"></a></h1>
+        <nav id="menu-topo">
+            <ul>
+                <li><a href="https://www.pciconcursos.com.br/concursos/"><span class="num">40.645</span> vagas em concursos</a></li>
+                <li><a href="https://www.pciconcursos.com.br/apostilas/">apostilas</a></li>
+                <li><a href="https://www.pciconcursos.com.br/noticias/">notícias</a></li>
+                <li><a href="https://www.pciconcursos.com.br/provas/"><span class="num">269.049</span> provas</a></li>
+                <li><a href="https://www.pciconcursos.com.br/contato/">contato</a></li>
+                <li class="wide-only"><a href="https://www.pciconcursos.com.br/colaborar/">colaborar</a></li>
+                <li class="wide-only"><a href="https://www.pciconcursos.com.br/mcp">MCP</a></li>
+            </ul>
+        </nav>
+    </div>
+
+
+    <nav id="menu">
+        <ul id="menu_lateral">
+            <li class="pginicial"><a href="https://www.pciconcursos.com.br/" class="m_paginainicial"><i class="menu-i fas fa-home"></i>Página
+                    Inicial</a></li>
+            <li><a href="https://www.pciconcursos.com.br/apostilas/" class="m_apostilas"><i
+                            class="menu-i fas fa-book"></i>Apostilas</a></li>
+            <li><a href="https://www.pciconcursos.com.br/noticias/" class="m_noticias"><i class="menu-i fas fa-newspaper"></i>Notícias</a>
+            </li>
+            <li><a href="https://www.pciconcursos.com.br/concursos/" class="m_concursos"><i class="menu-i fa-kit fa-i-br"></i>Concursos</a>
+            </li>
+            <li><a href="https://www.pciconcursos.com.br/concursos/nacional/" class="m_nacional"><i class="menu-i fas fa-flag"></i>Nacional</a>
+            </li>
+            <li><a href="https://www.pciconcursos.com.br/concursos/sudeste/" class="m_sudeste"><i
+                            class="menu-i fa-kit fa-i-sudeste"></i>Sudeste</a></li>
+            <li><a href="https://www.pciconcursos.com.br/concursos/sul/" class="m_sul"><i class="menu-i fa-kit fa-i-sul"></i>Sul</a>
+            </li>
+            <li><a href="https://www.pciconcursos.com.br/concursos/norte/" class="m_norte"><i class="menu-i fa-kit fa-i-norte"></i>Norte</a>
+            </li>
+            <li><a href="https://www.pciconcursos.com.br/concursos/nordeste/" class="m_nordeste"><i
+                            class="menu-i fa-kit fa-i-nordeste"></i>Nordeste</a></li>
+            <li><a href="https://www.pciconcursos.com.br/concursos/centrooeste/" class="m_centrooeste"><i
+                            class="menu-i fa-kit fa-i-centrooeste"></i>Centro-Oeste</a></li>
+            <li><a href="https://www.pciconcursos.com.br/ultimas/" class="m_ultimas"><i class="menu-i fas fa-clock"></i>Últimas</a>
+            </li>
+            <li><a href="https://www.pciconcursos.com.br/mcp" class="m_mcp"><i class="menu-i fas menu-i-mcp"></i>MCP e GPT</a></li>
+            <li><a href="https://www.pciconcursos.com.br/professores/" class="m_professores"><i
+                            class="menu-i fas fa-chalkboard-teacher"></i>Professores</a></li>
+            <li><a href="https://www.pciconcursos.com.br/cargos/" class="m_cargos"><i class="menu-i fas fa-briefcase"></i>Cargos</a>
+            </li>
+            <li><a href="https://www.pciconcursos.com.br/concursos/cidades/" class="m_cidades"><i class="menu-i fas fa-city"></i>Cidades</a>
+            </li>
+            <li><a href="https://www.pciconcursos.com.br/vagas/" class="m_vagas"><i class="menu-i fas fa-user-friends"></i>Vagas</a>
+            </li>
+            <li><a href="https://www.pciconcursos.com.br/mapa" class="m_mapa"><i class="menu-i fas fa-map-marked-alt"></i>Mapa</a>
+            </li>
+            <li><a href="https://www.pciconcursos.com.br/simulados/" class="m_simulados"><i
+                            class="menu-i fas fa-tasks"></i>Simulados</a>
+            </li>
+            <li><a href="https://www.pciconcursos.com.br/provas/" class="m_provas"><i class="menu-i fas fa-file-alt"></i>Provas</a>
+            </li>
+            <li><a href="https://www.pciconcursos.com.br/organizadoras/" class="m_organizadoras"><i class="menu-i fas fa-building"></i>Organizadoras</a>
+            </li>
+            <li><a href="https://www.pciconcursos.com.br/colaborar/" class="m_colaborar"><i class="menu-i fas fa-handshake"></i>Colaborar</a>
+            </li>
+            <li><a href="https://www.pciconcursos.com.br/contato/" class="m_contato"><i class="menu-i fas fa-envelope"></i>Contato</a>
+            </li>
+        </ul>
+    </nav>
+    <div id="conteudo">
+        <style>
+#pagina ul.regioes { list-style: none; padding: 10px 0; margin: 15px 0; text-align: center; }
+#pagina ul.regioes li { display:inline-block; }
+#pagina ul.regioes li a { display:block; background:#ffffff; border:1px solid #bec9d1; border-radius:5px; margin:8px 8px 0 0; padding:10px 12px; font:bold 14px/14px "Inter", sans-serif; color:#205c98; }
+#pagina ul.regioes li a:hover { text-decoration: none; border: 1px solid #8095a4; color: #000000; }
+#pagina ul.estados { list-style:none; padding:0; margin:20px 0 20px 0; text-align:center; }
+#pagina ul.estados li { display:inline; }
+#pagina ul.estados li a { background-color:#ecf0f3; border-top:1px solid #bec9d1; border-bottom:1px solid #bec9d1; margin:0 1px 0 0; padding:1px 1px; font:bold 10px verdana,arial,sans-serif; color:#205c98; }
+#pagina ul.estados li a:hover { text-decoration:none; border-top:1px solid #8095a4; border-bottom:1px solid #8095a4; color:#000000; }
+#pagina .aviso { border:1px dotted #cc3300; font:bold 9px verdana,arial,sans-serif; padding:1px 4px; color:#cc3300; }
+.ads20 { margin-top:20px; }
+@media screen and (max-width:768px) {
+   #pagina ul.estados { display:none; }
+}
+</style>
+<div id="pagina">
+    <div class="ads_mobi"><div style="width:320px; height:100px; margin:20px auto 0 auto;"><ins class="adsbygoogle" style="display:inline-block;width:320px;height:100px" data-ad-client="ca-pub-2622407619291980" data-ad-slot="1797634041"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div></div>
+<div class="ads10"><div class="ads11"><ins class="adsbygoogle" style="display:inline-block;width:300px;height:250px" data-ad-client="ca-pub-2622407619291980" data-ad-slot="9825760010"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div><div class="ads12"><ins class="adsbygoogle" style="display:inline-block;width:300px;height:250px" data-ad-client="ca-pub-2622407619291980" data-ad-slot="9825760010"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div></div>
+
+    <h1></h1>
+    <div style="position: relative;">
+        <div style="position: absolute; right:0; top:-45px;"><div class="sharelink"><a href="#" onclick="shareLink(&quot;&quot;, &quot;&quot;, &quot;https://www.pciconcursos.com.br/concursos/previstos&quot;); return false;" rel="nofollow"><i class="fa-light fa-share-nodes"></i> </a></div></div>
+    </div>
+    <div class="breadcrumbs"><a href="https://www.pciconcursos.com.br" title="Início">Início</a> › <a href="https://www.pciconcursos.com.br/concursos/" title="Concursos">Concursos</a></div>
+    <div id="concursos">
+        
+        <ul class="link-i" style="margin-left:10px; margin-top:30px; margin-bottom:10px;">
+        <li><a href="https://www.pciconcursos.com.br/concursos/" style="color:red;"><i class="menu-i fa-kit fa-i-br" style="font-size:28px; color:#205c98;"></i>Lista geral de concursos (clique aqui)</a></li>
+            <li><a href="https://www.pciconcursos.com.br/cargos/"><i class="menu-i fas fa-briefcase" style="font-size:18px; color:#205c98;"></i>Pesquisa por Cargos</a></li>
+            <li><a href="https://www.pciconcursos.com.br/provas/"><i class="menu-i fas fa-file-alt" style="font-size:18px; color:#205c98;"></i>Encontre Provas</a></li></ul><p style="padding:60px; text-align:center; font:bold 16px verdana,arial,sans-serif; color:#ff0000;">Sua pesquisa não retornou nenhum resultado</p>
+    </div>
+    
+    
+    
+    <aside>
+<h2><i class="fas fa-newspaper mr-3"></i>Veja também:</h2>
+<ul class="link-d">
+<li><a href="https://www.pciconcursos.com.br/noticias/associacao-das-pioneiras-sociais-abre-processo-seletivo-para-analista-de-tecnologia-da-informacao" title="Estão abertas as oportunidades para profissionais de nível superior em diversas capitais com remuneração inicial de R$ 14.972,56. A seleção contempla áreas de desenvolvimento e infraestrutura." class="n296663">Associação das Pioneiras Sociais abre processo seletivo para analista de tecnologia da informação</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/saa-ms-abre-processo-seletivo-com-salarios-de-ate-10354" title="Oportunidade para profissionais de nível superior em diversas áreas como gestão, tecnologia e engenharia. A seleção conta com provas objetivas e de títulos para preenchimento imediato e reserva." class="n296620">SAA MS abre processo seletivo com salários de até R$ 10.354,29</a></li>
+</ul>
+</aside>
+
+    <aside>
+<h2><i class="fas fa-star mr-3"></i>Destaques:</h2>
+<ul class="link-d">
+<li><a href="https://www.pciconcursos.com.br/noticias/saa-ms-abre-processo-seletivo-com-salarios-de-ate-10354" title="Oportunidade para profissionais de nível superior em diversas áreas como gestão, tecnologia e engenharia. A seleção conta com provas objetivas e de títulos para preenchimento imediato e reserva." class="n296620">SAA MS abre processo seletivo com salários de até R$ 10.354,29</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/coren-sp-abre-concurso-com-76-vagas-e-salarios-de-ate-10692" title="Oportunidades contemplam 76 vagas imediatas e cadastro reserva em diversos cargos com salários de até R$ 10.692,00, além de benefícios como vale-refeição diário de R$ 69,27 e auxílio-alimentação mensal." class="n297005">Coren - SP abre concurso com 76 vagas e salários de até R$ 10.692,00</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/prefeitura-de-praia-grande-sp-abre-concurso-publico-para-diversos-cargos" title="Oportunidades contemplam os níveis fundamental, médio, técnico e superior, com jornadas de até 44 horas semanais. A seleção conta com etapas de prova objetiva e prova prática." class="n296849">Prefeitura de Praia Grande - SP abre concurso público para diversos cargos</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/prefeitura-de-campinas-sp-abre-100-vagas-para-guarda-municipal-de-3-classe" title="Oportunidade exige ensino médio completo e oferece vencimento de R$ 3.796,61, somado ao auxílio-alimentação de R$ 2.150,12. A seleção inclui etapas de prova objetiva, exame antropométrico, teste de aptidão física e avaliação psicológica." class="n296588">Prefeitura de Campinas - SP abre 100 vagas para Guarda Municipal de 3ª Classe</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/cetesb-sp-abre-concursos-publicos-para-diversos-cargos" title="As oportunidades abrangem diversas áreas de atuação para profissionais com ensino médio, técnico ou superior, oferecendo remunerações iniciais que variam entre R$ 5.614,38 e R$ 8.971,98 para jornadas de 40 horas semanais." class="n296537">CETESB - SP abre concursos públicos para diversos cargos</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/sp-aguas-sp-abre-concurso-publico-com-salarios-de-ate-12070" title="Estão abertas as vagas para profissionais com ensino superior em diversas áreas de atuação. A seleção ocorrerá por meio de prova objetiva, prova discursiva e avaliação de títulos." class="n296536">SP-Águas - SP abre concurso público com salários de até R$ 12.070,00</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/prefeitura-de-jandira-sp-abre-quatro-concursos-com-1380-vagas-e-salarios-de-ate-12-mil" title="Estão abertas 1.380 vagas em diversos níveis de escolaridade com salários que chegam a R$ 12.213,03. As oportunidades abrangem áreas como saúde, educação e administrativa, incluindo funções para médicos, professores e agentes." class="n296465">Prefeitura de Jandira - SP abre quatro concursos com 1.380 vagas e salários de até R$ 12 mil</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/pm-sp-edital-de-concurso-publico-oferece-2000-vagas-para-aluno-soldado" title="Excelente oportunidade para quem possui ensino médio completo e busca estabilidade, com remuneração inicial de R$ 5.482,51 e reserva de vagas para pessoas com deficiência em diversas etapas de avaliação técnica." class="n296396">PM - SP: Edital de concurso público oferece 2.000 vagas para Aluno-Soldado <span style="font-size:0.65rem;" class="badge-outline badge-outline-success">prorrogado</span></a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/prefeitura-de-guaratingueta-sp-abre-concurso-publico-com-salarios-de-ate-18540" title="Oportunidades abrangem cargos de nível fundamental, médio, técnico e superior. A seleção inclui etapas de prova objetiva, prova de títulos e prova prático-profissional, conforme a função." class="n296373">Prefeitura de Guaratinguetá - SP abre concurso público com salários de até R$ 18.540,71</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/prefeitura-de-birigui-sp-abre-concurso-publico-com-salarios-de-ate-13881" title="Oportunidades abrangem cargos de nível fundamental, médio, técnico e superior. A seleção inclui etapas de prova objetiva, prova discursiva, prova prática e teste de aptidão física, conforme a função." class="n296057">Prefeitura de Birigui - SP abre concurso público com salários de até R$ 13.881,85</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/tjsp-sp-abre-concursos-com-salarios-de-ate-10276-para-oficial-e-escrevente" title="Oportunidades contemplam cargos de níveis médio e superior com remunerações que chegam a R$ 10.276,04, além de benefícios. A seleção contará com provas objetivas e discursivas para formação de cadastro de reserva e preenchimento de vagas imediatas." class="n295975">TJSP - SP abre concursos com salários de até R$ 10.276,04 para Oficial e Escrevente</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/mobi-rio-rj-abre-processo-seletivo-com-100-vagas-para-motorista-padron" title="Oportunidades exigem apenas ensino fundamental incompleto e oferecem remuneração de R$ 3.592,09, além de benefícios como vale-alimentação de R$ 700,00, seguro de vida e plano odontológico para profissionais do transporte." class="n297114">Mobi-Rio - RJ abre processo seletivo com 100 vagas para motorista Padron</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-goncalo-rj-suspende-cronograma-e-vai-prorrogar-inscricoes-de-concursos-para-guarda-municipal" title="Oportunidades para ensino médio e superior oferecem salários de até R$ 4.535,54 e contam com nova janela de inscrições de 30 dias após decisão judicial. O certame terá etapas de prova objetiva, teste físico e curso de formação para o provimento dos cargos." class="n295356">Prefeitura de São Gonçalo - RJ suspende cronograma e vai prorrogar inscrições de concursos para Guarda Municipal <span style="font-size:0.65rem;" class="badge-outline badge-outline-success">prorrogado</span></a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/prefeitura-de-paraguacu-mg-abre-concurso-publico-com-salarios-de-ate-20128" title="Oportunidades abrangem cargos de nível fundamental, médio, técnico e superior. A seleção conta com provas objetivas e etapas específicas para funções de segurança e educação." class="n295750">Prefeitura de Paraguaçu - MG abre concurso público com salários de até R$ 20.128,27</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-luzia-mg-abre-concurso-publico-com-salarios-de-ate-8628" title="Oportunidades contemplam cargos de nível fundamental, médio, técnico e superior. A seleção inclui provas objetivas, discursivas e de títulos." class="n295546">Prefeitura de Santa Luzia - MG abre concurso público com salários de até R$ 8.628,87</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/hospital-municipal-dr-gil-alves-mg-abre-concurso-com-salarios-de-ate-7950" title="Oportunidades abrangem todos os níveis de escolaridade, com seleção realizada por prova objetiva e análise de títulos para cargos específicos." class="n295252">Hospital Municipal Dr. Gil Alves - MG abre concurso com salários de até R$ 7.950,00</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/pmmg-abre-concurso-com-90-vagas-para-o-curso-de-formacao-de-oficiais" title="Oportunidades exigem bacharelado em Direito e oferecem remuneração inicial de R$ 7.912,17, com benefícios como assistência médica e odontológica, além de chance de promoção com salários de até R$ 12.170,61 após a formatura." class="n294924">PMMG abre concurso com 90 vagas para o Curso de Formação de Oficiais</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/camara-de-sao-francisco-do-sul-sc-retifica-edital-de-concurso-publico" title="Oportunidades contemplam cargos de nível fundamental, médio e superior, com jornadas de 30 horas semanais. A seleção contará com provas objetivas e práticas, além de análise de títulos." class="n296250">Câmara de São Francisco do Sul - SC retifica edital de concurso público</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/prefeitura-de-aparecida-de-goiania-go-abre-concurso-publico-com-vagas-na-area-da-educacao" title="Oportunidades abrangem diversos cargos como agente educativo e professor de variadas disciplinas. A seleção contará com provas objetivas, redação e análise de títulos, oferecendo jornadas de 30 horas semanais e salários de até R$ 4.508,28." class="n295543">Prefeitura de Aparecida de Goiânia - GO abre concurso público com vagas na área da educação</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/prefeitura-de-barra-do-garcas-mt-abre-concurso-publico-com-vagas-na-educacao" title="Oportunidades contemplam cargos de nível médio e superior com ganhos de até R$ 5.771,96. A seleção inclui vagas para professores e profissionais de apoio, com aplicação de provas objetivas, redação e análise de títulos." class="n296677">Prefeitura de Barra do Garças - MT abre concurso público com vagas na educação</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/policia-civil-do-estado-do-acre-pcac-e-sead-ac-abrem-concurso-publico-com-salarios-de-ate-19505" title="Oportunidades contemplam cargos de nível superior em diversas cidades. A seleção inclui provas objetivas e discursivas, avaliação de aptidão física e investigação social." class="n296466">Polícia Civil do Estado do Acre (PCAC) e SEAD - AC abrem concurso público com salários de até R$ 19.505,66</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/prefeitura-de-maraba-pa-abre-concurso-publico-para-guarda-municipal" title="Oportunidade exige ensino médio completo e oferece salário de R$ 2.076,40 mais vantagens legais para jornada de 40 horas semanais. A seleção conta com provas objetivas, testes físicos e curso de formação profissional." class="n296580">Prefeitura de Marabá - PA abre concurso público para Guarda Municipal</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/prefeitura-de-marituba-pa-reabre-inscricoes-de-concurso-publico-para-guarda-civil" title="Há 60 vagas disponíveis para o cargo, com remuneração mensal de R$ 1,8 mil; veja mais detalhes" class="n275618">Prefeitura de Marituba - PA reabre inscrições de concurso público para Guarda Civil <span style="font-size:0.65rem;" class="badge-outline badge-outline-info">reaberto</span></a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-miguel-dos-milagres-al-abre-concurso-com-232-vagas-e-salarios-de-ate-10-mil" title="Oportunidades contemplam todos os níveis de escolaridade com salários que chegam a R$ 10.000,00, além de gratificações de até 60%. A seleção contará com provas objetivas, análise de títulos e testes de aptidão física." class="n296905">Prefeitura de São Miguel dos Milagres - AL abre concurso com 232 vagas e salários de até R$ 10 mil</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/prefeitura-de-boa-viagem-ce-abre-concurso-publico-com-vagas-para-diversas-areas-de-atuacao" title="Oportunidade para profissionais de todos os níveis de escolaridade com salários que chegam a R$ 14.718,92. Estão disponíveis postos para médicos, professores, agentes administrativos, entre outros cargos." class="n296434">Prefeitura de Boa Viagem - CE abre concurso público com vagas para diversas áreas de atuação</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/sead-ma-abre-concurso-publico-com-salarios-de-ate-14950" title="Oportunidades contemplam cargos de nível médio e superior em diversas áreas. A seleção contará com provas objetivas, discursivas e avaliação de títulos." class="n296777">SEAD - MA abre concurso público com salários de até R$ 14.950,78</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-mateus-do-maranhao-ma-abre-tres-concursos-publicos-com-diversas-vagas" title="Oportunidades abrangem cargos de nível fundamental a superior, com salários de até R$ 5.130,65. As seleções incluem provas objetivas, de títulos e testes físicos." class="n296696">Prefeitura de São Mateus do Maranhão - MA abre três concursos públicos com diversas vagas</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/camara-de-petrolina-pe-abre-concurso-publico-com-salarios-de-ate-8561" title="Oportunidade para profissionais de nível médio e superior com jornada de 30 horas semanais. O certame oferece vagas para diversos cargos, como Analista, Técnico e Procurador." class="n296456">Câmara de Petrolina - PE abre concurso público com salários de até R$ 8.561,42</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/secretaria-de-defesa-social-e-de-administracao-pe-retificam-concurso-para-a-policia-civil" title="Oportunidades de nível superior oferecem remunerações que chegam a R$ 13.560,00. O certame conta com etapas de provas objetivas, discursivas, testes físicos e investigação social para todos os cargos." class="n295623">Secretaria de Defesa Social e de Administração - PE retificam concurso para a Polícia Civil</a></li>
+</ul>
+</aside>
+
+    <div style="padding-bottom:10px;">
+        <div class="container text-center my-4">
+    <ul class="nav justify-content-center flex-wrap">
+        <li class="nav-item mx-1 my-1">
+            <a class="btn btn-outline-pci btn-sm m_nacional" style="padding-bottom:0.30rem;" href="https://www.pciconcursos.com.br/noticias/nacional/">
+                <i class="fa-light fa-flag" style="font-size:16px;"></i> Nacional
+            </a>
+        </li>
+        <li class="nav-item mx-1 my-1">
+            <a class="btn btn-outline-pci btn-sm m_sudeste" style="" href="https://www.pciconcursos.com.br/noticias/sudeste/">
+                <i class="fa-kit fa-i-sudeste-light" style="font-size:22px; vertical-align:-3px;"></i> Sudeste
+            </a>
+        </li>
+        <li class="nav-item mx-1 my-1">
+            <a class="btn btn-outline-pci btn-sm m_sul" style="" href="https://www.pciconcursos.com.br/noticias/sul/">
+                <i class="fa-kit fa-i-sul-light" style="font-size:22px; vertical-align:-3px;"></i> Sul
+            </a>
+        </li>
+        <li class="nav-item mx-1 my-1">
+            <a class="btn btn-outline-pci btn-sm m_centrooeste" style="" href="https://www.pciconcursos.com.br/noticias/centrooeste/">
+                <i class="fa-kit fa-i-centrooeste-light" style="font-size:22px; vertical-align:-3px;"></i> Centro-Oeste
+            </a>
+        </li>
+        <li class="nav-item mx-1 my-1">
+            <a class="btn btn-outline-pci btn-sm m_norte" style="" href="https://www.pciconcursos.com.br/noticias/norte/">
+                <i class="fa-kit fa-i-norte-light" style="font-size:22px; vertical-align:-3px;"></i> Norte
+            </a>
+        </li>
+        <li class="nav-item mx-1 my-1">
+            <a class="btn btn-outline-pci btn-sm m_nordeste" style="" href="https://www.pciconcursos.com.br/noticias/nordeste/">
+                <i class="fa-kit fa-i-nordeste-light" style="font-size:22px; vertical-align:-3px;"></i> Nordeste
+            </a>
+        </li>
+    </ul>
+</div>
+    </div>
+    <div class="ads30"><div class="ads31"><ins class="adsbygoogle" style="display:inline-block;width:300px;height:250px" data-ad-client="ca-pub-2622407619291980" data-ad-slot="9825760010"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div></div>
+
+</div>    </div>
+    <div id="lateral">
+        <div id="lateralnoticias">
+            <ul id="lista_lateral_noticias" class="lateral_social">
+                <li><a href="https://www.pciconcursos.com.br/noticias/saa-ms-abre-processo-seletivo-com-salarios-de-ate-10354"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4//8/AwAI/AL+hc2rNAAAAABJRU5ErkJggg=="  data-src="https://cdn.pci.app.br/img/c/71a338bde5bb61cb2f55d20358ba7e5c.png" style="height:35px; width:auto; max-width:60px;" class="lazyload"><br>SAA MS abre processo seletivo com salários de até R$ 10.354,29</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/coren-sp-abre-concurso-com-76-vagas-e-salarios-de-ate-10692"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4//8/AwAI/AL+hc2rNAAAAABJRU5ErkJggg=="  data-src="https://cdn.pci.app.br/img/c/491e013d0c8795de9ed959ed580eeeda.png" style="height:35px; width:auto; max-width:60px;" class="lazyload"><br>Coren - SP abre concurso com 76 vagas e salários de até R$ 10.692,00</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/prefeitura-de-praia-grande-sp-abre-concurso-publico-para-diversos-cargos"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4//8/AwAI/AL+hc2rNAAAAABJRU5ErkJggg=="  data-src="https://cdn.pci.app.br/img/c/eeb17432b9d9331629511c105e571865.png" style="height:35px; width:auto; max-width:60px;" class="lazyload"><br>Prefeitura de Praia Grande - SP abre concurso público para diversos cargos</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/prefeitura-de-praia-grande-sp-abre-concurso-publico-para-professores"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4//8/AwAI/AL+hc2rNAAAAABJRU5ErkJggg=="  data-src="https://cdn.pci.app.br/img/c/eeb17432b9d9331629511c105e571865.png" style="height:35px; width:auto; max-width:60px;" class="lazyload"><br>Prefeitura de Praia Grande - SP abre concurso público para professores</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/prefeitura-de-campinas-sp-abre-100-vagas-para-guarda-municipal-de-3-classe"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4//8/AwAI/AL+hc2rNAAAAABJRU5ErkJggg=="  data-src="https://cdn.pci.app.br/img/c/3f099c6633d7fa72becc48d618002f02.png" style="height:35px; width:auto; max-width:60px;" class="lazyload"><br>Prefeitura de Campinas - SP abre 100 vagas para Guarda Municipal de 3ª Classe</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/cetesb-sp-abre-concursos-publicos-para-diversos-cargos"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4//8/AwAI/AL+hc2rNAAAAABJRU5ErkJggg=="  data-src="https://cdn.pci.app.br/img/c/e8de253e54617c2ec4e4e1340e6d80d2.png" style="height:35px; width:auto; max-width:60px;" class="lazyload"><br>CETESB - SP abre concursos públicos para diversos cargos</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/sp-aguas-sp-abre-concurso-publico-com-salarios-de-ate-12070"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4//8/AwAI/AL+hc2rNAAAAABJRU5ErkJggg=="  data-src="https://cdn.pci.app.br/img/c/445d8016e48f226d6e228b8c0dcd1b7e.png" style="height:35px; width:auto; max-width:60px;" class="lazyload"><br>SP-Águas - SP abre concurso público com salários de até R$ 12.070,00</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/prefeitura-de-jandira-sp-abre-quatro-concursos-com-1380-vagas-e-salarios-de-ate-12-mil"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4//8/AwAI/AL+hc2rNAAAAABJRU5ErkJggg=="  data-src="https://cdn.pci.app.br/img/c/f5e9eb16c240b995b5320a329f9c8af9.png" style="height:35px; width:auto; max-width:60px;" class="lazyload"><br>Prefeitura de Jandira - SP abre quatro concursos com 1.380 vagas e salários de até R$ 12 mil</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/pm-sp-edital-de-concurso-publico-oferece-2000-vagas-para-aluno-soldado"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4//8/AwAI/AL+hc2rNAAAAABJRU5ErkJggg=="  data-src="https://cdn.pci.app.br/img/c/6a2e53de62a64be38dba49d6b7bddcbc.png" style="height:35px; width:auto; max-width:60px;" class="lazyload"><br>PM - SP: Edital de concurso público oferece 2.000 vagas para Aluno-Soldado</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/prefeitura-de-guaratingueta-sp-abre-concurso-publico-com-salarios-de-ate-18540"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4//8/AwAI/AL+hc2rNAAAAABJRU5ErkJggg=="  data-src="https://cdn.pci.app.br/img/c/77c7c91db4504a337a5b59b1eedb5d57.png" style="height:35px; width:auto; max-width:60px;" class="lazyload"><br>Prefeitura de Guaratinguetá - SP abre concurso público com salários de até R$ 18.540,71</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/prefeitura-de-birigui-sp-abre-concurso-publico-com-salarios-de-ate-13881"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4//8/AwAI/AL+hc2rNAAAAABJRU5ErkJggg=="  data-src="https://cdn.pci.app.br/img/c/acecfb0e9940bea842595bb317f7a9b7.png" style="height:35px; width:auto; max-width:60px;" class="lazyload"><br>Prefeitura de Birigui - SP abre concurso público com salários de até R$ 13.881,85</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/tjsp-sp-abre-concursos-com-salarios-de-ate-10276-para-oficial-e-escrevente"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4//8/AwAI/AL+hc2rNAAAAABJRU5ErkJggg=="  data-src="https://cdn.pci.app.br/img/c/eda04dace7a00dc91f73ab602ab07ae1.png" style="height:35px; width:auto; max-width:60px;" class="lazyload"><br>TJSP - SP abre concursos com salários de até R$ 10.276,04 para Oficial e Escrevente</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/mobi-rio-rj-abre-processo-seletivo-com-100-vagas-para-motorista-padron"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4//8/AwAI/AL+hc2rNAAAAABJRU5ErkJggg=="  data-src="https://cdn.pci.app.br/img/c/2c6c02b67685dbd99bdbe399c0058587.png" style="height:35px; width:auto; max-width:60px;" class="lazyload"><br>Mobi-Rio - RJ abre processo seletivo com 100 vagas para motorista Padron</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-joao-de-meriti-rj-abre-concurso-publico-para-professores"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4//8/AwAI/AL+hc2rNAAAAABJRU5ErkJggg=="  data-src="https://cdn.pci.app.br/img/c/e716ebb445e5d0612a290c9fbf68828f.png" style="height:35px; width:auto; max-width:60px;" class="lazyload"><br>Prefeitura de São João de Meriti - RJ abre concurso público para professores</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-goncalo-rj-suspende-cronograma-e-vai-prorrogar-inscricoes-de-concursos-para-guarda-municipal"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4//8/AwAI/AL+hc2rNAAAAABJRU5ErkJggg=="  data-src="https://cdn.pci.app.br/img/c/dbb2a87eae8da19d1d1fa13f4821e4ba.png" style="height:35px; width:auto; max-width:60px;" class="lazyload"><br>Prefeitura de São Gonçalo - RJ suspende cronograma e vai prorrogar inscrições de concursos para Guarda Municipal</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/prefeitura-de-paraguacu-mg-abre-concurso-publico-com-salarios-de-ate-20128"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4//8/AwAI/AL+hc2rNAAAAABJRU5ErkJggg=="  data-src="https://cdn.pci.app.br/img/c/13827fa35802c6059f23529f9d6562aa.png" style="height:35px; width:auto; max-width:60px;" class="lazyload"><br>Prefeitura de Paraguaçu - MG abre concurso público com salários de até R$ 20.128,27</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-luzia-mg-abre-concurso-publico-com-salarios-de-ate-8628"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4//8/AwAI/AL+hc2rNAAAAABJRU5ErkJggg=="  data-src="https://cdn.pci.app.br/img/c/235304f35049dd093385cd614f9c28c0.png" style="height:35px; width:auto; max-width:60px;" class="lazyload"><br>Prefeitura de Santa Luzia - MG abre concurso público com salários de até R$ 8.628,87</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/hospital-municipal-dr-gil-alves-mg-abre-concurso-com-salarios-de-ate-7950"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4//8/AwAI/AL+hc2rNAAAAABJRU5ErkJggg=="  data-src="https://cdn.pci.app.br/img/c/beca403b62bc376e3831605ce9b53744.png" style="height:35px; width:auto; max-width:60px;" class="lazyload"><br>Hospital Municipal Dr. Gil Alves - MG abre concurso com salários de até R$ 7.950,00</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/pmmg-abre-concurso-com-90-vagas-para-o-curso-de-formacao-de-oficiais"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4//8/AwAI/AL+hc2rNAAAAABJRU5ErkJggg=="  data-src="https://cdn.pci.app.br/img/c/481ff05e934b984bc49e944876cfa2fb.png" style="height:35px; width:auto; max-width:60px;" class="lazyload"><br>PMMG abre concurso com 90 vagas para o Curso de Formação de Oficiais</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/camara-de-sao-francisco-do-sul-sc-retifica-edital-de-concurso-publico"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4//8/AwAI/AL+hc2rNAAAAABJRU5ErkJggg=="  data-src="https://cdn.pci.app.br/img/c/dfcf1f0904806be7b35e2852c91a34f2.png" style="height:35px; width:auto; max-width:60px;" class="lazyload"><br>Câmara de São Francisco do Sul - SC retifica edital de concurso público</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/prefeitura-de-aparecida-de-goiania-go-abre-concurso-publico-com-vagas-na-area-da-educacao"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4//8/AwAI/AL+hc2rNAAAAABJRU5ErkJggg=="  data-src="https://cdn.pci.app.br/img/c/5f668bcb089e211beb1b13d900dedf68.png" style="height:35px; width:auto; max-width:60px;" class="lazyload"><br>Prefeitura de Aparecida de Goiânia - GO abre concurso público com vagas na área da educação</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/prefeitura-de-barra-do-garcas-mt-abre-concurso-publico-com-vagas-na-educacao"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4//8/AwAI/AL+hc2rNAAAAABJRU5ErkJggg=="  data-src="https://cdn.pci.app.br/img/c/ede76f09deee498de90d61b068074f94.png" style="height:35px; width:auto; max-width:60px;" class="lazyload"><br>Prefeitura de Barra do Garças - MT abre concurso público com vagas na educação</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/policia-civil-do-estado-do-acre-pcac-e-sead-ac-abrem-concurso-publico-com-salarios-de-ate-19505"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4//8/AwAI/AL+hc2rNAAAAABJRU5ErkJggg=="  data-src="https://cdn.pci.app.br/img/c/9b2c82c37fae0d015dedb46c6b92fab7.png" style="height:35px; width:auto; max-width:60px;" class="lazyload"><br>Polícia Civil do Estado do Acre (PCAC) e SEAD - AC abrem concurso público com salários de até R$ 19.505,66</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/prefeitura-de-maraba-pa-abre-concurso-publico-para-guarda-municipal"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4//8/AwAI/AL+hc2rNAAAAABJRU5ErkJggg=="  data-src="https://cdn.pci.app.br/img/c/c49c2e64bbf7a94ab3ac4cdaf186325d.png" style="height:35px; width:auto; max-width:60px;" class="lazyload"><br>Prefeitura de Marabá - PA abre concurso público para Guarda Municipal</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/prefeitura-de-marituba-pa-reabre-inscricoes-de-concurso-publico-para-guarda-civil"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4//8/AwAI/AL+hc2rNAAAAABJRU5ErkJggg=="  data-src="https://cdn.pci.app.br/img/c/4d879894df065cc1a5acef01c1249e67.png" style="height:35px; width:auto; max-width:60px;" class="lazyload"><br>Prefeitura de Marituba - PA reabre inscrições de concurso público para Guarda Civil</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-miguel-dos-milagres-al-abre-concurso-com-232-vagas-e-salarios-de-ate-10-mil"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4//8/AwAI/AL+hc2rNAAAAABJRU5ErkJggg=="  data-src="https://cdn.pci.app.br/img/c/6946ef23b2d9104f3c9cfe344b86ded3.png" style="height:35px; width:auto; max-width:60px;" class="lazyload"><br>Prefeitura de São Miguel dos Milagres - AL abre concurso com 232 vagas e salários de até R$ 10 mil</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/prefeitura-de-boa-viagem-ce-abre-concurso-publico-com-vagas-para-diversas-areas-de-atuacao"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4//8/AwAI/AL+hc2rNAAAAABJRU5ErkJggg=="  data-src="https://cdn.pci.app.br/img/c/3592f6a4cf74218f10f2b9f965522eb4.png" style="height:35px; width:auto; max-width:60px;" class="lazyload"><br>Prefeitura de Boa Viagem - CE abre concurso público com vagas para diversas áreas de atuação</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/sead-ma-abre-concurso-publico-com-salarios-de-ate-14950"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4//8/AwAI/AL+hc2rNAAAAABJRU5ErkJggg=="  data-src="https://cdn.pci.app.br/img/c/b93324bf0aa21947a0f041edbcf26bff.png" style="height:35px; width:auto; max-width:60px;" class="lazyload"><br>SEAD - MA abre concurso público com salários de até R$ 14.950,78</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-mateus-do-maranhao-ma-abre-tres-concursos-publicos-com-diversas-vagas"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4//8/AwAI/AL+hc2rNAAAAABJRU5ErkJggg=="  data-src="https://cdn.pci.app.br/img/c/a88a269f2c8ea3030614ed8205cfb5ec.png" style="height:35px; width:auto; max-width:60px;" class="lazyload"><br>Prefeitura de São Mateus do Maranhão - MA abre três concursos públicos com diversas vagas</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/camara-de-petrolina-pe-abre-concurso-publico-com-salarios-de-ate-8561"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4//8/AwAI/AL+hc2rNAAAAABJRU5ErkJggg=="  data-src="https://cdn.pci.app.br/img/c/d51ab94d154f371003912f9a9d3a89ae.png" style="height:35px; width:auto; max-width:60px;" class="lazyload"><br>Câmara de Petrolina - PE abre concurso público com salários de até R$ 8.561,42</a></li>
+<li><a href="https://www.pciconcursos.com.br/noticias/secretaria-de-defesa-social-e-de-administracao-pe-retificam-concurso-para-a-policia-civil"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4//8/AwAI/AL+hc2rNAAAAABJRU5ErkJggg=="  data-src="https://cdn.pci.app.br/img/c/36ff12caca1930152743d7eea8292080.png" style="height:35px; width:auto; max-width:60px;" class="lazyload"><br>Secretaria de Defesa Social e de Administração - PE retificam concurso para a Polícia Civil</a></li>
+            </ul>
+        </div>
+    </div>
+    <div id="footer">
+        <div>
+            <div class="footer-politica-de-privacidade"><a href="https://www.pciconcursos.com.br/politica-de-privacidade">Política de
+                    Privacidade e Cancelamento</a></div>
+            <div class="footer-copyright">2000-2026 PCI Concursos ®</div>
+            <div class="footer-redes-sociais">
+                <a target="_blank" href="https://t.me/pciconcursos" style="background-color:#0088cc;"
+                   title="Telegram"><i class="fas fa-paper-plane" style="font-size:12px;"></i></a>
+                <a target="_blank" href="https://www.facebook.com/pciconcursos" style="background-color:#3b5998;"
+                   title="Facebook"><i class="fab fa-facebook-f" style="font-size:18px;"></i></a>
+                <a target="_blank" href="https://www.linkedin.com/company/pciconcursos/posts/"
+                   style="background-color:#0077B5;" title="Linkedin"><i class="fab fa-linkedin-in"
+                                                                         style="font-size:18px;"></i></a>
+                <a target="_blank" href="https://x.com/pciconcursos" style="background-color:#000000;" title="X"><i
+                            class="fab fa-x-twitter" style="font-size:16px;"></i></a>
+                <a target="_blank" href="https://www.instagram.com/pciconcursos_oficial"
+                   style="background-color:#C13584;" title="Instagram"><i class="fab fa-instagram"
+                                                                          style="font-size:18px; margin-top:1px;"></i></a>
+            </div>
+            <div id="lgpd" style="display:none;"></div>
+        </div>
+    </div>
+</div>
+<script src="https://www.pciconcursos.com.br/js/jquery.slicknav.min.js"></script>
+<script src="https://www.pciconcursos.com.br/js/js.cookie.min.js"></script>
+<script src="https://www.pciconcursos.com.br/js/site.js?31996100"></script>
+<script src="https://www.pciconcursos.com.br/js/popper.min.js"></script>
+<script src="https://www.pciconcursos.com.br/js/bootstrap.js"></script>
+<script src="https://www.pciconcursos.com.br/js/concursos.js?31996100"></script>
+<link rel="stylesheet" href="https://www.pciconcursos.com.br/icons?s=noticias&h=dea3f95de99bee0a7e3fe7a1b753b9e931bf2cd0962eb2f144fd330bd39f8028&n=296663:296620:296620:297005:296849:296588:296537:296536:296465:296396:296373:296057:295975:297114:295356:295750:295546:295252:294924:296250:295543:296677:296466:296580:275618:296905:296434:296777:296696:296456:295623">
+
+<script>if ('serviceWorker' in navigator && location.hostname === 'www.pciconcursos.com.br') { navigator.serviceWorker.register('/sw.js').catch(() => {}); }</script>
+<script src="https://www.pciconcursos.com.br/js/lazy.js" defer></script>
+<script src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2622407619291980" crossorigin="anonymous" defer></script>
+<script src="https://www.googletagmanager.com/gtag/js?id=G-ELMBY7KMP0" defer></script>
+<script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-ELMBY7KMP0');
+</script></body>
+</html>
