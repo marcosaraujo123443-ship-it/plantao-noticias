@@ -1,0 +1,14 @@
+name: diag
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          mkdir -p /tmp/out; cd /tmp/out
+          curl -sS -D h.txt https://plantaoinforma.com.br/api/aovivo -o av.json || true
+          curl -sS -o /dev/null -w "%{http_code}\n" https://plantaoinforma.com.br/links/ > links.txt || true
+          git init -q && git checkout -q -b diag-dados && git add . && git -c user.name=diag -c user.email=diag@x commit -qm diag
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" diag-dados
