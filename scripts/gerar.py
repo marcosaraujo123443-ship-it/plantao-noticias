@@ -345,6 +345,13 @@ for s in SECOES:
 </div>'''
     if s == "Futebol":
         painel = '''<div class="painel" data-fut>
+  <section class="quadro av" data-av aria-live="polite">
+    <header><h3><i class="av-dot" aria-hidden="true"></i>Acontecendo agora</h3>
+      <div class="seg av-seg" role="group" aria-label="Jogos de hoje"><button class="on" data-avs="in" aria-pressed="true">Ao vivo</button><button data-avs="pre" aria-pressed="false">Mais tarde</button><button data-avs="post" aria-pressed="false">Encerrados</button></div>
+      <p class="per" data-avt>Carregando os jogos de hoje em todos os campeonatos…</p></header>
+    <div class="av-g" data-avl></div>
+    <p class="nota">Jogos de hoje em todos os campeonatos cobertos pela ESPN, atualizados a cada 30 segundos enquanto houver bola rolando. Toque em um jogo para abrir o lance a lance na ESPN.</p>
+  </section>
   <div class="filtros-uf fut-sel"><label>Campeonato <select data-liga aria-label="Escolher campeonato"></select></label></div>
   <div class="fut-g2">
   <section class="quadro" data-jogos>

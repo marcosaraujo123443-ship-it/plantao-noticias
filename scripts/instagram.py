@@ -246,6 +246,22 @@ def gerar(tipo):
                        "imagens": [os.path.basename(a) for a in arquivos], "alt": alt}, f, ensure_ascii=False, indent=1)
         print(f"{len(arquivos)} card(s) gerado(s) para {chave}\n\n{legenda}")
         sinal(True, "aula"); return
+    if tipo == "chamada":   # story de divulgação do conteúdo próprio (Explica e Análises), sem post no feed
+        import instagram_chamada as ch
+        m = ch.proxima(registro())
+        if not m:
+            print("Nada a publicar: nenhum conteúdo próprio novo sem story"); sinal(False); return
+        for antigo in os.listdir(PASTA) if os.path.isdir(PASTA) else []:
+            if antigo.startswith("chamada"): os.remove(os.path.join(PASTA, antigo))
+        os.makedirs(PASTA, exist_ok=True)
+        ch.story(m).save(os.path.join(PASTA, "chamada-story.png"), "PNG", optimize=True)
+        with open(os.path.join(PASTA, "chamada.json"), "w", encoding="utf-8") as f:
+            json.dump({"chave": m["chave"], "registro": "chamada", "so_story": True, "imagens": [], "story": "chamada-story.png",
+                       "legenda": "", "link": m["url"]}, f, ensure_ascii=False, indent=1)
+        print("Story de chamada:", m["chave"], m["url"])
+        if saida:
+            with open(saida, "a") as f: f.write("publicar=1\n")
+        return
     if tipo == "avulso":   # post pronto (imagens e legenda em posts/avulso.json), ex.: divulgação de uma análise
         import shutil
         raiz = os.path.dirname(PASTA)
@@ -346,13 +362,18 @@ def publicar(tipo):
     with open(os.path.join(PASTA, f"{tipo}.json"), encoding="utf-8") as f: info = json.load(f)
     tipo = info.get("registro", tipo)
     uid = None
-    if registro().get(tipo) == info["chave"] and not os.environ.get("IG_FORCAR"):
+    if info.get("so_story"): pass
+    elif registro().get(tipo) == info["chave"] and not os.environ.get("IG_FORCAR"):
         print("Instagram já tinha este post:", info["chave"])
     else:
         uid = conta()
         publicar_feed(uid, tipo, info)
     if info.get("story") and registro().get("story_" + tipo) != info["chave"]:
-        try: publicar_story(uid or conta(), tipo, info)
+        try:
+            publicar_story(uid or conta(), tipo, info)
+            if info.get("so_story"):
+                reg = registro(); reg["chamadas_feitas"] = (reg.get("chamadas_feitas", []) + [info["chave"]])[-60:]
+                with open(REGISTRO, "w", encoding="utf-8") as f: json.dump(reg, f, ensure_ascii=False, indent=1)
         except SystemExit as e: print("::warning::Story não publicado: " + str(e)[:400])
 
 def publicar_story(uid, tipo, info):
@@ -449,7 +470,8 @@ def publicar_facebook(tipo):
     with open(os.path.join(PASTA, f"{tipo}.json"), encoding="utf-8") as f: info = json.load(f)
     tipo = info.get("registro", tipo)
     pagina = os.environ["FB_PAGE_ID"].strip()
-    if registro().get("fb_" + tipo) == info["chave"] and not os.environ.get("IG_FORCAR"):
+    if info.get("so_story"): pass
+    elif registro().get("fb_" + tipo) == info["chave"] and not os.environ.get("IG_FORCAR"):
         print("Facebook já tinha este post:", info["chave"])
     else:
         publicar_facebook_feed(pagina, tipo, info)

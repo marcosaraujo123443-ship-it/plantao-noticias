@@ -529,6 +529,34 @@ def explica():
            '<p class="lead">Mudanças em leis, tributos, regras trabalhistas, benefícios e direitos explicadas em perguntas e respostas, '
            'a partir do Diário Oficial, da Receita Federal, do Planalto e dos tribunais superiores.</p><ul class="anl">' + lis + "</ul>", rodape="")
 
+def links():
+    """Página do link na bio (plantaoinforma.com.br/links): atalhos grandes para o conteúdo próprio mais recente."""
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from materias import ler_materias
+    MES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"]
+    utm = "?utm_source=instagram&utm_medium=bio"
+    def item(href, rot, tit, sub=""):
+        return (f'<a class="lk" href="{href}"><small>{e(rot)}</small><b>{e(tit)}</b>' + (f'<span>{e(sub)}</span>' if sub else "") + "</a>")
+    exp = ler_materias("explica")[:4]; anl = ler_materias("materias")[:4]
+    atalhos = [("../" + utm + "#resumo", "🎧 Ouça", "Resumo do Plantão", "As principais notícias do dia em texto e áudio"),
+               ("../" + utm + "#futebol", "⚽ Ao vivo", "Futebol: jogos de hoje", "Placar ao vivo de todos os campeonatos"),
+               ("../" + utm + "#concursos", "📝 Concursos", "Inscrições abertas e próximos concursos", ""),
+               ("../" + utm + "#indicadores", "📊 Economia", "Indicadores, Selic, inflação e dólar", "")]
+    corpo = ('<p class="lead">Escolha o que quer ler. Tudo atualizado de hora em hora.</p><div class="lks">'
+             + "".join(item(*a) for a in atalhos) + "</div>")
+    if exp:
+        corpo += '<h2>Explica Plantão</h2><div class="lks">' + "".join(
+            item(f"../explica/{m['slug']}{utm}", f"{m['dt'].day} {MES[m['dt'].month - 1]} · perguntas e respostas", m["titulo"]) for m in exp) + "</div>"
+    if anl:
+        corpo += '<h2>Análises do Plantão</h2><div class="lks">' + "".join(
+            item(f"../analises/{m['slug']}{utm}", f"{m['dt'].day} {MES[m['dt'].month - 1]} · {m['minutos']} min", m["titulo"]) for m in anl) + "</div>"
+    corpo += ('<style>.lks{display:grid;gap:10px;margin:8px 0 24px}.lk{display:grid;gap:3px;padding:14px 18px;border:1px solid var(--rule);'
+              'border-radius:16px;background:var(--card);text-decoration:none;color:var(--ink);transition:transform .15s,box-shadow .15s}'
+              '.lk:hover{transform:translateY(-2px);box-shadow:0 10px 24px -14px rgba(10,29,61,.35)}.lk small{font:700 12px system-ui;'
+              'letter-spacing:.04em;text-transform:uppercase;color:var(--brand)}.lk b{font:700 18px/1.3 Georgia,serif}.lk span{font-size:14px;color:var(--ink2)}</style>')
+    pagina("links/index.html", "Links do Plantão", "Atalhos para o conteúdo do Plantão Informa: resumo em áudio, Explica, análises, futebol ao vivo e concursos.",
+           corpo, rodape="")
+
 def express_pag():
     """Edições do Plantão Express (express_historico.json) em express/index.html."""
     hist = ler("express_historico.json")
@@ -552,6 +580,8 @@ def main():
     except Exception as ex: print("ERRO análises", ex)
     try: guias()
     except Exception as ex: print("ERRO guias", ex)
+    try: links()
+    except Exception as ex: print("ERRO links", ex)
     try: explica()
     except Exception as ex: print("ERRO explica", ex)
     for nome, f in (("estados.json", contas), ("futebol.json", futebol), ("agro.json", agro), ("mercado.json", mercado),

@@ -601,6 +601,29 @@ main.gut{gap:38px;grid-template-columns:minmax(0,1fr)}.pagina{grid-template-colu
 .pv-f{justify-self:start;font:700 11px var(--f-body);letter-spacing:.04em;text-transform:uppercase;padding:2px 9px;border-radius:999px;background:#e7ecf3;color:#475569}
 .pv-edital{background:#dcfce7;color:#166534}.pv-banca{background:#dbeafe;color:#1e40af}.pv-autorizado{background:#fef3c7;color:#92400e}
 [data-prev] .nota{padding:6px 16px 16px}[data-prev] .per{margin:0;font-size:13.5px;color:var(--ink-2)}
+
+/* ===== Acontecendo agora (todos os campeonatos) ===== */
+.av{margin-bottom:16px}
+.av h3{display:flex;align-items:center;gap:9px}
+.av-dot{width:10px;height:10px;border-radius:50%;background:#dc2626;position:relative;flex:none}
+.av-dot::after{content:"";position:absolute;inset:0;border-radius:50%;background:#dc2626;animation:pulso 1.6s ease-out infinite}
+.av-seg{display:flex;gap:6px;flex-wrap:wrap}.av-seg button:disabled{opacity:.45;cursor:default}.av-seg small{font:700 11px var(--f-mono);opacity:.75}
+.av-g{padding:4px 16px 8px;display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));align-items:start}
+.av-l{border:1px solid var(--rule-s);border-radius:14px;overflow:hidden;background:var(--card)}
+.av-l h4{margin:0;padding:8px 12px;font:700 13px var(--f-body);background:color-mix(in srgb,var(--fut) 9%,var(--card));color:var(--ink);display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.av-l.top h4{background:color-mix(in srgb,var(--fut) 18%,var(--card))}
+.av-l h4 small{font:500 11.5px var(--f-body);color:var(--ink-2)}
+.av-j{display:grid;grid-template-columns:62px minmax(0,1fr);grid-template-rows:auto auto;column-gap:10px;row-gap:3px;padding:9px 12px;border-top:1px solid var(--rule-s);text-decoration:none;color:var(--ink);transition:background .15s}
+.av-j:hover{background:color-mix(in srgb,var(--fut) 6%,var(--card))}
+.av-j>span:first-child{grid-row:1/3;align-self:center;font:600 12.5px var(--f-mono);color:var(--ink-2)}
+.av-min{color:#dc2626!important;font-weight:700!important}.av-fim{font-size:11.5px!important}
+.av-t{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:8px;align-items:center;font-size:14.5px}
+.av-t img{object-fit:contain}.av-t b{font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.av-t.v b{font-weight:700}
+.av-t em{font:700 15px var(--f-mono);font-style:normal;min-width:16px;text-align:right}
+.av-j.vivo .av-t em{color:var(--ink)}
+.av-j.gol{animation:golpisca 2.4s ease-out 1}
+@keyframes golpisca{0%,40%{background:color-mix(in srgb,#16a34a 22%,var(--card))}100%{background:transparent}}
+@media (prefers-reduced-motion:reduce){.av-dot::after,.av-j.gol{animation:none}}
 </style>
 
 <header class="topo">
@@ -693,6 +716,7 @@ main.gut{gap:38px;grid-template-columns:minmax(0,1fr)}.pagina{grid-template-colu
     if(rolar) window.scrollTo({top:0});
     if(id==='politica'&&window.carregarContas) window.carregarContas();
     if(id==='futebol'&&window.carregarFut) window.carregarFut();
+    if(id==='futebol'&&window.carregarAoVivo) window.carregarAoVivo();
     if(id==='mercado'&&window.carregarEco) window.carregarEco();
     if(id==='agro'&&window.carregarAgro) window.carregarAgro();
     if(id==='agro'&&window.carregarClimaAgro) window.carregarClimaAgro();
@@ -1285,6 +1309,49 @@ main.gut{gap:38px;grid-template-columns:minmax(0,1fr)}.pagina{grid-template-colu
   var NOMES_UF={BR:'Nacional',AC:'Acre',AL:'Alagoas',AP:'Amapá',AM:'Amazonas',BA:'Bahia',CE:'Ceará',DF:'Distrito Federal',ES:'Espírito Santo',GO:'Goiás',MA:'Maranhão',MT:'Mato Grosso',MS:'Mato Grosso do Sul',MG:'Minas Gerais',PA:'Pará',PB:'Paraíba',PR:'Paraná',PE:'Pernambuco',PI:'Piauí',RJ:'Rio de Janeiro',RN:'Rio Grande do Norte',RS:'Rio Grande do Sul',RO:'Rondônia',RR:'Roraima',SC:'Santa Catarina',SP:'São Paulo',SE:'Sergipe',TO:'Tocantins'};
   function hojeISO(){var d=new Date(Date.now()-3*3600e3);return d.toISOString().slice(0,10)}
   function dm(iso){return iso.slice(8,10)+'/'+iso.slice(5,7)}
+
+  /* Acontecendo agora: jogos de hoje em todos os campeonatos (/api/aovivo, função do Cloudflare sobre o placar geral da ESPN) */
+  var AV=null, AVS='in', AVT=null, AVM={};
+  function avEsc(u){return '<img src="'+esc(u||ESC0)+'" width="22" height="22" alt="" loading="lazy" onerror="this.onerror=null;this.src=ESC0">'}
+  function avJogo(j){
+    var h=new Date(j.data).toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit',timeZone:'America/Sao_Paulo'});
+    var vivo=j.estado==='in', fim=j.estado==='post', g=function(t){return t.gols==null||j.estado==='pre'?'':t.gols};
+    var st=vivo?'<span class="av-min">'+esc(j.relogio||'ao vivo')+'</span>':fim?'<span class="av-fim">'+esc(j.detalhe||'Encerrado')+'</span>':'<span class="av-hr">'+h+'</span>';
+    var gol=AVM[j.id]&&AVM[j.id]!==(j.casa.gols+'-'+j.fora.gols)&&vivo;
+    return '<a class="av-j'+(vivo?' vivo':'')+(gol?' gol':'')+'" href="'+esc(j.link)+'" target="_blank" rel="noopener">'+st+
+      '<span class="av-t'+(fim&&j.casa.venceu?' v':'')+'">'+avEsc(j.casa.escudo)+'<b>'+esc(j.casa.nome)+'</b><em>'+g(j.casa)+'</em></span>'+
+      '<span class="av-t'+(fim&&j.fora.venceu?' v':'')+'">'+avEsc(j.fora.escudo)+'<b>'+esc(j.fora.nome)+'</b><em>'+g(j.fora)+'</em></span></a>';
+  }
+  function avMostrar(){
+    var box=document.querySelector('[data-avl]'); if(!box||!AV) return;
+    var js=AV.jogos||[], cont={in:0,pre:0,post:0}; js.forEach(function(j){cont[j.estado]=(cont[j.estado]||0)+1});
+    if(AVS==='in'&&!cont.in&&!AV._escolhido) AVS=cont.pre?'pre':'post';
+    document.querySelectorAll('[data-avs]').forEach(function(b){var k=b.dataset.avs; b.classList.toggle('on',k===AVS); b.setAttribute('aria-pressed',k===AVS);
+      var n=b.querySelector('small')||b.appendChild(document.createElement('small')); n.textContent=cont[k]?' '+cont[k]:''; b.disabled=!cont[k]});
+    var l=js.filter(function(j){return j.estado===AVS});
+    l.sort(function(a,b){return a.prio-b.prio||a.liga.localeCompare(b.liga)||a.data.localeCompare(b.data)});
+    var grupos=[], ult=null; l.forEach(function(j){ if(!ult||ult.liga!==j.liga){ult={liga:j.liga,prio:j.prio,jogos:[]};grupos.push(ult)} ult.jogos.push(j)});
+    document.querySelector('[data-avt]').textContent=cont.in?(cont.in+' jogo'+(cont.in>1?'s':'')+' ao vivo agora · '+(js.length)+' hoje em '+new Set(js.map(function(j){return j.liga})).size+' campeonatos'):
+      (js.length?'Nenhum jogo rolando neste momento · '+js.length+' jogos hoje':'Nenhum jogo hoje nos campeonatos cobertos.');
+    box.innerHTML=grupos.map(function(gr){ var fases=Array.from(new Set(gr.jogos.map(function(j){return j.fase}).filter(Boolean)));
+      return '<div class="av-l'+(gr.prio<=2?' top':'')+'"><h4>'+esc(gr.liga)+(fases.length===1?' <small>'+esc(fases[0])+'</small>':'')+'</h4>'+gr.jogos.map(avJogo).join('')+'</div>'}).join('')
+      ||'<p class="jg-car">'+(AVS==='in'?'Nenhum jogo ao vivo agora.':AVS==='pre'?'Não há mais jogos previstos para hoje.':'Nenhum jogo encerrado hoje.')+'</p>';
+    js.forEach(function(j){AVM[j.id]=j.casa.gols+'-'+j.fora.gols});
+  }
+  function avCarregar(){
+    clearTimeout(AVT);
+    if(!/^https?:/.test(location.protocol)) return;
+    fetch('/api/aovivo',{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(d){
+      if(d&&d.jogos){ var esc0=AV&&AV._escolhido; AV=d; AV._escolhido=esc0; avMostrar(); }
+      var vivo=AV&&AV.jogos&&AV.jogos.some(function(j){return j.estado==='in'});
+      var aberta=document.querySelector('[data-av]'); aberta=aberta&&aberta.offsetParent!==null&&!document.hidden;
+      AVT=setTimeout(avCarregar, aberta?(vivo?30000:120000):300000);
+    }).catch(function(){ var t=document.querySelector('[data-avt]'); if(t&&!AV) t.textContent='Não foi possível carregar os jogos agora.'; AVT=setTimeout(avCarregar,60000); });
+  }
+  document.addEventListener('click',function(ev){ var b=ev.target.closest('[data-avs]'); if(b&&!b.disabled){AVS=b.dataset.avs; if(AV) AV._escolhido=1; avMostrar();} });
+  document.addEventListener('visibilitychange',function(){ if(!document.hidden&&AV&&document.querySelector('[data-av]').offsetParent!==null) avCarregar(); });
+  window.carregarAoVivo=avCarregar;
+  if((location.hash||'')==='#futebol') avCarregar();
 
   /* Concursos com inscrições abertas (concursos.json, do PCI Concursos) */
   var CONC=null, CO='prazo', CN=15;
