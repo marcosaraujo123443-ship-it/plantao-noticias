@@ -1,0 +1,17 @@
+name: diag
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          mkdir -p /tmp/out; cd /tmp/out
+          d=$(TZ=America/Sao_Paulo date +%Y%m%d)
+          curl -sS -m 40 -D h1.txt "https://site.api.espn.com/apis/site/v2/sports/soccer/all/scoreboard?dates=$d" -o all.json || true
+          curl -sS -m 40 "https://site.api.espn.com/apis/site/v2/sports/soccer/all/scoreboard" -o all2.json || true
+          curl -sS -m 40 -D h3.txt -H "Origin: https://plantaoinforma.com.br" "https://site.web.api.espn.com/apis/v2/scoreboard/header?sport=soccer&lang=pt&region=br" -o header.json || true
+          ls -la > idx.txt
+          git init -q && git checkout -q -b diag-dados && git add . && git -c user.name=diag -c user.email=diag@x commit -qm diag
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" diag-dados
