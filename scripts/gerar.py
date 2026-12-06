@@ -446,7 +446,11 @@ for s in SECOES:
   </section>
 </div>'''
     lista = f'<ol class="lista">{li or "<li><p>Sem notícias nesta atualização.</p></li>"}</ol>'
-    corpo = f'<div class="dupla">{painel}{lista}</div>' if s in ("Política", "Agro", "Mercado", "Concursos") or (s == "IA" and painel) else painel + lista
+    if s == "Futebol":   # "Acontecendo agora" no topo; abaixo, notícias à esquerda e central de jogos/tabelas à direita
+        i = painel.index('<section class="quadro av"'); j = painel.index("</section>", i) + len("</section>")
+        corpo = painel[i:j] + f'<div class="dupla fut-d">{painel[:i] + painel[j:]}{lista}</div>'
+    else:
+        corpo = f'<div class="dupla">{painel}{lista}</div>' if s in ("Política", "Agro", "Mercado", "Concursos") or (s == "IA" and painel) else painel + lista
     paginas += f'''<section class="pagina" id="pg-{slug(s)}" data-pg="{slug(s)}" hidden>
   <div class="sec-t s-{slug(s)}"><h2>{e(s)}</h2><span>{len(por_sec[s])} notícias</span></div>
   {corpo}

@@ -624,6 +624,10 @@ main.gut{gap:38px;grid-template-columns:minmax(0,1fr)}.pagina{grid-template-colu
 .av-j.gol{animation:golpisca 2.4s ease-out 1}
 @keyframes golpisca{0%,40%{background:color-mix(in srgb,#16a34a 22%,var(--card))}100%{background:transparent}}
 @media (prefers-reduced-motion:reduce){.av-dot::after,.av-j.gol{animation:none}}
+
+/* Futebol: notícias à esquerda, central de jogos e tabelas empilhadas à direita */
+.fut-d .fut-g2{grid-template-columns:minmax(0,1fr)!important}
+@media (min-width:1000px){.fut-d{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)}}
 </style>
 
 <header class="topo">
