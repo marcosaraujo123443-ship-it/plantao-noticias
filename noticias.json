@@ -1,5 +1,5 @@
 {
- "atualizado_utc": "2026-12-06T01:01:24Z",
+ "atualizado_utc": "2026-12-06T01:35:39Z",
  "secoes": [
   "Política",
   "IA",
@@ -408,7 +408,7 @@
    "tambem": [
     {
      "fonte": "Gazeta Esportiva",
-     "link": "https://www.gazetaesportiva.com/todas-as-noticias/renato-diz-que-palmeiras-e-mais-forte-mas-destaca-fator-psicologico-no-gremio-livre-leve-e-solto/"
+     "link": "https://www.gazetaesportiva.com/times/gremio/renato-diz-que-palmeiras-e-mais-forte-mas-destaca-fator-psicologico-no-gremio-livre-leve-e-solto/"
     }
    ]
   },
@@ -420,13 +420,7 @@
    "link": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-brasil/copa-do-brasil-abel-exalta-renato-antes-de-final-e-manda-recado-a-cbf/",
    "data": "2026-12-05T23:52:13Z",
    "resumo": "Técnicos de Palmeiras e Grêmio falaram em entrevista coletiva conjunta antes da decisão da Copa do Brasil; Grêmio e Palmeiras se enfrentam neste domingo (6) pela taça",
-   "img": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/final_copa_brasil-e1796391654391.jpg?w=1200",
-   "tambem": [
-    {
-     "fonte": "ge",
-     "link": "https://ge.globo.com/rs/futebol/copa-do-brasil/ao-vivo/final-da-copa-do-brasil-assista-ao-vivo-a-coletiva-de-abel-ferreira-e-renato-gaucho.ghtml"
-    }
-   ]
+   "img": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/final_copa_brasil-e1796391654391.jpg?w=1200"
   },
   {
    "secao": "Futebol",
@@ -466,13 +460,7 @@
    "link": "https://www.gazetaesportiva.com/times/arsenal/tottenham-x-arsenal-onde-assistir-horario-e-escalacoes-pelo-ingles/",
    "data": "2026-12-05T23:00:47Z",
    "resumo": "Tottenham x Arsenal: onde assistir, horário e escalações pelo Inglês",
-   "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261202__D9BD6BW__v1__MidRes__FblEngPrBrentfordArsenal.webp",
-   "tambem": [
-    {
-     "fonte": "ge",
-     "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/noticia/2026/12/05/tottenham-x-arsenal-na-premier-league-onde-assistir-ao-vivo-e-horario.ghtml"
-    }
-   ]
+   "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261202__D9BD6BW__v1__MidRes__FblEngPrBrentfordArsenal.webp"
   },
   {
    "secao": "Futebol",
@@ -1093,5 +1081,7 @@
    "sem_img": true
   }
  ],
- "erros": []
+ "erros": [
+  "ge (Futebol): not well-formed (invalid token): line 1, column 0"
+ ]
 }
