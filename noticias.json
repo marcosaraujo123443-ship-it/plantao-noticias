@@ -1,5 +1,5 @@
 {
- "atualizado_utc": "2026-12-07T01:48:48Z",
+ "atualizado_utc": "2026-12-07T02:01:16Z",
  "secoes": [
   "Política",
   "IA",
@@ -329,10 +329,6 @@
     {
      "fonte": "CNN Brasil",
      "link": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-brasil/zagueiro-do-gremio-reclama-de-penalti-marcado-para-palmeiras-me-empurrou/"
-    },
-    {
-     "fonte": "ge",
-     "link": "https://ge.globo.com/rs/futebol/copa-do-brasil/noticia/2026/12/06/wallace-reclama-de-penalti-marcado-contra-o-gremio-ele-me-empurrou.ghtml"
     }
    ]
   },
@@ -409,10 +405,6 @@
     {
      "fonte": "CNN Brasil",
      "link": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-mundo/fifa-apresenta-zanara-mascote-da-copa-do-mundo-feminina-2027/"
-    },
-    {
-     "fonte": "ge",
-     "link": "https://ge.globo.com/futebol/copa-do-mundo-feminina/noticia/2026/12/06/fifa-revela-mascote-da-copa-do-mundo-feminina-de-2027-conheca-a-arara-azul-zanara.ghtml"
     }
    ]
   },
@@ -424,13 +416,7 @@
    "link": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/river-plate-goleia-o-independiente-por-6-a-1-e-vai-a-final-do-argentino/",
    "data": "2026-12-07T00:17:21Z",
    "resumo": "MIllonarios mantiveram vivo o sonho de disputar a Copa Libertadores em 2027",
-   "img": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/real-betis-atletico-de-madrid-e1796596073423.jpeg?w=1200",
-   "tambem": [
-    {
-     "fonte": "ge",
-     "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/06/campeao-mundial-faz-quatro-gols-e-da-ao-river-plate-ultima-chance-de-vaga-na-libertadores.ghtml"
-    }
-   ]
+   "img": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/real-betis-atletico-de-madrid-e1796596073423.jpeg?w=1200"
   },
   {
    "secao": "Futebol",
@@ -1115,5 +1101,7 @@
    "sem_img": true
   }
  ],
- "erros": []
+ "erros": [
+  "ge (Futebol): not well-formed (invalid token): line 1, column 0"
+ ]
 }
