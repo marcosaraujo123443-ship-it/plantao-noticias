@@ -1,5 +1,5 @@
 {
- "atualizado_utc": "2026-12-08T01:40:46Z",
+ "atualizado_utc": "2026-12-08T03:40:27Z",
  "itens": {
   "caged": {
    "id": "caged",
@@ -529,15 +529,15 @@
    "tag": "Brasil · Expectativas",
    "titulo": "Boletim Focus",
    "sub": "Mercado espera inflação de 2026 de",
-   "ref": "2026-11-27",
-   "ref_txt": "divulgado em 30/11",
-   "valor": "5,17%",
+   "ref": "2026-12-04",
+   "ref_txt": "divulgado em 07/12",
+   "valor": "5,18%",
    "cor": "ruim",
    "selo": [
-    "▲ SOBE NA SEMANA",
+    "▲ 2ª ALTA SEGUIDA",
     "ruim"
    ],
-   "frase": "para o IPCA de 2026, ante 5,11% na semana anterior. A meta de inflação é de 3%, com tolerância até 4,5%.",
+   "frase": "para o IPCA de 2026, ante 5,17% na semana anterior. A meta de inflação é de 3%, com tolerância até 4,5%.",
    "apoio": [
     [
      "Selic no fim do ano",
@@ -558,10 +558,6 @@
    "graf_tit": "IPCA 2026 esperado nas últimas semanas · %",
    "graf": [
     [
-     "16/10",
-     5.219
-    ],
-    [
      "23/10",
      5.1891
     ],
@@ -580,6 +576,10 @@
     [
      "27/11",
      5.1715
+    ],
+    [
+     "04/12",
+     5.1822
     ]
    ],
    "graf_fmt": "num2",
@@ -1402,7 +1402,5 @@
    "tags": "#treasury #juros #eua"
   }
  },
- "erros": [
-  "focus: <HTTPError 403: 'Forbidden'>"
- ]
+ "erros": []
 }
