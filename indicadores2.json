@@ -1,5 +1,5 @@
 {
- "atualizado_utc": "2026-12-08T08:35:18Z",
+ "atualizado_utc": "2026-12-08T23:22:25Z",
  "itens": {
   "caged": {
    "id": "caged",
@@ -442,20 +442,20 @@
    "tag": "Brasil · Varejo",
    "titulo": "Vendas no varejo",
    "sub": "Volume de vendas · PMC · IBGE",
-   "ref": "2026-09",
-   "ref_txt": "setembro de 2026",
-   "valor": "+0,2%",
+   "ref": "2026-10",
+   "ref_txt": "outubro de 2026",
+   "valor": "+0,1%",
    "cor": "bom",
    "selo": [
-    "▲ 2ª ALTA SEGUIDA",
+    "▲ 3ª ALTA SEGUIDA",
     "bom"
    ],
-   "frase": "em setembro de 2026 na comparação com o mês anterior, já descontados os efeitos sazonais.",
+   "frase": "em outubro de 2026 na comparação com o mês anterior, já descontados os efeitos sazonais.",
    "apoio": [
     [
      "Ante um ano antes",
      "+1,7%",
-     "set/26 x set/25"
+     "out/26 x out/25"
     ],
     [
      "No ano",
@@ -471,12 +471,8 @@
    "graf_tit": "Mês a mês · % em relação ao mês anterior",
    "graf": [
     [
-     "out/25",
-     0.5
-    ],
-    [
      "nov/25",
-     1.1
+     1.0
     ],
     [
      "dez/25",
@@ -516,7 +512,11 @@
     ],
     [
      "set/26",
-     0.2
+     0.1
+    ],
+    [
+     "out/26",
+     0.1
     ]
    ],
    "graf_fmt": "num1",
@@ -1318,8 +1318,8 @@
    "tag": "EUA · Mercado",
    "titulo": "Juro de 10 anos dos EUA",
    "sub": "Rendimento do título do Tesouro americano",
-   "ref": "2026-12-04",
-   "ref_txt": "04/12/2026",
+   "ref": "2026-12-07",
+   "ref_txt": "07/12/2026",
    "valor": "5,01%",
    "cor": "neutro",
    "selo": [
@@ -1330,7 +1330,7 @@
    "apoio": [
     [
      "Anterior",
-     "4,90%",
+     "4,86%",
      "há 1 mês"
     ],
     [
@@ -1402,8 +1402,5 @@
    "tags": "#treasury #juros #eua"
   }
  },
- "erros": [
-  "industria: <HTTPError 403: 'Forbidden'>",
-  "varejo: <HTTPError 403: 'Forbidden'>"
- ]
+ "erros": []
 }
