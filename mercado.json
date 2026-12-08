@@ -1,5 +1,5 @@
 {
- "atualizado_utc": "2026-12-08T06:15:57Z",
+ "atualizado_utc": "2026-12-08T09:15:59Z",
  "indicadores": [
   {
    "nome": "Ibovespa",
@@ -9,20 +9,20 @@
   },
   {
    "nome": "Dólar",
-   "valor": 5.6825,
-   "var": -0.08264172176114526,
+   "valor": 5.6859,
+   "var": -0.022858348572230014,
    "tipo": "brl"
   },
   {
    "nome": "Euro",
-   "valor": 6.1735,
-   "var": -0.08901116685549049,
+   "valor": 6.169,
+   "var": -0.16183848519178978,
    "tipo": "brl"
   },
   {
    "nome": "Bitcoin",
-   "valor": 269841.865775,
-   "var": 0.17877618678323604,
+   "valor": 271865.395164,
+   "var": 0.8696581877702503,
    "tipo": "brl"
   },
   {
@@ -646,12 +646,6 @@
    "nome": "EZTec",
    "preco": 9.86,
    "var": -0.2024291497975894
-  },
-  {
-   "ticker": "RAIZ4",
-   "nome": "Raízen",
-   "preco": 0.3,
-   "var": 0.0
   }
  ],
  "maiores": [
@@ -1279,22 +1273,22 @@
   {
    "papel": "RBRR11",
    "segmento": "Multicategoria",
-   "cotacao": 0.0,
+   "cotacao": 63.0,
    "dy": 15.45,
    "pvp": 0.68,
    "vm": 1026920000.0,
    "liq": 2181460.0,
-   "var": -100.0
+   "var": 0.0
   },
   {
    "papel": "VRTA11",
    "segmento": "Outros",
-   "cotacao": 63.41,
+   "cotacao": 63.74,
    "dy": 15.89,
    "pvp": 0.76,
    "vm": 988716000.0,
    "liq": 1968960.0,
-   "var": -0.7668231611893561
+   "var": -0.250391236306724
   },
   {
    "papel": "RBRY11",
@@ -1339,12 +1333,12 @@
   {
    "papel": "VCJR11",
    "segmento": "Outros",
-   "cotacao": 0.0,
+   "cotacao": 63.0,
    "dy": 16.29,
    "pvp": 0.66,
    "vm": 927610000.0,
    "liq": 2126880.0,
-   "var": -100.0
+   "var": 0.0
   },
   {
    "papel": "CVBI11",
@@ -1458,12 +1452,12 @@
   {
    "papel": "BPML11",
    "segmento": "Multicategoria",
-   "cotacao": 89.0,
+   "cotacao": 87.26,
    "dy": 12.27,
    "pvp": 0.75,
    "vm": 662315000.0,
    "liq": 1098240.0,
-   "var": 4.093567251461994
+   "var": 2.0584795321637595
   },
   {
    "papel": "CPOF11",
@@ -1587,12 +1581,12 @@
   {
    "papel": "TJKB11",
    "segmento": "Hospital",
-   "cotacao": 248.51,
+   "cotacao": 249.0,
    "dy": 13.68,
    "pvp": 0.89,
    "vm": 533433000.0,
    "liq": 991344.0,
-   "var": -2.1999212908303867
+   "var": -2.007083825265643
   }
  ],
  "vm_cache": {
