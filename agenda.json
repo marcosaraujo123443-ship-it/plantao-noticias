@@ -1,32 +1,251 @@
 {
- "data": "2026-12-07",
- "atualizado": "2026-12-07T23:01:18-0300",
+ "data": "2026-12-08",
+ "atualizado": "2026-12-08T01:01:21-0300",
  "itens": [
   {
-   "hora": "10:00",
+   "hora": "09:00",
+   "tipo": "politica",
+   "rotulo": "Câmara",
+   "titulo": "Sessão Não Deliberativa Solene no Plenário",
+   "detalhe": [],
+   "link": "https://www.camara.leg.br/agenda",
+   "estado": "Convocada"
+  },
+  {
+   "hora": "11:00",
+   "tipo": "politica",
+   "rotulo": "Câmara",
+   "titulo": "Sessão Não Deliberativa Solene no Plenário",
+   "detalhe": [],
+   "link": "https://www.camara.leg.br/agenda",
+   "estado": "Convocada"
+  },
+  {
+   "hora": "13:00",
+   "tipo": "politica",
+   "rotulo": "Senado",
+   "titulo": "Sessão de debates temáticos no Plenário",
+   "detalhe": [],
+   "link": "https://www25.senado.leg.br/web/atividade/plenario",
+   "estado": "Agendada"
+  },
+  {
+   "hora": "13:55",
+   "tipo": "politica",
+   "rotulo": "Câmara",
+   "titulo": "Sessão Deliberativa no Plenário",
+   "detalhe": [],
+   "link": "https://www.camara.leg.br/agenda",
+   "estado": "Convocada"
+  },
+  {
+   "hora": "14:00",
+   "tipo": "politica",
+   "rotulo": "Senado",
+   "titulo": "Sessão deliberativa ordinária no Plenário",
+   "detalhe": [
+    "PLP 80/2026: Altera a Lei nº 14.301, de 7 de janeiro de 2022, para prorrogar o prazo de vigência da não incidência do…",
+    "PL 1134/2025: Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para dispor sobre os…",
+    "PL 2720/2023: Tipifica crimes de discriminação contra pessoas expostas politicamente, contra pessoas que estejam…"
+   ],
+   "link": "https://www25.senado.leg.br/web/atividade/plenario",
+   "estado": "Agendada"
+  },
+  {
+   "hora": "14:45",
+   "tipo": "futebol",
+   "rotulo": "Champions",
+   "titulo": "Viking FK × Feyenoord",
+   "detalhe": [
+    "6ª rodada"
+   ],
+   "estado": "",
+   "link": "tabelas/"
+  },
+  {
+   "hora": "14:45",
+   "tipo": "futebol",
+   "rotulo": "Champions",
+   "titulo": "Villareal × Sabah",
+   "detalhe": [
+    "6ª rodada"
+   ],
+   "estado": "",
+   "link": "tabelas/"
+  },
+  {
+   "hora": "17:00",
+   "tipo": "futebol",
+   "rotulo": "Champions",
+   "titulo": "AEK Athens × Galatasaray",
+   "detalhe": [
+    "6ª rodada"
+   ],
+   "estado": "",
+   "link": "tabelas/"
+  },
+  {
+   "hora": "17:00",
+   "tipo": "futebol",
+   "rotulo": "Champions",
+   "titulo": "Roma × Sporting",
+   "detalhe": [
+    "6ª rodada"
+   ],
+   "estado": "",
+   "link": "tabelas/"
+  },
+  {
+   "hora": "17:00",
+   "tipo": "futebol",
+   "rotulo": "Champions",
+   "titulo": "Aston Villa × PSG",
+   "detalhe": [
+    "6ª rodada"
+   ],
+   "estado": "",
+   "link": "tabelas/"
+  },
+  {
+   "hora": "17:00",
+   "tipo": "futebol",
+   "rotulo": "Champions",
+   "titulo": "Barcelona × Man City",
+   "detalhe": [
+    "6ª rodada"
+   ],
+   "estado": "",
+   "link": "tabelas/"
+  },
+  {
+   "hora": "17:00",
+   "tipo": "futebol",
+   "rotulo": "Champions",
+   "titulo": "Bayern × Slavia Prague",
+   "detalhe": [
+    "6ª rodada"
+   ],
+   "estado": "",
+   "link": "tabelas/"
+  },
+  {
+   "hora": "17:00",
+   "tipo": "futebol",
+   "rotulo": "Champions",
+   "titulo": "Man Utd × RB Leipzig",
+   "detalhe": [
+    "6ª rodada"
+   ],
+   "estado": "",
+   "link": "tabelas/"
+  },
+  {
+   "hora": "17:00",
+   "tipo": "futebol",
+   "rotulo": "Champions",
+   "titulo": "Napoli × Club Brugge",
+   "detalhe": [
+    "6ª rodada"
+   ],
+   "estado": "",
+   "link": "tabelas/"
+  },
+  {
+   "hora": "",
+   "tipo": "economia",
+   "rotulo": "Copom",
+   "titulo": "Copom começa a reunião sobre a Selic",
+   "detalhe": [
+    "A decisão sai amanhã, no início da noite."
+   ],
+   "link": "https://www.bcb.gov.br/publicacoes/comunicadoscopom"
+  },
+  {
+   "hora": "9:00",
    "tipo": "politica",
    "rotulo": "Senado",
    "titulo": "Sessão especial no Plenário",
    "detalhe": [],
    "link": "https://www25.senado.leg.br/web/atividade/plenario",
-   "estado": "Encerrada"
+   "estado": "Agendada"
   }
  ],
- "outros_jogos": 4,
+ "outros_jogos": 0,
  "fontes": {
-  "camara": [],
+  "camara": [
+   {
+    "hora": "11:00",
+    "tipo": "politica",
+    "rotulo": "Câmara",
+    "titulo": "Sessão Não Deliberativa Solene no Plenário",
+    "detalhe": [],
+    "link": "https://www.camara.leg.br/agenda",
+    "estado": "Convocada"
+   },
+   {
+    "hora": "09:00",
+    "tipo": "politica",
+    "rotulo": "Câmara",
+    "titulo": "Sessão Não Deliberativa Solene no Plenário",
+    "detalhe": [],
+    "link": "https://www.camara.leg.br/agenda",
+    "estado": "Convocada"
+   },
+   {
+    "hora": "13:55",
+    "tipo": "politica",
+    "rotulo": "Câmara",
+    "titulo": "Sessão Deliberativa no Plenário",
+    "detalhe": [],
+    "link": "https://www.camara.leg.br/agenda",
+    "estado": "Convocada"
+   }
+  ],
   "senado": [
    {
-    "hora": "10:00",
+    "hora": "9:00",
     "tipo": "politica",
     "rotulo": "Senado",
     "titulo": "Sessão especial no Plenário",
     "detalhe": [],
     "link": "https://www25.senado.leg.br/web/atividade/plenario",
-    "estado": "Encerrada"
+    "estado": "Agendada"
+   },
+   {
+    "hora": "13:00",
+    "tipo": "politica",
+    "rotulo": "Senado",
+    "titulo": "Sessão de debates temáticos no Plenário",
+    "detalhe": [],
+    "link": "https://www25.senado.leg.br/web/atividade/plenario",
+    "estado": "Agendada"
+   },
+   {
+    "hora": "14:00",
+    "tipo": "politica",
+    "rotulo": "Senado",
+    "titulo": "Sessão deliberativa ordinária no Plenário",
+    "detalhe": [
+     "PLP 80/2026: Altera a Lei nº 14.301, de 7 de janeiro de 2022, para prorrogar o prazo de vigência da não incidência do…",
+     "PL 1134/2025: Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para dispor sobre os…",
+     "PL 2720/2023: Tipifica crimes de discriminação contra pessoas expostas politicamente, contra pessoas que estejam…"
+    ],
+    "link": "https://www25.senado.leg.br/web/atividade/plenario",
+    "estado": "Agendada"
    }
   ],
-  "copom": []
+  "copom": [
+   {
+    "hora": "",
+    "tipo": "economia",
+    "rotulo": "Copom",
+    "titulo": "Copom começa a reunião sobre a Selic",
+    "detalhe": [
+     "A decisão sai amanhã, no início da noite."
+    ],
+    "link": "https://www.bcb.gov.br/publicacoes/comunicadoscopom"
+   }
+  ]
  },
  "erros": []
 }
