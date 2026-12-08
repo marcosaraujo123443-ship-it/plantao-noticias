@@ -1,6 +1,6 @@
 {
  "data": "2026-12-08",
- "atualizado": "2026-12-08T16:01:16-0300",
+ "atualizado": "2026-12-08T17:01:26-0300",
  "itens": [
   {
    "hora": "09:29",
@@ -27,7 +27,7 @@
    "titulo": "Sessão de debates temáticos no Plenário",
    "detalhe": [],
    "link": "https://www25.senado.leg.br/web/atividade/plenario",
-   "estado": "Em andamento"
+   "estado": "Encerrada"
   },
   {
    "hora": "14:00",
@@ -40,14 +40,18 @@
     "PL 2720/2023: Tipifica crimes de discriminação contra pessoas expostas politicamente, contra pessoas que estejam…"
    ],
    "link": "https://www25.senado.leg.br/web/atividade/plenario",
-   "estado": "Agendada"
+   "estado": "Em andamento"
   },
   {
    "hora": "14:42",
    "tipo": "politica",
    "rotulo": "Câmara",
    "titulo": "Sessão Deliberativa no Plenário",
-   "detalhe": [],
+   "detalhe": [
+    "REQ 4631/2024: Requer nos termos do artigo 155 do Regimento Interno, tramitação sob o regime urgência do Projeto de Lei nº…",
+    "REQ 5270/2025: Requer regime de urgência para apreciação do PL nº 3.269, de 2025.",
+    "REQ 4527/2026: Requer, nos termos do artigo 155 do Regimento Interno, tramitação sob o regime urgência da Mensagem nº 513,…"
+   ],
    "link": "https://www.youtube.com/watch?v=SM33GVrzVAQ",
    "estado": "Em Andamento"
   },
@@ -196,7 +200,11 @@
     "tipo": "politica",
     "rotulo": "Câmara",
     "titulo": "Sessão Deliberativa no Plenário",
-    "detalhe": [],
+    "detalhe": [
+     "REQ 4631/2024: Requer nos termos do artigo 155 do Regimento Interno, tramitação sob o regime urgência do Projeto de Lei nº…",
+     "REQ 5270/2025: Requer regime de urgência para apreciação do PL nº 3.269, de 2025.",
+     "REQ 4527/2026: Requer, nos termos do artigo 155 do Regimento Interno, tramitação sob o regime urgência da Mensagem nº 513,…"
+    ],
     "link": "https://www.youtube.com/watch?v=SM33GVrzVAQ",
     "estado": "Em Andamento"
    }
@@ -218,7 +226,7 @@
     "titulo": "Sessão de debates temáticos no Plenário",
     "detalhe": [],
     "link": "https://www25.senado.leg.br/web/atividade/plenario",
-    "estado": "Em andamento"
+    "estado": "Encerrada"
    },
    {
     "hora": "14:00",
@@ -231,7 +239,7 @@
      "PL 2720/2023: Tipifica crimes de discriminação contra pessoas expostas politicamente, contra pessoas que estejam…"
     ],
     "link": "https://www25.senado.leg.br/web/atividade/plenario",
-    "estado": "Agendada"
+    "estado": "Em andamento"
    }
   ],
   "copom": [
@@ -247,5 +255,7 @@
    }
   ]
  },
- "erros": []
+ "erros": [
+  "copom: <HTTPError 304: 'Not Modified'>"
+ ]
 }
