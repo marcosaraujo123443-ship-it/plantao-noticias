@@ -1,5 +1,5 @@
 {
- "atualizado_utc": "2026-12-07T04:36:09Z",
+ "atualizado_utc": "2026-12-08T01:39:39Z",
  "fonte": "Banco Central (SGS)",
  "series": {
   "ipca": {
@@ -456,10 +456,6 @@
    "tipo": "mensal",
    "dados": [
     {
-     "mes": "2024-10",
-     "valor": 1.54
-    },
-    {
      "mes": "2024-11",
      "valor": 1.18
     },
@@ -595,6 +591,12 @@
      "valor": 1.15,
      "doze": 5.0,
      "ano": 4.89
+    },
+    {
+     "mes": "2026-11",
+     "valor": 1.7,
+     "doze": 6.78,
+     "ano": 6.67
     }
    ]
   },
@@ -958,5 +960,7 @@
    "variacao": 0.0
   }
  ],
- "erros": []
+ "erros": [
+  "cdi: HTTP Error 403: Forbidden"
+ ]
 }
