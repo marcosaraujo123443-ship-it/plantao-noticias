@@ -1,5 +1,5 @@
 {
- "atualizado_utc": "2026-12-08T06:10:14Z",
+ "atualizado_utc": "2026-12-08T08:35:18Z",
  "itens": {
   "caged": {
    "id": "caged",
@@ -1402,5 +1402,8 @@
    "tags": "#treasury #juros #eua"
   }
  },
- "erros": []
+ "erros": [
+  "industria: <HTTPError 403: 'Forbidden'>",
+  "varejo: <HTTPError 403: 'Forbidden'>"
+ ]
 }
