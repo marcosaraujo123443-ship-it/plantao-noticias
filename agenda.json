@@ -1,6 +1,6 @@
 {
  "data": "2026-12-08",
- "atualizado": "2026-12-08T14:01:29-0300",
+ "atualizado": "2026-12-08T15:01:21-0300",
  "itens": [
   {
    "hora": "09:29",
@@ -30,15 +30,6 @@
    "estado": "Em andamento"
   },
   {
-   "hora": "13:55",
-   "tipo": "politica",
-   "rotulo": "Câmara",
-   "titulo": "Sessão Deliberativa no Plenário",
-   "detalhe": [],
-   "link": "https://www.camara.leg.br/agenda",
-   "estado": "Convocada"
-  },
-  {
    "hora": "14:00",
    "tipo": "politica",
    "rotulo": "Senado",
@@ -50,6 +41,15 @@
    ],
    "link": "https://www25.senado.leg.br/web/atividade/plenario",
    "estado": "Agendada"
+  },
+  {
+   "hora": "14:42",
+   "tipo": "politica",
+   "rotulo": "Câmara",
+   "titulo": "Sessão Deliberativa no Plenário",
+   "detalhe": [],
+   "link": "https://www.youtube.com/watch?v=SM33GVrzVAQ",
+   "estado": "Em Andamento"
   },
   {
    "hora": "14:45",
@@ -192,13 +192,13 @@
     "estado": "Encerrada"
    },
    {
-    "hora": "13:55",
+    "hora": "14:42",
     "tipo": "politica",
     "rotulo": "Câmara",
     "titulo": "Sessão Deliberativa no Plenário",
     "detalhe": [],
-    "link": "https://www.camara.leg.br/agenda",
-    "estado": "Convocada"
+    "link": "https://www.youtube.com/watch?v=SM33GVrzVAQ",
+    "estado": "Em Andamento"
    }
   ],
   "senado": [
