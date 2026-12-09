@@ -1,33 +1,57 @@
 {
- "data": "2026-12-08",
- "atualizado": "2026-12-08T23:01:16-0300",
+ "data": "2026-12-09",
+ "atualizado": "2026-12-09T01:01:25-0300",
  "itens": [
   {
-   "hora": "09:29",
+   "hora": "00:00",
+   "tipo": "tempo",
+   "rotulo": "Alerta INMET",
+   "titulo": "Tempestade (perigo) em MS, PR, RS, SC",
+   "detalhe": [
+    "Chuva entre 30 e 60 mm/h ou 50 e 100 mm/dia, ventos intensos (60-100 km/h), e queda de granizo. Risco de corte de energia elétrica,…"
+   ],
+   "link": "#tempo",
+   "estado": ""
+  },
+  {
+   "hora": "09:00",
    "tipo": "politica",
    "rotulo": "Câmara",
    "titulo": "Sessão Não Deliberativa Solene no Plenário",
    "detalhe": [],
-   "link": "https://www.youtube.com/watch?v=wYEY4xXOlQM",
-   "estado": "Encerrada"
+   "link": "https://www.camara.leg.br/agenda",
+   "estado": "Convocada"
   },
   {
-   "hora": "11:49",
-   "tipo": "politica",
-   "rotulo": "Câmara",
-   "titulo": "Sessão Não Deliberativa Solene no Plenário",
-   "detalhe": [],
-   "link": "https://www.youtube.com/watch?v=Ykk_rw4M_38",
-   "estado": "Encerrada"
-  },
-  {
-   "hora": "13:00",
+   "hora": "10:00",
    "tipo": "politica",
    "rotulo": "Senado",
-   "titulo": "Sessão de debates temáticos no Plenário",
+   "titulo": "Sessão especial no Plenário",
    "detalhe": [],
    "link": "https://www25.senado.leg.br/web/atividade/plenario",
-   "estado": "Encerrada"
+   "estado": "Agendada"
+  },
+  {
+   "hora": "11:00",
+   "tipo": "politica",
+   "rotulo": "Câmara",
+   "titulo": "Sessão Não Deliberativa Solene no Plenário",
+   "detalhe": [],
+   "link": "https://www.camara.leg.br/agenda",
+   "estado": "Convocada"
+  },
+  {
+   "hora": "13:55",
+   "tipo": "politica",
+   "rotulo": "Câmara",
+   "titulo": "Sessão Deliberativa no Plenário",
+   "detalhe": [
+    "REQ 4538/2026: Requer urgência para o PL nº 5294 de 2025",
+    "REQ 4572/2026: Requer a urgência na Mensagem Nº 878 de 2026",
+    "REQ 4577/2026: Requer regime de urgência na apreciação do PL 1993/2021."
+   ],
+   "link": "https://www.camara.leg.br/agenda",
+   "estado": "Convocada"
   },
   {
    "hora": "14:00",
@@ -36,197 +60,166 @@
    "titulo": "Sessão deliberativa ordinária no Plenário",
    "detalhe": [
     "PLP 80/2026: Altera a Lei nº 14.301, de 7 de janeiro de 2022, para prorrogar o prazo de vigência da não incidência do…",
-    "PRS 62/2026: Autoriza a Caixa Econômica Federal a contratar operação de crédito externo, com garantia da República…",
-    "PRS 68/2026: Autoriza o Estado do Amazonas, a contratar operação de crédito externo, com garantia da República Federativa…"
+    "PL 2720/2023: Tipifica crimes de discriminação contra pessoas expostas politicamente, contra pessoas que estejam…",
+    "PL 6047/2026: Denomina \"Lago Senador Eunício Oliveira\" o reservatório do Açude Público Fronteiras, conhecido como Lago de…"
    ],
    "link": "https://www25.senado.leg.br/web/atividade/plenario",
-   "estado": "Encerrada"
-  },
-  {
-   "hora": "14:42",
-   "tipo": "politica",
-   "rotulo": "Câmara",
-   "titulo": "Sessão Deliberativa no Plenário",
-   "detalhe": [
-    "REQ 4631/2024: Requer nos termos do artigo 155 do Regimento Interno, tramitação sob o regime urgência do Projeto de Lei nº…",
-    "REQ 5270/2025: Requer regime de urgência para apreciação do PL nº 3.269, de 2025.",
-    "REQ 4527/2026: Requer, nos termos do artigo 155 do Regimento Interno, tramitação sob o regime urgência da Mensagem nº 513,…"
-   ],
-   "link": "https://www.youtube.com/watch?v=SM33GVrzVAQ",
-   "estado": "Encerrada"
+   "estado": "Agendada"
   },
   {
    "hora": "14:45",
    "tipo": "futebol",
    "rotulo": "Champions",
-   "titulo": "Viking FK 3 × 2 Feyenoord",
+   "titulo": "Betis × Como",
    "detalhe": [
     "6ª rodada"
    ],
-   "estado": "encerrado",
+   "estado": "",
    "link": "tabelas/"
   },
   {
    "hora": "14:45",
    "tipo": "futebol",
    "rotulo": "Champions",
-   "titulo": "Villareal 4 × 2 Sabah",
+   "titulo": "S Bratislava × Shakhtar",
    "detalhe": [
     "6ª rodada"
    ],
-   "estado": "encerrado",
+   "estado": "",
    "link": "tabelas/"
   },
   {
    "hora": "17:00",
    "tipo": "futebol",
    "rotulo": "Champions",
-   "titulo": "AEK Athens 3 × 3 Galatasaray",
+   "titulo": "Arsenal × Real Madrid",
    "detalhe": [
     "6ª rodada"
    ],
-   "estado": "encerrado",
+   "estado": "",
    "link": "tabelas/"
   },
   {
    "hora": "17:00",
    "tipo": "futebol",
    "rotulo": "Champions",
-   "titulo": "Roma 0 × 0 Sporting",
+   "titulo": "Borussia Dortmund × Inter",
    "detalhe": [
     "6ª rodada"
    ],
-   "estado": "encerrado",
+   "estado": "",
    "link": "tabelas/"
   },
   {
    "hora": "17:00",
    "tipo": "futebol",
    "rotulo": "Champions",
-   "titulo": "Aston Villa 1 × 1 PSG",
+   "titulo": "LASK Linz × Fenerbahçe",
    "detalhe": [
     "6ª rodada"
    ],
-   "estado": "encerrado",
+   "estado": "",
    "link": "tabelas/"
   },
   {
    "hora": "17:00",
    "tipo": "futebol",
    "rotulo": "Champions",
-   "titulo": "Barcelona 2 × 1 Man City",
+   "titulo": "Lens × Bodo/Glimt",
    "detalhe": [
     "6ª rodada"
    ],
-   "estado": "encerrado",
+   "estado": "",
    "link": "tabelas/"
   },
   {
    "hora": "17:00",
    "tipo": "futebol",
    "rotulo": "Champions",
-   "titulo": "Bayern 3 × 5 Slavia Prague",
+   "titulo": "Liverpool × FC Porto",
    "detalhe": [
     "6ª rodada"
    ],
-   "estado": "encerrado",
+   "estado": "",
    "link": "tabelas/"
   },
   {
    "hora": "17:00",
    "tipo": "futebol",
    "rotulo": "Champions",
-   "titulo": "Man Utd 1 × 1 RB Leipzig",
+   "titulo": "PSV × Atl Madrid",
    "detalhe": [
     "6ª rodada"
    ],
-   "estado": "encerrado",
+   "estado": "",
    "link": "tabelas/"
   },
   {
    "hora": "17:00",
    "tipo": "futebol",
    "rotulo": "Champions",
-   "titulo": "Napoli 2 × 1 Club Brugge",
+   "titulo": "Stuttgart × Lille",
    "detalhe": [
     "6ª rodada"
    ],
-   "estado": "encerrado",
+   "estado": "",
    "link": "tabelas/"
   },
   {
-   "hora": "",
+   "hora": "18:30",
    "tipo": "economia",
    "rotulo": "Copom",
-   "titulo": "Copom começa a reunião sobre a Selic",
+   "titulo": "Copom anuncia a nova taxa Selic",
    "detalhe": [
-    "A decisão sai amanhã, no início da noite."
+    "Hoje a Selic está em 13,75% ao ano; a decisão sai no início da noite."
    ],
    "link": "https://www.bcb.gov.br/publicacoes/comunicadoscopom"
-  },
-  {
-   "hora": "9:00",
-   "tipo": "politica",
-   "rotulo": "Senado",
-   "titulo": "Sessão especial no Plenário",
-   "detalhe": [],
-   "link": "https://www25.senado.leg.br/web/atividade/plenario",
-   "estado": "Encerrada"
   }
  ],
  "outros_jogos": 0,
  "fontes": {
   "camara": [
    {
-    "hora": "11:49",
+    "hora": "09:00",
     "tipo": "politica",
     "rotulo": "Câmara",
     "titulo": "Sessão Não Deliberativa Solene no Plenário",
     "detalhe": [],
-    "link": "https://www.youtube.com/watch?v=Ykk_rw4M_38",
-    "estado": "Encerrada"
+    "link": "https://www.camara.leg.br/agenda",
+    "estado": "Convocada"
    },
    {
-    "hora": "09:29",
+    "hora": "11:00",
     "tipo": "politica",
     "rotulo": "Câmara",
     "titulo": "Sessão Não Deliberativa Solene no Plenário",
     "detalhe": [],
-    "link": "https://www.youtube.com/watch?v=wYEY4xXOlQM",
-    "estado": "Encerrada"
+    "link": "https://www.camara.leg.br/agenda",
+    "estado": "Convocada"
    },
    {
-    "hora": "14:42",
+    "hora": "13:55",
     "tipo": "politica",
     "rotulo": "Câmara",
     "titulo": "Sessão Deliberativa no Plenário",
     "detalhe": [
-     "REQ 4631/2024: Requer nos termos do artigo 155 do Regimento Interno, tramitação sob o regime urgência do Projeto de Lei nº…",
-     "REQ 5270/2025: Requer regime de urgência para apreciação do PL nº 3.269, de 2025.",
-     "REQ 4527/2026: Requer, nos termos do artigo 155 do Regimento Interno, tramitação sob o regime urgência da Mensagem nº 513,…"
+     "REQ 4538/2026: Requer urgência para o PL nº 5294 de 2025",
+     "REQ 4572/2026: Requer a urgência na Mensagem Nº 878 de 2026",
+     "REQ 4577/2026: Requer regime de urgência na apreciação do PL 1993/2021."
     ],
-    "link": "https://www.youtube.com/watch?v=SM33GVrzVAQ",
-    "estado": "Encerrada"
+    "link": "https://www.camara.leg.br/agenda",
+    "estado": "Convocada"
    }
   ],
   "senado": [
    {
-    "hora": "9:00",
+    "hora": "10:00",
     "tipo": "politica",
     "rotulo": "Senado",
     "titulo": "Sessão especial no Plenário",
     "detalhe": [],
     "link": "https://www25.senado.leg.br/web/atividade/plenario",
-    "estado": "Encerrada"
-   },
-   {
-    "hora": "13:00",
-    "tipo": "politica",
-    "rotulo": "Senado",
-    "titulo": "Sessão de debates temáticos no Plenário",
-    "detalhe": [],
-    "link": "https://www25.senado.leg.br/web/atividade/plenario",
-    "estado": "Encerrada"
+    "estado": "Agendada"
    },
    {
     "hora": "14:00",
@@ -235,21 +228,21 @@
     "titulo": "Sessão deliberativa ordinária no Plenário",
     "detalhe": [
      "PLP 80/2026: Altera a Lei nº 14.301, de 7 de janeiro de 2022, para prorrogar o prazo de vigência da não incidência do…",
-     "PRS 62/2026: Autoriza a Caixa Econômica Federal a contratar operação de crédito externo, com garantia da República…",
-     "PRS 68/2026: Autoriza o Estado do Amazonas, a contratar operação de crédito externo, com garantia da República Federativa…"
+     "PL 2720/2023: Tipifica crimes de discriminação contra pessoas expostas politicamente, contra pessoas que estejam…",
+     "PL 6047/2026: Denomina \"Lago Senador Eunício Oliveira\" o reservatório do Açude Público Fronteiras, conhecido como Lago de…"
     ],
     "link": "https://www25.senado.leg.br/web/atividade/plenario",
-    "estado": "Encerrada"
+    "estado": "Agendada"
    }
   ],
   "copom": [
    {
-    "hora": "",
+    "hora": "18:30",
     "tipo": "economia",
     "rotulo": "Copom",
-    "titulo": "Copom começa a reunião sobre a Selic",
+    "titulo": "Copom anuncia a nova taxa Selic",
     "detalhe": [
-     "A decisão sai amanhã, no início da noite."
+     "Hoje a Selic está em 13,75% ao ano; a decisão sai no início da noite."
     ],
     "link": "https://www.bcb.gov.br/publicacoes/comunicadoscopom"
    }
