@@ -1,22 +1,28 @@
 {
- "atualizado_utc": "2026-12-09T12:03:13Z",
+ "atualizado_utc": "2026-12-09T12:16:00Z",
  "indicadores": [
   {
+   "nome": "Ibovespa",
+   "valor": 167726.17,
+   "var": -0.6754496058964277,
+   "tipo": "pts"
+  },
+  {
    "nome": "Dólar",
-   "valor": 5.712,
-   "var": 0.022764284588583372,
+   "valor": 5.7135,
+   "var": 0.049030766806157366,
    "tipo": "brl"
   },
   {
    "nome": "Euro",
-   "valor": 6.2043,
-   "var": 0.02095760116072043,
+   "valor": 6.208,
+   "var": 0.08060615831049223,
    "tipo": "brl"
   },
   {
    "nome": "Bitcoin",
-   "valor": 277203.0744,
-   "var": 2.6125026305978016,
+   "valor": 277924.922925,
+   "var": 2.85270028789677,
    "tipo": "brl"
   },
   {
@@ -1743,7 +1749,6 @@
   }
  },
  "erros": [
-  "ibov: <urlopen error _ssl.c:1063: The handshake operation timed out>",
   "moedas (awesomeapi): HTTP Error 429: Too Many Requests",
   "Selic: HTTP Error 304: Not Modified"
  ]
