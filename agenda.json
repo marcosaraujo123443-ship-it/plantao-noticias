@@ -1,6 +1,6 @@
 {
  "data": "2026-12-09",
- "atualizado": "2026-12-09T09:01:19-0300",
+ "atualizado": "2026-12-09T10:01:24-0300",
  "itens": [
   {
    "hora": "00:00",
@@ -14,13 +14,13 @@
    "estado": ""
   },
   {
-   "hora": "09:00",
+   "hora": "09:23",
    "tipo": "politica",
    "rotulo": "Câmara",
    "titulo": "Sessão Não Deliberativa Solene no Plenário",
    "detalhe": [],
-   "link": "https://www.camara.leg.br/agenda",
-   "estado": "Convocada"
+   "link": "https://www.youtube.com/watch?v=Avb232PlFHI",
+   "estado": "Em Andamento"
   },
   {
    "hora": "10:00",
@@ -180,13 +180,13 @@
  "fontes": {
   "camara": [
    {
-    "hora": "09:00",
+    "hora": "09:23",
     "tipo": "politica",
     "rotulo": "Câmara",
     "titulo": "Sessão Não Deliberativa Solene no Plenário",
     "detalhe": [],
-    "link": "https://www.camara.leg.br/agenda",
-    "estado": "Convocada"
+    "link": "https://www.youtube.com/watch?v=Avb232PlFHI",
+    "estado": "Em Andamento"
    },
    {
     "hora": "11:00",
@@ -248,7 +248,5 @@
    }
   ]
  },
- "erros": [
-  "copom: <HTTPError 304: 'Not Modified'>"
- ]
+ "erros": []
 }
