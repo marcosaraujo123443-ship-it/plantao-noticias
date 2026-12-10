@@ -1,5 +1,5 @@
 {
- "atualizado_utc": "2026-12-10T12:45:58Z",
+ "atualizado_utc": "2026-12-10T13:01:04Z",
  "indicadores": [
   {
    "nome": "Ibovespa",
@@ -9,20 +9,20 @@
   },
   {
    "nome": "Dólar",
-   "valor": 5.7165,
-   "var": 0.6886955296438568,
+   "valor": 5.7129,
+   "var": 0.6252862225666789,
    "tipo": "brl"
   },
   {
    "nome": "Euro",
-   "valor": 6.2085,
-   "var": 0.41079717293914797,
+   "valor": 6.1952,
+   "var": 0.1956947162426559,
    "tipo": "brl"
   },
   {
    "nome": "Bitcoin",
-   "valor": 275806.890915,
-   "var": -4.320646488683966,
+   "valor": 275673.647211,
+   "var": -4.306606182295935,
    "tipo": "brl"
   },
   {
@@ -115,7 +115,7 @@
    "ticker": "EMBJ3",
    "nome": "Embraer",
    "preco": 114.4,
-   "var": 2.0335354976810605
+   "var": 0.0
   },
   {
    "ticker": "GGBR4",
@@ -243,7 +243,7 @@
    "ticker": "CXSE3",
    "nome": "Caixa Seguridade",
    "preco": 18.73,
-   "var": -0.9518773135906877
+   "var": 0.0
   },
   {
    "ticker": "CEAB3",
@@ -291,25 +291,25 @@
    "ticker": "CURY3",
    "nome": "Cury",
    "preco": 24.65,
-   "var": 1.6914191419141966
+   "var": 0.0
   },
   {
    "ticker": "CVCB3",
    "nome": "CVC",
    "preco": 0.75,
-   "var": 2.7397260273972712
+   "var": 0.0
   },
   {
    "ticker": "CYRE3",
    "nome": "Cyrela",
    "preco": 20.0,
-   "var": 3.5196687370600444
+   "var": 0.0
   },
   {
    "ticker": "DIRR3",
    "nome": "Direcional",
    "preco": 8.68,
-   "var": 1.4018691588784993
+   "var": 0.0
   },
   {
    "ticker": "AXIA3",
@@ -321,31 +321,31 @@
    "ticker": "EMBJ3",
    "nome": "Embraer",
    "preco": 114.4,
-   "var": 2.0335354976810605
+   "var": 0.0
   },
   {
    "ticker": "ENGI11",
    "nome": "Energisa",
    "preco": 50.59,
-   "var": -0.2563091482649771
+   "var": 0.0
   },
   {
    "ticker": "ENEV3",
    "nome": "Eneva",
    "preco": 27.6,
-   "var": 0.4366812227074357
+   "var": 0.0
   },
   {
    "ticker": "EGIE3",
    "nome": "Engie",
    "preco": 25.72,
-   "var": -0.4643962848297267
+   "var": 0.0
   },
   {
    "ticker": "EQTL3",
    "nome": "Equatorial",
    "preco": 35.41,
-   "var": -0.44981726173742853
+   "var": 0.0
   },
   {
    "ticker": "FLRY3",
@@ -640,6 +640,12 @@
    "nome": "EZTec",
    "preco": 9.91,
    "var": 1.6410256410256396
+  },
+  {
+   "ticker": "RAIZ4",
+   "nome": "Raízen",
+   "preco": 0.3,
+   "var": 0.0
   }
  ],
  "maiores": [
@@ -738,7 +744,7 @@
    "ticker": "EMBJ3",
    "nome": "Embraer",
    "preco": 114.4,
-   "var": 2.0335354976810605,
+   "var": 0.0,
    "vm": 84709200000.0
   },
   {
@@ -773,14 +779,14 @@
    "ticker": "CXSE3",
    "nome": "Caixa Seguridade",
    "preco": 18.73,
-   "var": -0.9518773135906877,
+   "var": 0.0,
    "vm": 56190000000.0
   },
   {
    "ticker": "ENEV3",
    "nome": "Eneva",
    "preco": 27.6,
-   "var": 0.4366812227074357,
+   "var": 0.0,
    "vm": 53665200000.0
   }
  ],
@@ -1267,12 +1273,12 @@
   {
    "papel": "RBRR11",
    "segmento": "Multicategoria",
-   "cotacao": 63.0,
+   "cotacao": 0.0,
    "dy": 15.45,
    "pvp": 0.68,
    "vm": 1026920000.0,
    "liq": 1997260.0,
-   "var": 0.0
+   "var": -100.0
   },
   {
    "papel": "VRTA11",
@@ -1327,12 +1333,12 @@
   {
    "papel": "VCJR11",
    "segmento": "Outros",
-   "cotacao": 63.0,
+   "cotacao": 0.0,
    "dy": 16.29,
    "pvp": 0.66,
    "vm": 927610000.0,
    "liq": 1930100.0,
-   "var": 0.0
+   "var": -100.0
   },
   {
    "papel": "CVBI11",
