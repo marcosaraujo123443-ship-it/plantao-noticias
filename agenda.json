@@ -1,6 +1,6 @@
 {
  "data": "2026-12-10",
- "atualizado": "2026-12-10T16:01:39-0300",
+ "atualizado": "2026-12-10T17:01:27-0300",
  "itens": [
   {
    "hora": "00:00",
@@ -38,7 +38,25 @@
    "estado": "Em andamento"
   },
   {
-   "hora": "11:00",
+   "hora": "14:16",
+   "tipo": "politica",
+   "rotulo": "Câmara",
+   "titulo": "Sessão Não Deliberativa Solene no Plenário",
+   "detalhe": [],
+   "link": "https://www.youtube.com/watch?v=pDFILTjkb1Q",
+   "estado": "Encerrada"
+  },
+  {
+   "hora": "15:00",
+   "tipo": "politica",
+   "rotulo": "Senado",
+   "titulo": "Sessão especial no Plenário",
+   "detalhe": [],
+   "link": "https://www25.senado.leg.br/web/atividade/plenario",
+   "estado": "Agendada"
+  },
+  {
+   "hora": "16:00",
    "tipo": "politica",
    "rotulo": "Câmara",
    "titulo": "Sessão Deliberativa no Plenário",
@@ -49,24 +67,6 @@
    ],
    "link": "https://www.camara.leg.br/agenda",
    "estado": "Convocada"
-  },
-  {
-   "hora": "14:16",
-   "tipo": "politica",
-   "rotulo": "Câmara",
-   "titulo": "Sessão Não Deliberativa Solene no Plenário",
-   "detalhe": [],
-   "link": "https://www.youtube.com/watch?v=pDFILTjkb1Q",
-   "estado": "Em Andamento"
-  },
-  {
-   "hora": "15:00",
-   "tipo": "politica",
-   "rotulo": "Senado",
-   "titulo": "Sessão especial no Plenário",
-   "detalhe": [],
-   "link": "https://www25.senado.leg.br/web/atividade/plenario",
-   "estado": "Agendada"
   },
   {
    "hora": "",
@@ -90,10 +90,10 @@
     "titulo": "Sessão Não Deliberativa Solene no Plenário",
     "detalhe": [],
     "link": "https://www.youtube.com/watch?v=pDFILTjkb1Q",
-    "estado": "Em Andamento"
+    "estado": "Encerrada"
    },
    {
-    "hora": "11:00",
+    "hora": "16:00",
     "tipo": "politica",
     "rotulo": "Câmara",
     "titulo": "Sessão Deliberativa no Plenário",
@@ -132,5 +132,7 @@
   ],
   "copom": []
  },
- "erros": []
+ "erros": [
+  "copom: <HTTPError 304: 'Not Modified'>"
+ ]
 }
