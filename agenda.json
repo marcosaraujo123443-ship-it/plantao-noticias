@@ -1,12 +1,12 @@
 {
- "data": "2026-12-09",
- "atualizado": "2026-12-09T23:01:59-0300",
+ "data": "2026-12-10",
+ "atualizado": "2026-12-10T01:01:17-0300",
  "itens": [
   {
-   "hora": "09:00",
+   "hora": "00:00",
    "tipo": "tempo",
    "rotulo": "Alerta INMET",
-   "titulo": "Tempestade (perigo) em MS, PR, RS, SC, SP",
+   "titulo": "Tempestade (perigo) em MG, MS, PR, RJ, SC, SP",
    "detalhe": [
     "Chuva entre 30 e 60 mm/h ou 50 e 100 mm/dia, ventos intensos (60-100 km/h), e queda de granizo. Risco de corte de energia elétrica,…"
    ],
@@ -14,25 +14,58 @@
    "estado": ""
   },
   {
-   "hora": "09:23",
+   "hora": "00:00",
+   "tipo": "tempo",
+   "rotulo": "Alerta INMET",
+   "titulo": "Vendaval (perigo) em RS, SC",
+   "detalhe": [
+    "Vento variando entre 60 km/h e 100 km/h. Risco de queda de árvores, destelhamento de casas e danos gerais em edificações e plantações."
+   ],
+   "link": "#tempo",
+   "estado": ""
+  },
+  {
+   "hora": "11:00",
+   "tipo": "politica",
+   "rotulo": "Câmara",
+   "titulo": "Sessão Deliberativa no Plenário",
+   "detalhe": [
+    "REQ 4538/2026: Requer urgência para o PL nº 5294 de 2025",
+    "REQ 4572/2026: Requer a urgência na Mensagem Nº 878 de 2026",
+    "REQ 4591/2026: Requer regime de urgência para o Projeto de Lei nº 6.569, de 2025, que institui o Programa Nacional de…"
+   ],
+   "link": "https://www.camara.leg.br/agenda",
+   "estado": "Convocada"
+  },
+  {
+   "hora": "14:00",
    "tipo": "politica",
    "rotulo": "Câmara",
    "titulo": "Sessão Não Deliberativa Solene no Plenário",
    "detalhe": [],
-   "link": "https://www.youtube.com/watch?v=Avb232PlFHI",
-   "estado": "Encerrada"
+   "link": "https://www.camara.leg.br/agenda",
+   "estado": "Convocada"
   },
   {
-   "hora": "10:00",
+   "hora": "15:00",
    "tipo": "politica",
    "rotulo": "Senado",
    "titulo": "Sessão especial no Plenário",
    "detalhe": [],
    "link": "https://www25.senado.leg.br/web/atividade/plenario",
-   "estado": "Encerrada"
+   "estado": "Agendada"
   },
   {
-   "hora": "10:55",
+   "hora": "16:00",
+   "tipo": "politica",
+   "rotulo": "Câmara",
+   "titulo": "Sessão Não Deliberativa Solene no Plenário",
+   "detalhe": [],
+   "link": "https://www.camara.leg.br/agenda",
+   "estado": "Convocada"
+  },
+  {
+   "hora": "",
    "tipo": "tempo",
    "rotulo": "Alerta INMET",
    "titulo": "Onda de Calor (grande perigo) em BA, GO, MG, PI, TO",
@@ -43,213 +76,79 @@
    "estado": ""
   },
   {
-   "hora": "11:14",
+   "hora": "9:30",
    "tipo": "politica",
-   "rotulo": "Câmara",
-   "titulo": "Sessão Não Deliberativa Solene no Plenário",
-   "detalhe": [],
-   "link": "https://www.youtube.com/watch?v=jdWa4QdqstQ",
-   "estado": "Encerrada"
-  },
-  {
-   "hora": "14:00",
-   "tipo": "politica",
-   "rotulo": "Senado",
-   "titulo": "Sessão deliberativa ordinária no Plenário",
+   "rotulo": "Congresso",
+   "titulo": "Sessão conjunta no Plenário",
    "detalhe": [
-    "PRS 63/2026: Autoriza a contratação de operação de crédito externo no valor de até EUR 200.000.000,00 (duzentos milhões de…",
-    "PLP 80/2026: Altera a Lei nº 14.301, de 7 de janeiro de 2022, para prorrogar o prazo de vigência da não incidência do…",
-    "PL 2720/2023: Tipifica crimes de discriminação contra pessoas expostas politicamente, contra pessoas que estejam…"
+    "VET 14/2023: Veto Parcial aposto ao Projeto de Lei do Senado nº 68, de 2017 (nº 1.825/2022, na Câmara dos Deputados), que…",
+    "VET 46/2023: Veto Parcial aposto ao Projeto de Lei nº 3.954, de 2023, que \"Altera a Lei nº 14.133, de 1º de abril de 2021…",
+    "VET 18/2024: Veto parcial aposto ao Projeto de Lei nº 5.230, de 2023, que \"Altera a Lei nº 9.394, de 20 de dezembro de…"
    ],
    "link": "https://www25.senado.leg.br/web/atividade/plenario",
-   "estado": "Em andamento"
-  },
-  {
-   "hora": "14:45",
-   "tipo": "futebol",
-   "rotulo": "Champions",
-   "titulo": "Betis 0 × 0 Como",
-   "detalhe": [
-    "6ª rodada"
-   ],
-   "estado": "encerrado",
-   "link": "tabelas/"
-  },
-  {
-   "hora": "14:45",
-   "tipo": "futebol",
-   "rotulo": "Champions",
-   "titulo": "S Bratislava 0 × 3 Shakhtar",
-   "detalhe": [
-    "6ª rodada"
-   ],
-   "estado": "encerrado",
-   "link": "tabelas/"
-  },
-  {
-   "hora": "15:00",
-   "tipo": "tempo",
-   "rotulo": "Alerta INMET",
-   "titulo": "Tempestade (perigo) em RS",
-   "detalhe": [
-    "Chuva entre 30 e 60 mm/h ou 50 e 100 mm/dia, ventos intensos (60-100 km/h), e queda de granizo. Risco de corte de energia elétrica,…"
-   ],
-   "link": "#tempo",
-   "estado": ""
-  },
-  {
-   "hora": "15:04",
-   "tipo": "politica",
-   "rotulo": "Câmara",
-   "titulo": "Sessão Deliberativa no Plenário",
-   "detalhe": [
-    "REQ 4538/2026: Requer urgência para o PL nº 5294 de 2025",
-    "REQ 4572/2026: Requer a urgência na Mensagem Nº 878 de 2026",
-    "REQ 4577/2026: Requer regime de urgência na apreciação do PL 1993/2021."
-   ],
-   "link": "https://www.youtube.com/watch?v=RCb6B3huzGI",
-   "estado": "Em Andamento"
-  },
-  {
-   "hora": "17:00",
-   "tipo": "futebol",
-   "rotulo": "Champions",
-   "titulo": "Arsenal 2 × 4 Real Madrid",
-   "detalhe": [
-    "6ª rodada"
-   ],
-   "estado": "encerrado",
-   "link": "tabelas/"
-  },
-  {
-   "hora": "17:00",
-   "tipo": "futebol",
-   "rotulo": "Champions",
-   "titulo": "Borussia Dortmund 2 × 1 Inter",
-   "detalhe": [
-    "6ª rodada"
-   ],
-   "estado": "encerrado",
-   "link": "tabelas/"
-  },
-  {
-   "hora": "17:00",
-   "tipo": "futebol",
-   "rotulo": "Champions",
-   "titulo": "LASK Linz 2 × 2 Fenerbahçe",
-   "detalhe": [
-    "6ª rodada"
-   ],
-   "estado": "encerrado",
-   "link": "tabelas/"
-  },
-  {
-   "hora": "17:00",
-   "tipo": "futebol",
-   "rotulo": "Champions",
-   "titulo": "Lens 4 × 0 Bodo/Glimt",
-   "detalhe": [
-    "6ª rodada"
-   ],
-   "estado": "encerrado",
-   "link": "tabelas/"
-  },
-  {
-   "hora": "17:00",
-   "tipo": "futebol",
-   "rotulo": "Champions",
-   "titulo": "Liverpool 1 × 2 FC Porto",
-   "detalhe": [
-    "6ª rodada"
-   ],
-   "estado": "encerrado",
-   "link": "tabelas/"
-  },
-  {
-   "hora": "17:00",
-   "tipo": "futebol",
-   "rotulo": "Champions",
-   "titulo": "PSV 1 × 1 Atl Madrid",
-   "detalhe": [
-    "6ª rodada"
-   ],
-   "estado": "encerrado",
-   "link": "tabelas/"
-  },
-  {
-   "hora": "17:00",
-   "tipo": "futebol",
-   "rotulo": "Champions",
-   "titulo": "Stuttgart 0 × 1 Lille",
-   "detalhe": [
-    "6ª rodada"
-   ],
-   "estado": "encerrado",
-   "link": "tabelas/"
+   "estado": "Convocada"
   }
  ],
  "outros_jogos": 0,
  "fontes": {
   "camara": [
    {
-    "hora": "09:23",
+    "hora": "14:00",
     "tipo": "politica",
     "rotulo": "Câmara",
     "titulo": "Sessão Não Deliberativa Solene no Plenário",
     "detalhe": [],
-    "link": "https://www.youtube.com/watch?v=Avb232PlFHI",
-    "estado": "Encerrada"
+    "link": "https://www.camara.leg.br/agenda",
+    "estado": "Convocada"
    },
    {
-    "hora": "11:14",
+    "hora": "16:00",
     "tipo": "politica",
     "rotulo": "Câmara",
     "titulo": "Sessão Não Deliberativa Solene no Plenário",
     "detalhe": [],
-    "link": "https://www.youtube.com/watch?v=jdWa4QdqstQ",
-    "estado": "Encerrada"
+    "link": "https://www.camara.leg.br/agenda",
+    "estado": "Convocada"
    },
    {
-    "hora": "15:04",
+    "hora": "11:00",
     "tipo": "politica",
     "rotulo": "Câmara",
     "titulo": "Sessão Deliberativa no Plenário",
     "detalhe": [
      "REQ 4538/2026: Requer urgência para o PL nº 5294 de 2025",
      "REQ 4572/2026: Requer a urgência na Mensagem Nº 878 de 2026",
-     "REQ 4577/2026: Requer regime de urgência na apreciação do PL 1993/2021."
+     "REQ 4591/2026: Requer regime de urgência para o Projeto de Lei nº 6.569, de 2025, que institui o Programa Nacional de…"
     ],
-    "link": "https://www.youtube.com/watch?v=RCb6B3huzGI",
-    "estado": "Em Andamento"
+    "link": "https://www.camara.leg.br/agenda",
+    "estado": "Convocada"
    }
   ],
   "senado": [
    {
-    "hora": "10:00",
+    "hora": "9:30",
+    "tipo": "politica",
+    "rotulo": "Congresso",
+    "titulo": "Sessão conjunta no Plenário",
+    "detalhe": [
+     "VET 14/2023: Veto Parcial aposto ao Projeto de Lei do Senado nº 68, de 2017 (nº 1.825/2022, na Câmara dos Deputados), que…",
+     "VET 46/2023: Veto Parcial aposto ao Projeto de Lei nº 3.954, de 2023, que \"Altera a Lei nº 14.133, de 1º de abril de 2021…",
+     "VET 18/2024: Veto parcial aposto ao Projeto de Lei nº 5.230, de 2023, que \"Altera a Lei nº 9.394, de 20 de dezembro de…"
+    ],
+    "link": "https://www25.senado.leg.br/web/atividade/plenario",
+    "estado": "Convocada"
+   },
+   {
+    "hora": "15:00",
     "tipo": "politica",
     "rotulo": "Senado",
     "titulo": "Sessão especial no Plenário",
     "detalhe": [],
     "link": "https://www25.senado.leg.br/web/atividade/plenario",
-    "estado": "Encerrada"
-   },
-   {
-    "hora": "14:00",
-    "tipo": "politica",
-    "rotulo": "Senado",
-    "titulo": "Sessão deliberativa ordinária no Plenário",
-    "detalhe": [
-     "PRS 63/2026: Autoriza a contratação de operação de crédito externo no valor de até EUR 200.000.000,00 (duzentos milhões de…",
-     "PLP 80/2026: Altera a Lei nº 14.301, de 7 de janeiro de 2022, para prorrogar o prazo de vigência da não incidência do…",
-     "PL 2720/2023: Tipifica crimes de discriminação contra pessoas expostas politicamente, contra pessoas que estejam…"
-    ],
-    "link": "https://www25.senado.leg.br/web/atividade/plenario",
-    "estado": "Em andamento"
+    "estado": "Agendada"
    }
   ],
   "copom": []
  },
- "erros": [
-  "senado: URLError(TimeoutError('timed out'))"
- ]
+ "erros": []
 }
