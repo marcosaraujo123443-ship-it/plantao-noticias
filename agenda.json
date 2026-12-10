@@ -1,6 +1,6 @@
 {
  "data": "2026-12-10",
- "atualizado": "2026-12-10T01:01:17-0300",
+ "atualizado": "2026-12-10T04:01:17-0300",
  "itens": [
   {
    "hora": "00:00",
@@ -23,6 +23,19 @@
    ],
    "link": "#tempo",
    "estado": ""
+  },
+  {
+   "hora": "10:00",
+   "tipo": "politica",
+   "rotulo": "Senado",
+   "titulo": "Sessão deliberativa ordinária no Plenário",
+   "detalhe": [
+    "PEC 26/2026: Altera a Constituição Federal para dispor sobre transparência remuneratória; o incidente de conformidade no…",
+    "PL 6155/2026: Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da…",
+    "PL 3630/2025: Altera a Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais), para permitir o…"
+   ],
+   "link": "https://www25.senado.leg.br/web/atividade/plenario",
+   "estado": "Suspensa"
   },
   {
    "hora": "11:00",
@@ -74,19 +87,6 @@
    ],
    "link": "#tempo",
    "estado": ""
-  },
-  {
-   "hora": "9:30",
-   "tipo": "politica",
-   "rotulo": "Congresso",
-   "titulo": "Sessão conjunta no Plenário",
-   "detalhe": [
-    "VET 14/2023: Veto Parcial aposto ao Projeto de Lei do Senado nº 68, de 2017 (nº 1.825/2022, na Câmara dos Deputados), que…",
-    "VET 46/2023: Veto Parcial aposto ao Projeto de Lei nº 3.954, de 2023, que \"Altera a Lei nº 14.133, de 1º de abril de 2021…",
-    "VET 18/2024: Veto parcial aposto ao Projeto de Lei nº 5.230, de 2023, que \"Altera a Lei nº 9.394, de 20 de dezembro de…"
-   ],
-   "link": "https://www25.senado.leg.br/web/atividade/plenario",
-   "estado": "Convocada"
   }
  ],
  "outros_jogos": 0,
@@ -126,17 +126,17 @@
   ],
   "senado": [
    {
-    "hora": "9:30",
+    "hora": "10:00",
     "tipo": "politica",
-    "rotulo": "Congresso",
-    "titulo": "Sessão conjunta no Plenário",
+    "rotulo": "Senado",
+    "titulo": "Sessão deliberativa ordinária no Plenário",
     "detalhe": [
-     "VET 14/2023: Veto Parcial aposto ao Projeto de Lei do Senado nº 68, de 2017 (nº 1.825/2022, na Câmara dos Deputados), que…",
-     "VET 46/2023: Veto Parcial aposto ao Projeto de Lei nº 3.954, de 2023, que \"Altera a Lei nº 14.133, de 1º de abril de 2021…",
-     "VET 18/2024: Veto parcial aposto ao Projeto de Lei nº 5.230, de 2023, que \"Altera a Lei nº 9.394, de 20 de dezembro de…"
+     "PEC 26/2026: Altera a Constituição Federal para dispor sobre transparência remuneratória; o incidente de conformidade no…",
+     "PL 6155/2026: Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da…",
+     "PL 3630/2025: Altera a Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais), para permitir o…"
     ],
     "link": "https://www25.senado.leg.br/web/atividade/plenario",
-    "estado": "Convocada"
+    "estado": "Suspensa"
    },
    {
     "hora": "15:00",
