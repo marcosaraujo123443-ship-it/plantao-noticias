@@ -1,6 +1,6 @@
 {
  "data": "2026-12-11",
- "atualizado": "2026-12-11T14:01:26-0300",
+ "atualizado": "2026-12-11T15:01:32-0300",
  "itens": [
   {
    "hora": "00:00",
@@ -33,7 +33,16 @@
     "REQ 4591/2026: Requer regime de urgência para o Projeto de Lei nº 6.569, de 2025, que institui o Programa Nacional de…"
    ],
    "link": "https://www.youtube.com/watch?v=y6sK4SRnUSo",
-   "estado": "Em Andamento"
+   "estado": "Encerrada"
+  },
+  {
+   "hora": "17:00",
+   "tipo": "politica",
+   "rotulo": "Congresso",
+   "titulo": "Sessão solene no Plenário",
+   "detalhe": [],
+   "link": "https://www25.senado.leg.br/web/atividade/plenario",
+   "estado": "Convocada"
   },
   {
    "hora": "",
@@ -70,13 +79,21 @@
      "REQ 4591/2026: Requer regime de urgência para o Projeto de Lei nº 6.569, de 2025, que institui o Programa Nacional de…"
     ],
     "link": "https://www.youtube.com/watch?v=y6sK4SRnUSo",
-    "estado": "Em Andamento"
+    "estado": "Encerrada"
    }
   ],
-  "senado": [],
+  "senado": [
+   {
+    "hora": "17:00",
+    "tipo": "politica",
+    "rotulo": "Congresso",
+    "titulo": "Sessão solene no Plenário",
+    "detalhe": [],
+    "link": "https://www25.senado.leg.br/web/atividade/plenario",
+    "estado": "Convocada"
+   }
+  ],
   "copom": []
  },
- "erros": [
-  "copom: <HTTPError 304: 'Not Modified'>"
- ]
+ "erros": []
 }
