@@ -1,12 +1,12 @@
 {
- "data": "2026-12-10",
- "atualizado": "2026-12-10T23:01:26-0300",
+ "data": "2026-12-11",
+ "atualizado": "2026-12-11T01:01:21-0300",
  "itens": [
   {
    "hora": "00:00",
    "tipo": "tempo",
    "rotulo": "Alerta INMET",
-   "titulo": "Tempestade (perigo) em MG, MS, PR, RJ, SC, SP",
+   "titulo": "Tempestade (perigo) em MS, PR, RS, SC, SP",
    "detalhe": [
     "Chuva entre 30 e 60 mm/h ou 50 e 100 mm/dia, ventos intensos (60-100 km/h), e queda de granizo. Risco de corte de energia elétrica,…"
    ],
@@ -14,49 +14,16 @@
    "estado": ""
   },
   {
-   "hora": "00:00",
-   "tipo": "tempo",
-   "rotulo": "Alerta INMET",
-   "titulo": "Vendaval (perigo) em RS, SC",
-   "detalhe": [
-    "Vento variando entre 60 km/h e 100 km/h. Risco de queda de árvores, destelhamento de casas e danos gerais em edificações e plantações."
-   ],
-   "link": "#tempo",
-   "estado": ""
-  },
-  {
-   "hora": "10:00",
-   "tipo": "politica",
-   "rotulo": "Senado",
-   "titulo": "Sessão deliberativa ordinária no Plenário",
-   "detalhe": [
-    "PEC 26/2026: Altera a Constituição Federal para dispor sobre transparência remuneratória; o incidente de conformidade no…",
-    "PL 6155/2026: Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da…",
-    "PL 3630/2025: Altera a Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais), para permitir o…"
-   ],
-   "link": "https://www25.senado.leg.br/web/atividade/plenario",
-   "estado": "Encerrada"
-  },
-  {
-   "hora": "14:16",
+   "hora": "09:00",
    "tipo": "politica",
    "rotulo": "Câmara",
    "titulo": "Sessão Não Deliberativa Solene no Plenário",
    "detalhe": [],
-   "link": "https://www.youtube.com/watch?v=pDFILTjkb1Q",
-   "estado": "Encerrada"
+   "link": "https://www.camara.leg.br/agenda",
+   "estado": "Convocada"
   },
   {
-   "hora": "15:00",
-   "tipo": "politica",
-   "rotulo": "Senado",
-   "titulo": "Sessão especial no Plenário",
-   "detalhe": [],
-   "link": "https://www25.senado.leg.br/web/atividade/plenario",
-   "estado": "Encerrada"
-  },
-  {
-   "hora": "17:42",
+   "hora": "10:00",
    "tipo": "politica",
    "rotulo": "Câmara",
    "titulo": "Sessão Deliberativa no Plenário",
@@ -65,8 +32,8 @@
     "REQ 4572/2026: Requer a urgência na Mensagem Nº 878 de 2026",
     "REQ 4591/2026: Requer regime de urgência para o Projeto de Lei nº 6.569, de 2025, que institui o Programa Nacional de…"
    ],
-   "link": "https://www.youtube.com/watch?v=4bkb3MAy0aw",
-   "estado": "Em Andamento"
+   "link": "https://www.camara.leg.br/agenda",
+   "estado": "Convocada"
   },
   {
    "hora": "",
@@ -80,20 +47,20 @@
    "estado": ""
   }
  ],
- "outros_jogos": 0,
+ "outros_jogos": 5,
  "fontes": {
   "camara": [
    {
-    "hora": "14:16",
+    "hora": "09:00",
     "tipo": "politica",
     "rotulo": "Câmara",
     "titulo": "Sessão Não Deliberativa Solene no Plenário",
     "detalhe": [],
-    "link": "https://www.youtube.com/watch?v=pDFILTjkb1Q",
-    "estado": "Encerrada"
+    "link": "https://www.camara.leg.br/agenda",
+    "estado": "Convocada"
    },
    {
-    "hora": "17:42",
+    "hora": "10:00",
     "tipo": "politica",
     "rotulo": "Câmara",
     "titulo": "Sessão Deliberativa no Plenário",
@@ -102,34 +69,11 @@
      "REQ 4572/2026: Requer a urgência na Mensagem Nº 878 de 2026",
      "REQ 4591/2026: Requer regime de urgência para o Projeto de Lei nº 6.569, de 2025, que institui o Programa Nacional de…"
     ],
-    "link": "https://www.youtube.com/watch?v=4bkb3MAy0aw",
-    "estado": "Em Andamento"
+    "link": "https://www.camara.leg.br/agenda",
+    "estado": "Convocada"
    }
   ],
-  "senado": [
-   {
-    "hora": "10:00",
-    "tipo": "politica",
-    "rotulo": "Senado",
-    "titulo": "Sessão deliberativa ordinária no Plenário",
-    "detalhe": [
-     "PEC 26/2026: Altera a Constituição Federal para dispor sobre transparência remuneratória; o incidente de conformidade no…",
-     "PL 6155/2026: Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da…",
-     "PL 3630/2025: Altera a Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais), para permitir o…"
-    ],
-    "link": "https://www25.senado.leg.br/web/atividade/plenario",
-    "estado": "Encerrada"
-   },
-   {
-    "hora": "15:00",
-    "tipo": "politica",
-    "rotulo": "Senado",
-    "titulo": "Sessão especial no Plenário",
-    "detalhe": [],
-    "link": "https://www25.senado.leg.br/web/atividade/plenario",
-    "estado": "Encerrada"
-   }
-  ],
+  "senado": [],
   "copom": []
  },
  "erros": []
