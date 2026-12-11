@@ -1,6 +1,6 @@
 {
  "data": "2026-12-10",
- "atualizado": "2026-12-10T20:01:23-0300",
+ "atualizado": "2026-12-10T21:02:47-0300",
  "itens": [
   {
    "hora": "00:00",
@@ -132,5 +132,7 @@
   ],
   "copom": []
  },
- "erros": []
+ "erros": [
+  "camara: URLError(TimeoutError('timed out'))"
+ ]
 }
