@@ -1,6 +1,6 @@
 {
- "data": "2026-12-11",
- "atualizado": "2026-12-11T23:01:14-0300",
+ "data": "2026-12-12",
+ "atualizado": "2026-12-12T00:09:27-0300",
  "itens": [
   {
    "hora": "00:00",
@@ -14,37 +14,6 @@
    "estado": ""
   },
   {
-   "hora": "09:11",
-   "tipo": "politica",
-   "rotulo": "Câmara",
-   "titulo": "Sessão Não Deliberativa Solene no Plenário",
-   "detalhe": [],
-   "link": "https://www.youtube.com/watch?v=BuEKvlJOE8M",
-   "estado": "Encerrada"
-  },
-  {
-   "hora": "10:36",
-   "tipo": "politica",
-   "rotulo": "Câmara",
-   "titulo": "Sessão Deliberativa no Plenário",
-   "detalhe": [
-    "REQ 4538/2026: Requer urgência para o PL nº 5294 de 2025",
-    "REQ 4572/2026: Requer a urgência na Mensagem Nº 878 de 2026",
-    "REQ 4591/2026: Requer regime de urgência para o Projeto de Lei nº 6.569, de 2025, que institui o Programa Nacional de…"
-   ],
-   "link": "https://www.youtube.com/watch?v=y6sK4SRnUSo",
-   "estado": "Encerrada"
-  },
-  {
-   "hora": "17:00",
-   "tipo": "politica",
-   "rotulo": "Congresso",
-   "titulo": "Sessão solene no Plenário",
-   "detalhe": [],
-   "link": "https://www25.senado.leg.br/web/atividade/plenario",
-   "estado": "Encerrada"
-  },
-  {
    "hora": "",
    "tipo": "tempo",
    "rotulo": "Alerta INMET",
@@ -56,43 +25,10 @@
    "estado": ""
   }
  ],
- "outros_jogos": 5,
+ "outros_jogos": 24,
  "fontes": {
-  "camara": [
-   {
-    "hora": "09:11",
-    "tipo": "politica",
-    "rotulo": "Câmara",
-    "titulo": "Sessão Não Deliberativa Solene no Plenário",
-    "detalhe": [],
-    "link": "https://www.youtube.com/watch?v=BuEKvlJOE8M",
-    "estado": "Encerrada"
-   },
-   {
-    "hora": "10:36",
-    "tipo": "politica",
-    "rotulo": "Câmara",
-    "titulo": "Sessão Deliberativa no Plenário",
-    "detalhe": [
-     "REQ 4538/2026: Requer urgência para o PL nº 5294 de 2025",
-     "REQ 4572/2026: Requer a urgência na Mensagem Nº 878 de 2026",
-     "REQ 4591/2026: Requer regime de urgência para o Projeto de Lei nº 6.569, de 2025, que institui o Programa Nacional de…"
-    ],
-    "link": "https://www.youtube.com/watch?v=y6sK4SRnUSo",
-    "estado": "Encerrada"
-   }
-  ],
-  "senado": [
-   {
-    "hora": "17:00",
-    "tipo": "politica",
-    "rotulo": "Congresso",
-    "titulo": "Sessão solene no Plenário",
-    "detalhe": [],
-    "link": "https://www25.senado.leg.br/web/atividade/plenario",
-    "estado": "Encerrada"
-   }
-  ],
+  "camara": [],
+  "senado": [],
   "copom": []
  },
  "erros": []
