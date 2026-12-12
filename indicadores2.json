@@ -1,5 +1,5 @@
 {
- "atualizado_utc": "2026-12-12T09:50:47Z",
+ "atualizado_utc": "2026-12-12T12:35:10Z",
  "itens": {
   "caged": {
    "id": "caged",
@@ -1410,5 +1410,9 @@
    "tags": "#treasury #juros #eua"
   }
  },
- "erros": []
+ "erros": [
+  "inadimplencia: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
+  "contas_externas: <HTTPError 502: 'Bad Gateway'>",
+  "incc: <HTTPError 503: 'Service Unavailable'>"
+ ]
 }
