@@ -1,5 +1,5 @@
 {
- "atualizado_utc": "2026-12-11T12:21:23Z",
+ "atualizado_utc": "2026-12-12T05:37:02Z",
  "itens": {
   "caged": {
    "id": "caged",
@@ -593,24 +593,24 @@
    "tag": "EUA · Juros",
    "titulo": "Juros nos EUA",
    "sub": "Decisão do Fed (Federal Reserve)",
-   "ref": "2026-12-09",
-   "ref_txt": "decisão de 09/12",
-   "valor": "3,75%–4,00%",
+   "ref": "2026-12-10",
+   "ref_txt": "em vigor desde 10/12",
+   "valor": "4,00%–4,25%",
    "cor": "neutro",
    "selo": [
-    "= MANTIDOS",
+    "▲ ALTA DE 0,25 P.P.",
     "neutro"
    ],
-   "frase": "ao ano. A taxa segue no mesmo nível desde setembro de 2026.",
+   "frase": "ao ano. Os juros foram elevados na última reunião.",
    "apoio": [
     [
      "Última mudança",
-     "17/09/26",
+     "10/12/26",
      "teto da taxa"
     ],
     [
      "Taxa anterior",
-     "3,75%",
+     "4,00%",
      "antes da última mudança"
     ],
     [
@@ -621,10 +621,6 @@
    ],
    "graf_tit": "Taxa a cada mudança · % ao ano",
    "graf": [
-    [
-     "mar/23",
-     5.0
-    ],
     [
      "mai/23",
      5.25
@@ -660,6 +656,10 @@
     [
      "set/26",
      4.0
+    ],
+    [
+     "dez/26",
+     4.25
     ]
    ],
    "graf_fmt": "num2",
@@ -875,6 +875,15 @@
      ],
      "var": 0.0,
      "acao": "manteve"
+    },
+    {
+     "data": "2026-12-09",
+     "faixa": [
+      4.0,
+      4.25
+     ],
+     "var": 0.25,
+     "acao": "alta"
     }
    ],
    "proximas": [
@@ -1317,19 +1326,19 @@
    "tag": "EUA · Mercado",
    "titulo": "Juro de 10 anos dos EUA",
    "sub": "Rendimento do título do Tesouro americano",
-   "ref": "2026-12-09",
-   "ref_txt": "09/12/2026",
-   "valor": "4,92%",
+   "ref": "2026-12-10",
+   "ref_txt": "10/12/2026",
+   "valor": "4,93%",
    "cor": "neutro",
    "selo": [
-    "▲ SOBE",
-    "ruim"
+    "▼ CAI",
+    "bom"
    ],
    "frase": "ao ano. É a referência dos juros de longo prazo no mundo e influencia o dólar, a bolsa e os juros futuros no Brasil.",
    "apoio": [
     [
      "Anterior",
-     "4,88%",
+     "4,98%",
      "há 1 mês"
     ],
     [
@@ -1391,7 +1400,7 @@
     ],
     [
      "dez/26",
-     4.92
+     4.93
     ]
    ],
    "graf_fmt": "num1",
