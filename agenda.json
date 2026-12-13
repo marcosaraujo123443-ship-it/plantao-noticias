@@ -1,6 +1,6 @@
 {
  "data": "2026-12-13",
- "atualizado": "2026-12-13T05:27:38-0300",
+ "atualizado": "2026-12-13T07:02:45-0300",
  "itens": [
   {
    "hora": "00:01",
@@ -31,5 +31,7 @@
   "senado": [],
   "copom": []
  },
- "erros": []
+ "erros": [
+  "copom: <HTTPError 502: 'Bad Gateway'>"
+ ]
 }
