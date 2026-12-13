@@ -1,5 +1,5 @@
 {
- "atualizado_utc": "2026-12-13T18:16:31Z",
+ "atualizado_utc": "2026-12-13T21:15:59Z",
  "indicadores": [
   {
    "nome": "Ibovespa",
@@ -9,8 +9,8 @@
   },
   {
    "nome": "Dólar",
-   "valor": 5.7448,
-   "var": -0.5728724969279564,
+   "valor": 5.7406,
+   "var": -0.645563266930893,
    "tipo": "brl"
   },
   {
@@ -21,8 +21,8 @@
   },
   {
    "nome": "Bitcoin",
-   "valor": 275413.869616,
-   "var": 0.7141586173704306,
+   "valor": 275163.261304,
+   "var": 0.6961339639300901,
    "tipo": "brl"
   },
   {
@@ -42,26 +42,26 @@
   {
    "ticker": "PETR4",
    "nome": "Petrobras",
-   "preco": 41.42,
-   "var": 0.0
+   "preco": 39.79,
+   "var": -3.935296957991319
   },
   {
    "ticker": "VALE3",
    "nome": "Vale",
-   "preco": 57.33,
-   "var": 0.0
+   "preco": 57.99,
+   "var": 1.151229722658309
   },
   {
    "ticker": "ITUB4",
    "nome": "Itaú",
-   "preco": 38.58,
-   "var": 0.0
+   "preco": 38.8,
+   "var": 0.5702436495593544
   },
   {
    "ticker": "BBDC4",
    "nome": "Bradesco",
-   "preco": 13.8,
-   "var": 0.0
+   "preco": 13.77,
+   "var": -0.21739130434783593
   },
   {
    "ticker": "BBAS3",
@@ -78,20 +78,20 @@
   {
    "ticker": "ABEV3",
    "nome": "Ambev",
-   "preco": 15.59,
-   "var": 0.0
+   "preco": 15.51,
+   "var": -0.5131494547787052
   },
   {
    "ticker": "WEGE3",
    "nome": "WEG",
-   "preco": 47.53,
-   "var": 0.0
+   "preco": 47.48,
+   "var": -0.10519671786241025
   },
   {
    "ticker": "ITSA4",
    "nome": "Itaúsa",
-   "preco": 12.73,
-   "var": 0.0
+   "preco": 12.81,
+   "var": 0.628436763550666
   },
   {
    "ticker": "BPAC11",
@@ -102,38 +102,38 @@
   {
    "ticker": "SUZB3",
    "nome": "Suzano",
-   "preco": 50.34,
-   "var": 0.0
+   "preco": 50.83,
+   "var": 0.9733810091378414
   },
   {
    "ticker": "PRIO3",
    "nome": "PRIO",
-   "preco": 58.9,
-   "var": 0.0
+   "preco": 55.07,
+   "var": -6.502546689303901
   },
   {
    "ticker": "RENT3",
    "nome": "Localiza",
-   "preco": 27.16,
-   "var": 0.0
+   "preco": 27.61,
+   "var": 1.6568483063328365
   },
   {
    "ticker": "EMBJ3",
    "nome": "Embraer",
-   "preco": 111.2,
-   "var": 0.0
+   "preco": 113.01,
+   "var": 1.6276978417266275
   },
   {
    "ticker": "GGBR4",
    "nome": "Gerdau",
-   "preco": 24.63,
-   "var": 0.0
+   "preco": 24.35,
+   "var": -1.1368250101502109
   },
   {
    "ticker": "RADL3",
    "nome": "Raia Drogasil",
-   "preco": 15.81,
-   "var": 0.0
+   "preco": 15.77,
+   "var": -0.25300442757748565
   },
   {
    "ticker": "LREN3",
@@ -150,14 +150,14 @@
   {
    "ticker": "AXIA3",
    "nome": "Axia (Eletrobras)",
-   "preco": 46.47,
-   "var": 0.0
+   "preco": 47.65,
+   "var": 2.539272649020874
   },
   {
    "ticker": "CMIG4",
    "nome": "Cemig",
-   "preco": 10.89,
-   "var": 0.0
+   "preco": 10.95,
+   "var": 0.550964187327807
   }
  ],
  "ibov": [
@@ -1755,7 +1755,6 @@
   }
  },
  "erros": [
-  "moedas (awesomeapi): HTTP Error 429: Too Many Requests",
-  "fiis: <urlopen error timed out>"
+  "moedas (awesomeapi): HTTP Error 429: Too Many Requests"
  ]
 }
