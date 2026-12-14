@@ -1,5 +1,5 @@
 {
- "atualizado_utc": "2026-12-14T03:16:32Z",
+ "atualizado_utc": "2026-12-14T06:16:00Z",
  "indicadores": [
   {
    "nome": "Ibovespa",
@@ -15,15 +15,27 @@
   },
   {
    "nome": "Euro",
-   "valor": 6.1919,
-   "var": -0.027447687935922005,
+   "valor": 6.1917,
+   "var": -0.030676827693099096,
    "tipo": "brl"
   },
   {
    "nome": "Bitcoin",
-   "valor": 273129.90948,
-   "var": -0.08114334567822512,
+   "valor": 273398.708672,
+   "var": 0.01719120869327906,
    "tipo": "brl"
+  },
+  {
+   "nome": "Selic",
+   "valor": 13.75,
+   "var": null,
+   "tipo": "pct"
+  },
+  {
+   "nome": "IPCA 12m",
+   "valor": 4.82,
+   "var": null,
+   "tipo": "pct"
   }
  ],
  "acoes": [
@@ -1743,9 +1755,6 @@
   }
  },
  "erros": [
-  "moedas (awesomeapi): HTTP Error 429: Too Many Requests",
-  "Selic: HTTP Error 503: Service Unavailable",
-  "IPCA 12m: HTTP Error 503: Service Unavailable",
-  "fiis: <urlopen error timed out>"
+  "moedas (awesomeapi): HTTP Error 429: Too Many Requests"
  ]
 }
