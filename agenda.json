@@ -1,18 +1,7 @@
 {
  "data": "2026-12-14",
- "atualizado": "2026-12-14T10:01:24-0300",
+ "atualizado": "2026-12-14T11:01:19-0300",
  "itens": [
-  {
-   "hora": "00:00",
-   "tipo": "tempo",
-   "rotulo": "Alerta INMET",
-   "titulo": "Tempestade (perigo) em PR, RS, SC",
-   "detalhe": [
-    "Chuva entre 30 e 60 mm/h ou 50 e 100 mm/dia, ventos intensos (60-100 km/h), e queda de granizo. Risco de corte de energia elétrica,…"
-   ],
-   "link": "#tempo",
-   "estado": ""
-  },
   {
    "hora": "09:09",
    "tipo": "politica",
@@ -20,7 +9,18 @@
    "titulo": "Sessão Não Deliberativa Solene no Plenário",
    "detalhe": [],
    "link": "https://www.youtube.com/watch?v=gHkF0A2luQA",
-   "estado": "Em Andamento"
+   "estado": "Encerrada"
+  },
+  {
+   "hora": "09:46",
+   "tipo": "tempo",
+   "rotulo": "Alerta INMET",
+   "titulo": "Tempestade (perigo) em MS, PR, RS, SC, SP",
+   "detalhe": [
+    "Chuva entre 30 e 60 mm/h ou 50 e 100 mm/dia, ventos intensos (60-100 km/h), e queda de granizo. Risco de corte de energia elétrica,…"
+   ],
+   "link": "#tempo",
+   "estado": ""
   },
   {
    "hora": "10:00",
@@ -29,7 +29,7 @@
    "titulo": "Sessão especial no Plenário",
    "detalhe": [],
    "link": "https://www25.senado.leg.br/web/atividade/plenario",
-   "estado": "Agendada"
+   "estado": "Em andamento"
   },
   {
    "hora": "11:00",
@@ -84,7 +84,7 @@
     "titulo": "Sessão Não Deliberativa Solene no Plenário",
     "detalhe": [],
     "link": "https://www.youtube.com/watch?v=gHkF0A2luQA",
-    "estado": "Em Andamento"
+    "estado": "Encerrada"
    },
    {
     "hora": "18:00",
@@ -108,7 +108,7 @@
     "titulo": "Sessão especial no Plenário",
     "detalhe": [],
     "link": "https://www25.senado.leg.br/web/atividade/plenario",
-    "estado": "Agendada"
+    "estado": "Em andamento"
    }
   ],
   "copom": []
