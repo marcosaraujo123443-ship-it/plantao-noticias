@@ -1,6 +1,6 @@
 {
  "data": "2026-12-14",
- "atualizado": "2026-12-14T11:01:19-0300",
+ "atualizado": "2026-12-14T12:06:54-0300",
  "itens": [
   {
    "hora": "09:09",
@@ -114,6 +114,7 @@
   "copom": []
  },
  "erros": [
-  "copom: <HTTPError 503: 'Service Unavailable'>"
+  "camara: URLError(TimeoutError('timed out'))",
+  "senado: URLError(TimeoutError('timed out'))"
  ]
 }
