@@ -1,5 +1,5 @@
 {
- "atualizado_utc": "2026-12-13T21:33:15Z",
+ "atualizado_utc": "2026-12-14T00:16:59Z",
  "indicadores": [
   {
    "nome": "Ibovespa",
@@ -9,33 +9,21 @@
   },
   {
    "nome": "Dólar",
-   "valor": 5.7406,
-   "var": -0.645563266930893,
+   "valor": 5.7448,
+   "var": 0.005222386630676645,
    "tipo": "brl"
   },
   {
    "nome": "Euro",
-   "valor": 6.1936,
-   "var": -0.4052228725799134,
+   "valor": 6.1941,
+   "var": 0.008072849392926074,
    "tipo": "brl"
   },
   {
    "nome": "Bitcoin",
-   "valor": 275007.74845,
-   "var": 0.6392239567391433,
+   "valor": 274319.772456,
+   "var": 0.3541431023112329,
    "tipo": "brl"
-  },
-  {
-   "nome": "Selic",
-   "valor": 13.75,
-   "var": null,
-   "tipo": "pct"
-  },
-  {
-   "nome": "IPCA 12m",
-   "valor": 4.82,
-   "var": null,
-   "tipo": "pct"
   }
  ],
  "acoes": [
@@ -1590,7 +1578,7 @@
   }
  ],
  "vm_cache": {
-  "data": "2026-12-13",
+  "data": "2026-12-14",
   "vm": {
    "PETR4": {
     "vm": 512843000000.0,
@@ -1755,6 +1743,8 @@
   }
  },
  "erros": [
-  "moedas (awesomeapi): HTTP Error 429: Too Many Requests"
+  "moedas (awesomeapi): HTTP Error 429: Too Many Requests",
+  "Selic: HTTP Error 503: Service Unavailable",
+  "IPCA 12m: HTTP Error 503: Service Unavailable"
  ]
 }
