@@ -1,5 +1,5 @@
 {
- "atualizado_utc": "2026-12-14T21:31:04Z",
+ "atualizado_utc": "2026-12-14T21:46:00Z",
  "indicadores": [
   {
    "nome": "Ibovespa",
@@ -15,19 +15,25 @@
   },
   {
    "nome": "Euro",
-   "valor": 6.198,
-   "var": 0.07104107465771836,
+   "valor": 6.1974,
+   "var": 0.06135365538619819,
    "tipo": "brl"
   },
   {
    "nome": "Bitcoin",
-   "valor": 267742.486545,
-   "var": -2.4882488210992038,
+   "valor": 267815.771895,
+   "var": -2.461558313714751,
    "tipo": "brl"
   },
   {
    "nome": "Selic",
    "valor": 13.75,
+   "var": null,
+   "tipo": "pct"
+  },
+  {
+   "nome": "IPCA 12m",
+   "valor": 4.82,
    "var": null,
    "tipo": "pct"
   }
@@ -108,8 +114,8 @@
   {
    "ticker": "RENT3",
    "nome": "Localiza",
-   "preco": 28.0,
-   "var": 1.4125316914161523
+   "preco": 28.08,
+   "var": 1.7022817819630554
   },
   {
    "ticker": "EMBJ3",
@@ -416,8 +422,8 @@
   {
    "ticker": "RENT3",
    "nome": "Localiza",
-   "preco": 28.0,
-   "var": 1.4125316914161523
+   "preco": 28.08,
+   "var": 1.7022817819630554
   },
   {
    "ticker": "LREN3",
@@ -1755,7 +1761,6 @@
   }
  },
  "erros": [
-  "moedas (awesomeapi): HTTP Error 429: Too Many Requests",
-  "IPCA 12m: HTTP Error 304: Not Modified"
+  "moedas (awesomeapi): HTTP Error 429: Too Many Requests"
  ]
 }
