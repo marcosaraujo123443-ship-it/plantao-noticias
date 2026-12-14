@@ -1,6 +1,6 @@
 {
  "data": "2026-12-14",
- "atualizado": "2026-12-14T09:01:29-0300",
+ "atualizado": "2026-12-14T10:01:24-0300",
  "itens": [
   {
    "hora": "00:00",
@@ -14,13 +14,13 @@
    "estado": ""
   },
   {
-   "hora": "09:00",
+   "hora": "09:09",
    "tipo": "politica",
    "rotulo": "Câmara",
    "titulo": "Sessão Não Deliberativa Solene no Plenário",
    "detalhe": [],
-   "link": "https://www.camara.leg.br/agenda",
-   "estado": "Convocada"
+   "link": "https://www.youtube.com/watch?v=gHkF0A2luQA",
+   "estado": "Em Andamento"
   },
   {
    "hora": "10:00",
@@ -78,13 +78,13 @@
     "estado": "Convocada"
    },
    {
-    "hora": "09:00",
+    "hora": "09:09",
     "tipo": "politica",
     "rotulo": "Câmara",
     "titulo": "Sessão Não Deliberativa Solene no Plenário",
     "detalhe": [],
-    "link": "https://www.camara.leg.br/agenda",
-    "estado": "Convocada"
+    "link": "https://www.youtube.com/watch?v=gHkF0A2luQA",
+    "estado": "Em Andamento"
    },
    {
     "hora": "18:00",
@@ -113,5 +113,7 @@
   ],
   "copom": []
  },
- "erros": []
+ "erros": [
+  "copom: <HTTPError 503: 'Service Unavailable'>"
+ ]
 }
