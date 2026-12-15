@@ -1,28 +1,28 @@
 {
- "atualizado_utc": "2026-12-15T12:45:58Z",
+ "atualizado_utc": "2026-12-15T13:01:27Z",
  "indicadores": [
   {
    "nome": "Ibovespa",
    "valor": 163550.44,
-   "var": -0.9831670020495897,
+   "var": 0.0,
    "tipo": "pts"
   },
   {
    "nome": "Dólar",
-   "valor": 5.781,
-   "var": 0.18195996880685517,
+   "valor": 5.7814,
+   "var": 0.18889177714236371,
    "tipo": "brl"
   },
   {
    "nome": "Euro",
-   "valor": 6.2052,
-   "var": -0.09981646649709353,
+   "valor": 6.2055,
+   "var": -0.09498663747303793,
    "tipo": "brl"
   },
   {
    "nome": "Bitcoin",
-   "valor": 264935.31003,
-   "var": 0.2875096674315847,
+   "valor": 265014.17273999995,
+   "var": 0.3104213326115879,
    "tipo": "brl"
   },
   {
@@ -422,8 +422,8 @@
   {
    "ticker": "RENT3",
    "nome": "Localiza",
-   "preco": 28.0,
-   "var": 1.4125316914161523
+   "preco": 28.08,
+   "var": 1.7022817819630554
   },
   {
    "ticker": "LREN3",
@@ -646,6 +646,12 @@
    "nome": "EZTec",
    "preco": 9.76,
    "var": -0.10235414534288667
+  },
+  {
+   "ticker": "RAIZ4",
+   "nome": "Raízen",
+   "preco": 0.3,
+   "var": 0.0
   }
  ],
  "maiores": [
@@ -1755,6 +1761,7 @@
   }
  },
  "erros": [
-  "moedas (awesomeapi): HTTP Error 429: Too Many Requests"
+  "moedas (awesomeapi): HTTP Error 429: Too Many Requests",
+  "fiis: <urlopen error timed out>"
  ]
 }
