@@ -1,6 +1,6 @@
 {
  "data": "2026-12-15",
- "atualizado": "2026-12-15T10:01:26-0300",
+ "atualizado": "2026-12-15T10:50:59-0300",
  "itens": [
   {
    "hora": "00:00",
@@ -20,7 +20,7 @@
    "titulo": "Sessão especial no Plenário",
    "detalhe": [],
    "link": "https://www25.senado.leg.br/web/atividade/plenario",
-   "estado": "Agendada"
+   "estado": "Em andamento"
   },
   {
    "hora": "11:00",
@@ -85,7 +85,7 @@
     "titulo": "Sessão especial no Plenário",
     "detalhe": [],
     "link": "https://www25.senado.leg.br/web/atividade/plenario",
-    "estado": "Agendada"
+    "estado": "Em andamento"
    },
    {
     "hora": "14:00",
@@ -103,5 +103,7 @@
   ],
   "copom": []
  },
- "erros": []
+ "erros": [
+  "camara: URLError(TimeoutError('timed out'))"
+ ]
 }
