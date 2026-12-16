@@ -1,12 +1,12 @@
 {
- "data": "2026-12-15",
- "atualizado": "2026-12-15T23:01:27-0300",
+ "data": "2026-12-16",
+ "atualizado": "2026-12-16T01:01:18-0300",
  "itens": [
   {
-   "hora": "08:45",
+   "hora": "00:00",
    "tipo": "tempo",
    "rotulo": "Alerta INMET",
-   "titulo": "Tempestade (perigo) em MS, PR, SC, SP",
+   "titulo": "Tempestade (perigo) em GO, MG, MS, MT, PR, SP",
    "detalhe": [
     "Chuva entre 30 e 60 mm/h ou 50 e 100 mm/dia, ventos intensos (60-100 km/h), e queda de granizo. Risco de corte de energia elétrica,…"
    ],
@@ -16,37 +16,57 @@
   {
    "hora": "10:00",
    "tipo": "politica",
-   "rotulo": "Senado",
-   "titulo": "Sessão especial no Plenário",
+   "rotulo": "Congresso",
+   "titulo": "Sessão solene no Plenário",
    "detalhe": [],
    "link": "https://www25.senado.leg.br/web/atividade/plenario",
-   "estado": "Encerrada"
+   "estado": "Convocada"
   },
   {
-   "hora": "11:49",
+   "hora": "11:00",
+   "tipo": "politica",
+   "rotulo": "Câmara",
+   "titulo": "Sessão Não Deliberativa Solene no Plenário",
+   "detalhe": [],
+   "link": "https://www.camara.leg.br/agenda",
+   "estado": "Convocada"
+  },
+  {
+   "hora": "12:00",
    "tipo": "politica",
    "rotulo": "Câmara",
    "titulo": "Sessão Deliberativa no Plenário",
    "detalhe": [
     "REQ 3143/2015: Requer Urgência Urgentíssima para o Projeto de Lei nº 3053, de 2015, que altera a Lei nº 9.503, de 23 de…",
-    "REQ 3787/2025: Requeiro nos termos do art. 155, do Regimento Interno da Câmara dos Deputados, regime de urgência para a…",
-    "REQ 4572/2026: Requer a urgência na Mensagem Nº 878 de 2026"
+    "REQ 4572/2026: Requer a urgência na Mensagem Nº 878 de 2026",
+    "REQ 4603/2026: Requer regime de urgência para do Projeto de Lei nº 6.063, de 2026, que “altera o art. 40 da Lei nº 9.096, de…"
    ],
-   "link": "https://www.youtube.com/watch?v=xhluQcrAoTQ",
-   "estado": "Em Andamento"
+   "link": "https://www.camara.leg.br/agenda",
+   "estado": "Convocada"
   },
   {
-   "hora": "14:00",
+   "hora": "12:00",
    "tipo": "politica",
    "rotulo": "Senado",
    "titulo": "Sessão deliberativa ordinária no Plenário",
    "detalhe": [
-    "PL 1361/2025: Altera a Lei nº 14.260, de 8 de dezembro de 2021, para tornar permanentes os incentivos à indústria da…",
-    "PL 3402/2026: Altera a Lei nº 13.483, de 21 de setembro de 2017, para dispor sobre as operações de financiamento à inovação…",
-    "PLS 49/2015: Institui a Política Nacional do Livro e regulação de preços."
+    "PL 1874/2022 (Substitutivo-CD): Institui a Política Nacional de Economia Circular, estabelece mecanismos de estímulo, parâmetros e…",
+    "PL 4675/2025: Altera a Lei nº 12.529, de 30 de novembro de 2011, a fim de dispor sobre os processos administrativos para…",
+    "PL 2231/2022: Altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), para permitir a realização…"
    ],
    "link": "https://www25.senado.leg.br/web/atividade/plenario",
-   "estado": "Em andamento"
+   "estado": "Suspensa"
+  },
+  {
+   "hora": "12:00",
+   "tipo": "tempo",
+   "rotulo": "Alerta INMET",
+   "titulo": "Tempestade (perigo) em ES, GO, MG, MS, PR, RJ…",
+   "detalhe": [
+    "Chuva entre 30 e 60 mm/h ou 50 e 100 mm/dia, ventos intensos (60-100 km/h), e queda de granizo. Risco de corte de energia elétrica,…"
+   ],
+   "link": "#tempo",
+   "estado": ""
   },
   {
    "hora": "",
@@ -64,41 +84,50 @@
  "fontes": {
   "camara": [
    {
-    "hora": "11:49",
+    "hora": "11:00",
+    "tipo": "politica",
+    "rotulo": "Câmara",
+    "titulo": "Sessão Não Deliberativa Solene no Plenário",
+    "detalhe": [],
+    "link": "https://www.camara.leg.br/agenda",
+    "estado": "Convocada"
+   },
+   {
+    "hora": "12:00",
     "tipo": "politica",
     "rotulo": "Câmara",
     "titulo": "Sessão Deliberativa no Plenário",
     "detalhe": [
      "REQ 3143/2015: Requer Urgência Urgentíssima para o Projeto de Lei nº 3053, de 2015, que altera a Lei nº 9.503, de 23 de…",
-     "REQ 3787/2025: Requeiro nos termos do art. 155, do Regimento Interno da Câmara dos Deputados, regime de urgência para a…",
-     "REQ 4572/2026: Requer a urgência na Mensagem Nº 878 de 2026"
+     "REQ 4572/2026: Requer a urgência na Mensagem Nº 878 de 2026",
+     "REQ 4603/2026: Requer regime de urgência para do Projeto de Lei nº 6.063, de 2026, que “altera o art. 40 da Lei nº 9.096, de…"
     ],
-    "link": "https://www.youtube.com/watch?v=xhluQcrAoTQ",
-    "estado": "Em Andamento"
+    "link": "https://www.camara.leg.br/agenda",
+    "estado": "Convocada"
    }
   ],
   "senado": [
    {
     "hora": "10:00",
     "tipo": "politica",
-    "rotulo": "Senado",
-    "titulo": "Sessão especial no Plenário",
+    "rotulo": "Congresso",
+    "titulo": "Sessão solene no Plenário",
     "detalhe": [],
     "link": "https://www25.senado.leg.br/web/atividade/plenario",
-    "estado": "Encerrada"
+    "estado": "Convocada"
    },
    {
-    "hora": "14:00",
+    "hora": "12:00",
     "tipo": "politica",
     "rotulo": "Senado",
     "titulo": "Sessão deliberativa ordinária no Plenário",
     "detalhe": [
-     "PL 1361/2025: Altera a Lei nº 14.260, de 8 de dezembro de 2021, para tornar permanentes os incentivos à indústria da…",
-     "PL 3402/2026: Altera a Lei nº 13.483, de 21 de setembro de 2017, para dispor sobre as operações de financiamento à inovação…",
-     "PLS 49/2015: Institui a Política Nacional do Livro e regulação de preços."
+     "PL 1874/2022 (Substitutivo-CD): Institui a Política Nacional de Economia Circular, estabelece mecanismos de estímulo, parâmetros e…",
+     "PL 4675/2025: Altera a Lei nº 12.529, de 30 de novembro de 2011, a fim de dispor sobre os processos administrativos para…",
+     "PL 2231/2022: Altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), para permitir a realização…"
     ],
     "link": "https://www25.senado.leg.br/web/atividade/plenario",
-    "estado": "Em andamento"
+    "estado": "Suspensa"
    }
   ],
   "copom": []
