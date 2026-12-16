@@ -1,5 +1,5 @@
 {
- "atualizado_utc": "2026-12-16T12:45:59Z",
+ "atualizado_utc": "2026-12-16T13:01:01Z",
  "indicadores": [
   {
    "nome": "Ibovespa",
@@ -9,20 +9,20 @@
   },
   {
    "nome": "Dólar",
-   "valor": 5.7557,
-   "var": -0.42041522491349514,
+   "valor": 5.759,
+   "var": -0.3633217993079585,
    "tipo": "brl"
   },
   {
    "nome": "Euro",
-   "valor": 6.1602,
-   "var": -1.0902201313402249,
+   "valor": 6.1664,
+   "var": -0.990671312278224,
    "tipo": "brl"
   },
   {
    "nome": "Bitcoin",
-   "valor": 254187.25238999998,
-   "var": -0.1722172621567153,
+   "valor": 253862.53659000003,
+   "var": -0.3568738065223065,
    "tipo": "brl"
   },
   {
@@ -627,7 +627,7 @@
    "ticker": "YDUQ3",
    "nome": "Yduqs",
    "preco": 10.9,
-   "var": 5.825242718446599
+   "var": 0.0
   },
   {
    "ticker": "MOTV3",
@@ -646,6 +646,12 @@
    "nome": "EZTec",
    "preco": 9.69,
    "var": -0.7172131147541005
+  },
+  {
+   "ticker": "RAIZ4",
+   "nome": "Raízen",
+   "preco": 0.3,
+   "var": 0.0
   }
  ],
  "maiores": [
@@ -839,7 +845,7 @@
    "pvp": 0.82,
    "vm": 5807740000.0,
    "liq": 25847900.0,
-   "var": -0.7192575406032575
+   "var": 0.0
   },
   {
    "papel": "MXRF11",
@@ -859,7 +865,7 @@
    "pvp": 0.83,
    "vm": 4434970000.0,
    "liq": 7078120.0,
-   "var": -1.258581235697953
+   "var": 0.0
   },
   {
    "papel": "KNRI11",
@@ -1143,12 +1149,12 @@
   {
    "papel": "TVRI11",
    "segmento": "Escritórios",
-   "cotacao": 79.0,
+   "cotacao": 79.07,
    "dy": 15.74,
    "pvp": 0.79,
    "vm": 1258770000.0,
    "liq": 1396300.0,
-   "var": -1.3363307106281974
+   "var": -1.2489072061945827
   },
   {
    "papel": "MCLO11",
@@ -1163,12 +1169,12 @@
   {
    "papel": "JSRE11",
    "segmento": "Multicategoria",
-   "cotacao": 56.63,
+   "cotacao": 57.59,
    "dy": 10.09,
    "pvp": 0.57,
    "vm": 1195990000.0,
    "liq": 4858110.0,
-   "var": -0.7883672039243117
+   "var": 0.893482831114234
   },
   {
    "papel": "HGRE11",
@@ -1273,12 +1279,12 @@
   {
    "papel": "RBRR11",
    "segmento": "Multicategoria",
-   "cotacao": 63.0,
+   "cotacao": 0.0,
    "dy": 15.45,
    "pvp": 0.68,
    "vm": 1026920000.0,
    "liq": 1586470.0,
-   "var": 0.0
+   "var": -100.0
   },
   {
    "papel": "VRTA11",
@@ -1293,22 +1299,22 @@
   {
    "papel": "TRXB11",
    "segmento": "Multicategoria",
-   "cotacao": 198.0,
+   "cotacao": 194.21,
    "dy": 13.93,
    "pvp": 1.82,
    "vm": 945030000.0,
    "liq": 22300500.0,
-   "var": -4.807692307692313
+   "var": -6.629807692307688
   },
   {
    "papel": "VCJR11",
    "segmento": "Outros",
-   "cotacao": 63.0,
+   "cotacao": 0.0,
    "dy": 16.29,
    "pvp": 0.66,
    "vm": 927610000.0,
    "liq": 1639600.0,
-   "var": 0.0
+   "var": -100.0
   },
   {
    "papel": "HSLG11",
@@ -1462,12 +1468,12 @@
   {
    "papel": "XPCI11",
    "segmento": "Outros",
-   "cotacao": 72.67,
+   "cotacao": 72.04,
    "dy": 14.49,
    "pvp": 0.82,
    "vm": 626860000.0,
    "liq": 1853630.0,
-   "var": -1.0619469026548645
+   "var": 0.0
   },
   {
    "papel": "VGHF11",
@@ -1561,12 +1567,12 @@
   {
    "papel": "RZAK11",
    "segmento": "Multicategoria",
-   "cotacao": 64.26,
+   "cotacao": 64.29,
    "dy": 19.39,
    "pvp": 0.73,
    "vm": 566259000.0,
    "liq": 1553470.0,
-   "var": -1.9380436441324478
+   "var": -1.8922630856096356
   },
   {
    "papel": "ADSH11",
