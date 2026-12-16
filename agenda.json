@@ -1,6 +1,6 @@
 {
  "data": "2026-12-16",
- "atualizado": "2026-12-16T12:08:29-0300",
+ "atualizado": "2026-12-16T13:04:52-0300",
  "itens": [
   {
    "hora": "08:58",
@@ -20,20 +20,7 @@
    "titulo": "Sessão solene no Plenário",
    "detalhe": [],
    "link": "https://www25.senado.leg.br/web/atividade/plenario",
-   "estado": "Em andamento"
-  },
-  {
-   "hora": "12:00",
-   "tipo": "politica",
-   "rotulo": "Câmara",
-   "titulo": "Sessão Deliberativa no Plenário",
-   "detalhe": [
-    "REQ 3143/2015: Requer Urgência Urgentíssima para o Projeto de Lei nº 3053, de 2015, que altera a Lei nº 9.503, de 23 de…",
-    "REQ 4572/2026: Requer a urgência na Mensagem Nº 878 de 2026",
-    "REQ 4603/2026: Requer regime de urgência para do Projeto de Lei nº 6.063, de 2026, que “altera o art. 40 da Lei nº 9.096, de…"
-   ],
-   "link": "https://www.camara.leg.br/agenda",
-   "estado": "Convocada"
+   "estado": "Encerrada"
   },
   {
    "hora": "12:00",
@@ -46,7 +33,20 @@
     "PL 2231/2022: Altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), para permitir a realização…"
    ],
    "link": "https://www25.senado.leg.br/web/atividade/plenario",
-   "estado": "Suspensa"
+   "estado": "Em andamento"
+  },
+  {
+   "hora": "12:36",
+   "tipo": "politica",
+   "rotulo": "Câmara",
+   "titulo": "Sessão Deliberativa no Plenário",
+   "detalhe": [
+    "REQ 3143/2015: Requer Urgência Urgentíssima para o Projeto de Lei nº 3053, de 2015, que altera a Lei nº 9.503, de 23 de…",
+    "REQ 4572/2026: Requer a urgência na Mensagem Nº 878 de 2026",
+    "REQ 4603/2026: Requer regime de urgência para do Projeto de Lei nº 6.063, de 2026, que “altera o art. 40 da Lei nº 9.096, de…"
+   ],
+   "link": "https://www.youtube.com/watch?v=Q2qdvjmFGvs",
+   "estado": "Em Andamento"
   },
   {
    "hora": "",
@@ -64,7 +64,7 @@
  "fontes": {
   "camara": [
    {
-    "hora": "12:00",
+    "hora": "12:36",
     "tipo": "politica",
     "rotulo": "Câmara",
     "titulo": "Sessão Deliberativa no Plenário",
@@ -73,8 +73,8 @@
      "REQ 4572/2026: Requer a urgência na Mensagem Nº 878 de 2026",
      "REQ 4603/2026: Requer regime de urgência para do Projeto de Lei nº 6.063, de 2026, que “altera o art. 40 da Lei nº 9.096, de…"
     ],
-    "link": "https://www.camara.leg.br/agenda",
-    "estado": "Convocada"
+    "link": "https://www.youtube.com/watch?v=Q2qdvjmFGvs",
+    "estado": "Em Andamento"
    }
   ],
   "senado": [
@@ -85,7 +85,7 @@
     "titulo": "Sessão solene no Plenário",
     "detalhe": [],
     "link": "https://www25.senado.leg.br/web/atividade/plenario",
-    "estado": "Em andamento"
+    "estado": "Encerrada"
    },
    {
     "hora": "12:00",
@@ -98,7 +98,7 @@
      "PL 2231/2022: Altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), para permitir a realização…"
     ],
     "link": "https://www25.senado.leg.br/web/atividade/plenario",
-    "estado": "Suspensa"
+    "estado": "Em andamento"
    }
   ],
   "copom": []
