@@ -1,6 +1,6 @@
 {
  "data": "2026-12-15",
- "atualizado": "2026-12-15T21:01:26-0300",
+ "atualizado": "2026-12-15T22:02:54-0300",
  "itens": [
   {
    "hora": "08:45",
@@ -42,8 +42,8 @@
    "titulo": "Sessão deliberativa ordinária no Plenário",
    "detalhe": [
     "PL 1361/2025: Altera a Lei nº 14.260, de 8 de dezembro de 2021, para tornar permanentes os incentivos à indústria da…",
-    "PLS 49/2015: Institui a Política Nacional do Livro e regulação de preços.",
-    "PL 3630/2025: Altera a Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais), para permitir o…"
+    "PL 3402/2026: Altera a Lei nº 13.483, de 21 de setembro de 2017, para dispor sobre as operações de financiamento à inovação…",
+    "PLS 49/2015: Institui a Política Nacional do Livro e regulação de preços."
    ],
    "link": "https://www25.senado.leg.br/web/atividade/plenario",
    "estado": "Em andamento"
@@ -94,8 +94,8 @@
     "titulo": "Sessão deliberativa ordinária no Plenário",
     "detalhe": [
      "PL 1361/2025: Altera a Lei nº 14.260, de 8 de dezembro de 2021, para tornar permanentes os incentivos à indústria da…",
-     "PLS 49/2015: Institui a Política Nacional do Livro e regulação de preços.",
-     "PL 3630/2025: Altera a Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais), para permitir o…"
+     "PL 3402/2026: Altera a Lei nº 13.483, de 21 de setembro de 2017, para dispor sobre as operações de financiamento à inovação…",
+     "PLS 49/2015: Institui a Política Nacional do Livro e regulação de preços."
     ],
     "link": "https://www25.senado.leg.br/web/atividade/plenario",
     "estado": "Em andamento"
@@ -103,5 +103,7 @@
   ],
   "copom": []
  },
- "erros": []
+ "erros": [
+  "camara: URLError(TimeoutError('timed out'))"
+ ]
 }
