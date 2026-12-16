@@ -1,6 +1,19 @@
 {
- "atualizado_utc": "2026-12-16T02:02:05Z",
+ "atualizado_utc": "2026-12-16T02:04:07Z",
  "votacoes": [
+  {
+   "casa": "Senado",
+   "data": "2026-12-15",
+   "hora": "",
+   "materia": "PL 2720/2023",
+   "tipo": "Projeto de lei",
+   "ementa": "Tipifica crimes de discriminação contra pessoas expostas politicamente, contra pessoas que estejam respondendo a investigação preliminar, a termo circunstanciado, a inquérito ou a qualquer outro procedimento…",
+   "resultado": "Aprovado",
+   "descricao": "Votação nominal da Emenda nº 8 (Substitutivo), nos termos do último parecer de Plenário, ao Projeto de Lei nº 2.720, de 2023.",
+   "sim": 42,
+   "nao": 30,
+   "link": "https://www25.senado.leg.br/web/atividade/materias/-/materia/158351"
+  },
   {
    "casa": "Câmara",
    "data": "2026-12-14",
@@ -143,22 +156,7 @@
    "sim": 72,
    "nao": null,
    "link": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175516"
-  },
-  {
-   "casa": "Senado",
-   "data": "2026-12-02",
-   "hora": "",
-   "materia": "PL 6461/2019",
-   "tipo": "Projeto de lei",
-   "ementa": "Institui o Estatuto do Aprendiz; e altera a Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943 (CLT), e as Leis nºs 6.019, de 3 de janeiro de 1974, e 14.601, de 19 de junho de…",
-   "resultado": "Aprovado",
-   "descricao": "Votação nominal da Emenda nº 16 ao Projeto de Lei nº 6.461, de 2019, destacada.",
-   "sim": 35,
-   "nao": 33,
-   "link": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174061"
   }
  ],
- "erros": [
-  "Senado: URLError(TimeoutError('timed out'))"
- ]
+ "erros": []
 }
