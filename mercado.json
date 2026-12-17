@@ -1,5 +1,5 @@
 {
- "atualizado_utc": "2026-12-17T12:46:00Z",
+ "atualizado_utc": "2026-12-17T13:01:02Z",
  "indicadores": [
   {
    "nome": "Ibovespa",
@@ -9,20 +9,20 @@
   },
   {
    "nome": "Dólar",
-   "valor": 5.7371,
-   "var": -0.42004408727197573,
+   "valor": 5.7261,
+   "var": -0.6109732178501526,
    "tipo": "brl"
   },
   {
    "nome": "Euro",
-   "valor": 6.1424,
-   "var": -0.20146877234027416,
+   "valor": 6.1356,
+   "var": -0.3119516474946349,
    "tipo": "brl"
   },
   {
    "nome": "Bitcoin",
-   "valor": 261836.02323899997,
-   "var": 3.76826837683093,
+   "valor": 260813.318976,
+   "var": 3.561523486792484,
    "tipo": "brl"
   },
   {
@@ -561,7 +561,7 @@
    "ticker": "TAEE11",
    "nome": "Taesa",
    "preco": 38.59,
-   "var": 0.6520605112154465
+   "var": 0.0
   },
   {
    "ticker": "VIVT3",
@@ -646,6 +646,12 @@
    "nome": "EZTec",
    "preco": 9.85,
    "var": 1.6511867905056876
+  },
+  {
+   "ticker": "RAIZ4",
+   "nome": "Raízen",
+   "preco": 0.3,
+   "var": 0.0
   }
  ],
  "maiores": [
@@ -1273,12 +1279,12 @@
   {
    "papel": "RBRR11",
    "segmento": "Multicategoria",
-   "cotacao": 63.0,
+   "cotacao": 0.0,
    "dy": 15.45,
    "pvp": 0.68,
    "vm": 1026920000.0,
    "liq": 1498870.0,
-   "var": 0.0
+   "var": -100.0
   },
   {
    "papel": "TRXB11",
@@ -1303,12 +1309,12 @@
   {
    "papel": "VCJR11",
    "segmento": "Outros",
-   "cotacao": 63.0,
+   "cotacao": 0.0,
    "dy": 16.29,
    "pvp": 0.66,
    "vm": 927610000.0,
    "liq": 1547070.0,
-   "var": 0.0
+   "var": -100.0
   },
   {
    "papel": "HSLG11",
@@ -1332,12 +1338,12 @@
   {
    "papel": "GTWR11",
    "segmento": "Escritórios",
-   "cotacao": 74.93,
+   "cotacao": 74.96,
    "dy": 14.25,
    "pvp": 0.75,
    "vm": 899520000.0,
    "liq": 1357150.0,
-   "var": 0.45582517763775865
+   "var": 0.4960450462528465
   },
   {
    "papel": "RBRY11",
