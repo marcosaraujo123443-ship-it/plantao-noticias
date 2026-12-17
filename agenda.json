@@ -1,6 +1,6 @@
 {
  "data": "2026-12-17",
- "atualizado": "2026-12-17T13:10:50-0300",
+ "atualizado": "2026-12-17T14:03:21-0300",
  "itens": [
   {
    "hora": "08:50",
@@ -139,5 +139,7 @@
   ],
   "copom": []
  },
- "erros": []
+ "erros": [
+  "copom: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
+ ]
 }
