@@ -1,6 +1,6 @@
 {
  "data": "2026-12-17",
- "atualizado": "2026-12-17T01:01:23-0300",
+ "atualizado": "2026-12-17T02:32:48-0300",
  "itens": [
   {
    "hora": "00:01",
@@ -12,6 +12,19 @@
    ],
    "link": "#tempo",
    "estado": ""
+  },
+  {
+   "hora": "10:00",
+   "tipo": "politica",
+   "rotulo": "Câmara",
+   "titulo": "Sessão Deliberativa no Plenário",
+   "detalhe": [
+    "REQ 4635/2026: Requer, nos termos do art. 155 do RICD, urgência para o Projeto de Decreto Legislativo nº 1.293, de 2026, que…",
+    "PEP 1/0: Parecer às Emendas de Plenário proferido pelo Relator Dep. Rodrigo de Castro (UNIÃO/MG) pela: • Comissão de…",
+    "MSC 878/2026: Submete à consideração do Congresso Nacional o texto do Acordo sobre a Criação da Organização Mundial de…"
+   ],
+   "link": "https://www.camara.leg.br/agenda",
+   "estado": "Convocada"
   },
   {
    "hora": "12:00",
@@ -54,12 +67,44 @@
    ],
    "link": "#tempo",
    "estado": ""
+  },
+  {
+   "hora": "9:00",
+   "tipo": "politica",
+   "rotulo": "Senado",
+   "titulo": "Sessão deliberativa ordinária no Plenário",
+   "detalhe": [],
+   "link": "https://www25.senado.leg.br/web/atividade/plenario",
+   "estado": "Suspensa"
   }
  ],
  "outros_jogos": 0,
  "fontes": {
-  "camara": [],
+  "camara": [
+   {
+    "hora": "10:00",
+    "tipo": "politica",
+    "rotulo": "Câmara",
+    "titulo": "Sessão Deliberativa no Plenário",
+    "detalhe": [
+     "REQ 4635/2026: Requer, nos termos do art. 155 do RICD, urgência para o Projeto de Decreto Legislativo nº 1.293, de 2026, que…",
+     "PEP 1/0: Parecer às Emendas de Plenário proferido pelo Relator Dep. Rodrigo de Castro (UNIÃO/MG) pela: • Comissão de…",
+     "MSC 878/2026: Submete à consideração do Congresso Nacional o texto do Acordo sobre a Criação da Organização Mundial de…"
+    ],
+    "link": "https://www.camara.leg.br/agenda",
+    "estado": "Convocada"
+   }
+  ],
   "senado": [
+   {
+    "hora": "9:00",
+    "tipo": "politica",
+    "rotulo": "Senado",
+    "titulo": "Sessão deliberativa ordinária no Plenário",
+    "detalhe": [],
+    "link": "https://www25.senado.leg.br/web/atividade/plenario",
+    "estado": "Suspensa"
+   },
    {
     "hora": "12:00",
     "tipo": "politica",
