@@ -1,6 +1,6 @@
 {
  "data": "2026-12-17",
- "atualizado": "2026-12-17T14:03:21-0300",
+ "atualizado": "2026-12-17T15:01:31-0300",
  "itens": [
   {
    "hora": "08:50",
@@ -24,7 +24,7 @@
     "MSC 878/2026: Submete à consideração do Congresso Nacional o texto do Acordo sobre a Criação da Organização Mundial de…"
    ],
    "link": "https://www.youtube.com/watch?v=nOhSnW_WjnU",
-   "estado": "Em Andamento"
+   "estado": "Encerrada"
   },
   {
    "hora": "12:00",
@@ -46,7 +46,20 @@
    "titulo": "Sessão especial no Plenário",
    "detalhe": [],
    "link": "https://www25.senado.leg.br/web/atividade/plenario",
-   "estado": "Agendada"
+   "estado": "Em andamento"
+  },
+  {
+   "hora": "16:00",
+   "tipo": "politica",
+   "rotulo": "Câmara",
+   "titulo": "Sessão Deliberativa no Plenário",
+   "detalhe": [
+    "REQ 4635/2026: Requer, nos termos do art. 155 do RICD, urgência para o Projeto de Decreto Legislativo nº 1.293, de 2026, que…",
+    "PEP 1/0: Parecer às Emendas de Plenário proferido pelo Relator Dep. Rodrigo de Castro (UNIÃO/MG) pela: • Comissão de…",
+    "MSC 878/2026: Submete à consideração do Congresso Nacional o texto do Acordo sobre a Criação da Organização Mundial de…"
+   ],
+   "link": "https://www.camara.leg.br/agenda",
+   "estado": "Convocada"
   },
   {
    "hora": "16:00",
@@ -92,7 +105,20 @@
      "MSC 878/2026: Submete à consideração do Congresso Nacional o texto do Acordo sobre a Criação da Organização Mundial de…"
     ],
     "link": "https://www.youtube.com/watch?v=nOhSnW_WjnU",
-    "estado": "Em Andamento"
+    "estado": "Encerrada"
+   },
+   {
+    "hora": "16:00",
+    "tipo": "politica",
+    "rotulo": "Câmara",
+    "titulo": "Sessão Deliberativa no Plenário",
+    "detalhe": [
+     "REQ 4635/2026: Requer, nos termos do art. 155 do RICD, urgência para o Projeto de Decreto Legislativo nº 1.293, de 2026, que…",
+     "PEP 1/0: Parecer às Emendas de Plenário proferido pelo Relator Dep. Rodrigo de Castro (UNIÃO/MG) pela: • Comissão de…",
+     "MSC 878/2026: Submete à consideração do Congresso Nacional o texto do Acordo sobre a Criação da Organização Mundial de…"
+    ],
+    "link": "https://www.camara.leg.br/agenda",
+    "estado": "Convocada"
    }
   ],
   "senado": [
@@ -125,7 +151,7 @@
     "titulo": "Sessão especial no Plenário",
     "detalhe": [],
     "link": "https://www25.senado.leg.br/web/atividade/plenario",
-    "estado": "Agendada"
+    "estado": "Em andamento"
    },
    {
     "hora": "16:00",
@@ -139,7 +165,5 @@
   ],
   "copom": []
  },
- "erros": [
-  "copom: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
- ]
+ "erros": []
 }
