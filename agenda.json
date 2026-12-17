@@ -1,6 +1,6 @@
 {
  "data": "2026-12-17",
- "atualizado": "2026-12-17T11:07:37-0300",
+ "atualizado": "2026-12-17T12:12:05-0300",
  "itens": [
   {
    "hora": "08:50",
@@ -14,7 +14,7 @@
    "estado": ""
   },
   {
-   "hora": "10:00",
+   "hora": "11:11",
    "tipo": "politica",
    "rotulo": "Câmara",
    "titulo": "Sessão Deliberativa no Plenário",
@@ -23,8 +23,8 @@
     "PEP 1/0: Parecer às Emendas de Plenário proferido pelo Relator Dep. Rodrigo de Castro (UNIÃO/MG) pela: • Comissão de…",
     "MSC 878/2026: Submete à consideração do Congresso Nacional o texto do Acordo sobre a Criação da Organização Mundial de…"
    ],
-   "link": "https://www.camara.leg.br/agenda",
-   "estado": "Convocada"
+   "link": "https://www.youtube.com/watch?v=nOhSnW_WjnU",
+   "estado": "Em Andamento"
   },
   {
    "hora": "12:00",
@@ -82,7 +82,7 @@
  "fontes": {
   "camara": [
    {
-    "hora": "10:00",
+    "hora": "11:11",
     "tipo": "politica",
     "rotulo": "Câmara",
     "titulo": "Sessão Deliberativa no Plenário",
@@ -91,8 +91,8 @@
      "PEP 1/0: Parecer às Emendas de Plenário proferido pelo Relator Dep. Rodrigo de Castro (UNIÃO/MG) pela: • Comissão de…",
      "MSC 878/2026: Submete à consideração do Congresso Nacional o texto do Acordo sobre a Criação da Organização Mundial de…"
     ],
-    "link": "https://www.camara.leg.br/agenda",
-    "estado": "Convocada"
+    "link": "https://www.youtube.com/watch?v=nOhSnW_WjnU",
+    "estado": "Em Andamento"
    }
   ],
   "senado": [
@@ -139,5 +139,7 @@
   ],
   "copom": []
  },
- "erros": []
+ "erros": [
+  "senado: URLError(TimeoutError('timed out'))"
+ ]
 }
