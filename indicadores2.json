@@ -1,5 +1,5 @@
 {
- "atualizado_utc": "2026-12-16T22:22:58Z",
+ "atualizado_utc": "2026-12-17T00:26:39Z",
  "itens": {
   "caged": {
    "id": "caged",
@@ -1410,11 +1410,5 @@
    "tags": "#treasury #juros #eua"
   }
  },
- "erros": [
-  "caged: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "inadimplencia: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "contas_externas: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "incc: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "focus: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
- ]
+ "erros": []
 }
