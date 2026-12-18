@@ -1,5 +1,5 @@
 {
- "atualizado_utc": "2026-12-18T02:45:42Z",
+ "atualizado_utc": "2026-12-18T17:35:34Z",
  "itens": {
   "caged": {
    "id": "caged",
@@ -181,38 +181,34 @@
    "tag": "Brasil · Setor externo",
    "titulo": "Contas externas",
    "sub": "Transações correntes · Banco Central",
-   "ref": "2026-10",
-   "ref_txt": "outubro de 2026",
-   "valor": "−US$ 4,0 bi",
+   "ref": "2026-11",
+   "ref_txt": "novembro de 2026",
+   "valor": "−US$ 4,4 bi",
    "cor": "ruim",
    "selo": [
-    "▼ DÉFICIT MENOR QUE OUT/25",
-    "bom"
+    "▲ DÉFICIT MAIOR QUE NOV/25",
+    "ruim"
    ],
-   "frase": "de déficit nas transações correntes em outubro de 2026: o saldo de tudo o que o país compra, vende, paga e recebe do exterior. Em out/25: US$ -4,0 bi.",
+   "frase": "de déficit nas transações correntes em novembro de 2026: o saldo de tudo o que o país compra, vende, paga e recebe do exterior. Em nov/25: US$ -3,4 bi.",
    "apoio": [
     [
      "Em 12 meses",
-     "2,34% do PIB",
+     "2,37% do PIB",
      "déficit acumulado"
     ],
     [
      "Investimento direto",
-     "US$ 9,1 bi",
-     "no mês (out/26)"
+     "US$ 11,3 bi",
+     "no mês (nov/26)"
     ],
     [
      "Reservas",
-     "US$ 365,0 bi",
-     "fim de out/26"
+     "US$ 359,8 bi",
+     "fim de nov/26"
     ]
    ],
    "graf_tit": "Saldo em 12 meses · % do PIB",
    "graf": [
-    [
-     "nov/25",
-     -3.31
-    ],
     [
      "dez/25",
      -2.96
@@ -247,7 +243,7 @@
     ],
     [
      "ago/26",
-     -2.51
+     -2.5
     ],
     [
      "set/26",
@@ -256,6 +252,10 @@
     [
      "out/26",
      -2.34
+    ],
+    [
+     "nov/26",
+     -2.37
     ]
    ],
    "graf_fmt": "num2",
