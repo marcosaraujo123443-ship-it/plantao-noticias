@@ -1,6 +1,6 @@
 {
  "data": "2026-12-18",
- "atualizado": "2026-12-18T01:04:00-0300",
+ "atualizado": "2026-12-18T01:57:26-0300",
  "itens": [
   {
    "hora": "00:00",
@@ -12,6 +12,28 @@
    ],
    "link": "#tempo",
    "estado": ""
+  },
+  {
+   "hora": "10:00",
+   "tipo": "politica",
+   "rotulo": "Câmara",
+   "titulo": "Sessão Deliberativa no Plenário",
+   "detalhe": [
+    "REQ 4705/2026: Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para coibir a…",
+    "REQ 4708/2026: Requer regime de urgência na apreciação do PRC 63/2026.",
+    "OBJ 2/2026: Eleição dos Membros da Câmara dos Deputados que comporão a Comissão Representativa do Congresso Nacional para…"
+   ],
+   "link": "https://www.camara.leg.br/agenda",
+   "estado": "Convocada"
+  },
+  {
+   "hora": "14:00",
+   "tipo": "politica",
+   "rotulo": "Senado",
+   "titulo": "Sessão especial no Plenário",
+   "detalhe": [],
+   "link": "https://www25.senado.leg.br/web/atividade/plenario",
+   "estado": "Agendada"
   },
   {
    "hora": "",
@@ -27,13 +49,33 @@
  ],
  "outros_jogos": 3,
  "fontes": {
-  "camara": [],
-  "senado": [],
+  "camara": [
+   {
+    "hora": "10:00",
+    "tipo": "politica",
+    "rotulo": "Câmara",
+    "titulo": "Sessão Deliberativa no Plenário",
+    "detalhe": [
+     "REQ 4705/2026: Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para coibir a…",
+     "REQ 4708/2026: Requer regime de urgência na apreciação do PRC 63/2026.",
+     "OBJ 2/2026: Eleição dos Membros da Câmara dos Deputados que comporão a Comissão Representativa do Congresso Nacional para…"
+    ],
+    "link": "https://www.camara.leg.br/agenda",
+    "estado": "Convocada"
+   }
+  ],
+  "senado": [
+   {
+    "hora": "14:00",
+    "tipo": "politica",
+    "rotulo": "Senado",
+    "titulo": "Sessão especial no Plenário",
+    "detalhe": [],
+    "link": "https://www25.senado.leg.br/web/atividade/plenario",
+    "estado": "Agendada"
+   }
+  ],
   "copom": []
  },
- "erros": [
-  "camara: URLError(TimeoutError('timed out'))",
-  "senado: URLError(TimeoutError('timed out'))",
-  "copom: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
- ]
+ "erros": []
 }
