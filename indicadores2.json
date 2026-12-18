@@ -1,5 +1,5 @@
 {
- "atualizado_utc": "2026-12-17T22:21:59Z",
+ "atualizado_utc": "2026-12-18T02:45:42Z",
  "itens": {
   "caged": {
    "id": "caged",
@@ -902,15 +902,15 @@
    "tag": "Zona do euro · Juros",
    "titulo": "Juros na zona do euro",
    "sub": "Taxa de depósito do BCE",
-   "ref": "2026-09-16",
-   "ref_txt": "em vigor desde 16/09",
+   "ref": "2026-12-17",
+   "ref_txt": "decisão de 17/12",
    "valor": "2,50%",
    "cor": "neutro",
    "selo": [
-    "▲ ALTA DE 0,25 P.P.",
+    "= MANTIDOS",
     "neutro"
    ],
-   "frase": "ao ano. Os juros foram elevados na última reunião.",
+   "frase": "ao ano. A taxa segue no mesmo nível desde setembro de 2026.",
    "apoio": [
     [
      "Última mudança",
@@ -924,7 +924,7 @@
     ],
     [
      "Próxima reunião",
-     "17/12",
+     "—",
      "calendário oficial"
     ]
    ],
@@ -1410,8 +1410,5 @@
    "tags": "#treasury #juros #eua"
   }
  },
- "erros": [
-  "industria: <HTTPError 403: 'Forbidden'>",
-  "varejo: <HTTPError 403: 'Forbidden'>"
- ]
+ "erros": []
 }
