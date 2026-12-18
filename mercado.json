@@ -1,5 +1,5 @@
 {
- "atualizado_utc": "2026-12-18T21:31:32Z",
+ "atualizado_utc": "2026-12-18T21:46:01Z",
  "indicadores": [
   {
    "nome": "Ibovespa",
@@ -15,15 +15,27 @@
   },
   {
    "nome": "Euro",
-   "valor": 6.0554,
-   "var": -0.49461835510640206,
+   "valor": 6.0547,
+   "var": -0.5061211075507277,
    "tipo": "brl"
   },
   {
    "nome": "Bitcoin",
-   "valor": 258595.78945200003,
-   "var": 1.7252605402744203,
+   "valor": 259991.26388400004,
+   "var": 2.2742060605140058,
    "tipo": "brl"
+  },
+  {
+   "nome": "Selic",
+   "valor": 13.75,
+   "var": null,
+   "tipo": "pct"
+  },
+  {
+   "nome": "IPCA 12m",
+   "valor": 4.82,
+   "var": null,
+   "tipo": "pct"
   }
  ],
  "acoes": [
@@ -788,52 +800,52 @@
   {
    "papel": "KNCR11",
    "segmento": "Multicategoria",
-   "cotacao": 101.97,
+   "cotacao": 101.65,
    "dy": 13.41,
    "pvp": 0.98,
    "vm": 12328800000.0,
    "liq": 29079900.0,
-   "var": 1.9292283086765227
+   "var": 1.6093562574970077
   },
   {
    "papel": "KNIP11",
    "segmento": "Multicategoria",
-   "cotacao": 86.4,
+   "cotacao": 86.78,
    "dy": 12.13,
    "pvp": 0.91,
    "vm": 6846680000.0,
    "liq": 11438400.0,
-   "var": 1.0526315789473717
+   "var": 1.497076023391819
   },
   {
    "papel": "BTLG11",
    "segmento": "Multicategoria",
-   "cotacao": 94.91,
+   "cotacao": 94.5,
    "dy": 10.07,
    "pvp": 0.89,
    "vm": 6688570000.0,
    "liq": 23398000.0,
-   "var": 0.6789010289593778
+   "var": 0.24398005728227812
   },
   {
    "papel": "HGLG11",
    "segmento": "Multicategoria",
-   "cotacao": 144.2,
+   "cotacao": 143.75,
    "dy": 9.47,
    "pvp": 0.86,
    "vm": 6586730000.0,
    "liq": 16884800.0,
-   "var": 1.5779092702169484
+   "var": 1.2609185686108804
   },
   {
    "papel": "XPML11",
    "segmento": "Shoppings",
-   "cotacao": 86.06,
+   "cotacao": 84.9,
    "dy": 12.76,
    "pvp": 0.8,
    "vm": 5700510000.0,
    "liq": 25466200.0,
-   "var": 2.4523809523809614
+   "var": 1.0714285714285676
   },
   {
    "papel": "MXRF11",
@@ -848,82 +860,82 @@
   {
    "papel": "KNRI11",
    "segmento": "Multicategoria",
-   "cotacao": 148.62,
+   "cotacao": 146.1,
    "dy": 9.15,
    "pvp": 0.89,
    "vm": 4103690000.0,
    "liq": 7183260.0,
-   "var": 2.1443298969072266
+   "var": 0.4123711340206171
   },
   {
    "papel": "XPLG11",
    "segmento": "Logística",
-   "cotacao": 81.18,
+   "cotacao": 81.34,
    "dy": 12.49,
    "pvp": 0.75,
    "vm": 4013570000.0,
    "liq": 7466250.0,
-   "var": 3.943661971831003
+   "var": 4.148527528809232
   },
   {
    "papel": "TRXF11",
    "segmento": "Multicategoria",
-   "cotacao": 47.32,
+   "cotacao": 47.0,
    "dy": 24.51,
    "pvp": 0.49,
    "vm": 2965460000.0,
    "liq": 46688200.0,
-   "var": -0.3789473684210565
+   "var": -1.0526315789473717
   },
   {
    "papel": "KNHY11",
    "segmento": "Multicategoria",
-   "cotacao": 91.1,
+   "cotacao": 89.47,
    "dy": 13.53,
    "pvp": 0.91,
    "vm": 2805890000.0,
    "liq": 5207660.0,
-   "var": 1.2109765581601817
+   "var": -0.5999333407399221
   },
   {
    "papel": "VISC11",
    "segmento": "Shoppings",
-   "cotacao": 99.57,
+   "cotacao": 98.65,
    "dy": 10.25,
    "pvp": 0.83,
    "vm": 2803870000.0,
    "liq": 7241690.0,
-   "var": 2.3750771128932646
+   "var": 1.429158955377341
   },
   {
    "papel": "HGRU11",
    "segmento": "Outros",
-   "cotacao": 113.46,
+   "cotacao": 111.08,
    "dy": 10.61,
    "pvp": 0.86,
    "vm": 2760320000.0,
    "liq": 6097570.0,
-   "var": 2.0782726045883937
+   "var": -0.06297795771480486
   },
   {
    "papel": "GGRC11",
    "segmento": "Multicategoria",
-   "cotacao": 8.13,
+   "cotacao": 8.02,
    "dy": 14.91,
    "pvp": 0.7,
    "vm": 2749020000.0,
    "liq": 12736200.0,
-   "var": 2.1356783919598055
+   "var": 0.7537688442210921
   },
   {
    "papel": "HGBS11",
    "segmento": "Shoppings",
-   "cotacao": 16.82,
+   "cotacao": 16.74,
    "dy": 11.93,
    "pvp": 0.81,
    "vm": 2585720000.0,
    "liq": 6470580.0,
-   "var": 0.7789095266626633
+   "var": 0.2995805871779389
   },
   {
    "papel": "KNUQ11",
@@ -938,62 +950,62 @@
   {
    "papel": "CPTS11",
    "segmento": "Outros",
-   "cotacao": 6.48,
+   "cotacao": 6.38,
    "dy": 16.59,
    "pvp": 0.75,
    "vm": 2304610000.0,
    "liq": 7442390.0,
-   "var": 2.208201892744488
+   "var": 0.6309148264984188
   },
   {
    "papel": "GARE11",
    "segmento": "Multicategoria",
-   "cotacao": 7.68,
+   "cotacao": 7.83,
    "dy": 13.07,
    "pvp": 0.84,
    "vm": 2180470000.0,
    "liq": 7152340.0,
-   "var": 1.8567639257294433
+   "var": 3.8461538461538547
   },
   {
    "papel": "PMLL11",
    "segmento": "Shoppings",
-   "cotacao": 95.15,
+   "cotacao": 95.16,
    "dy": 12.44,
    "pvp": 0.8,
    "vm": 1898030000.0,
    "liq": 5501380.0,
-   "var": 0.8051700391990657
+   "var": 0.8157643818200944
   },
   {
    "papel": "KNSC11",
    "segmento": "Multicategoria",
-   "cotacao": 7.86,
+   "cotacao": 7.8,
    "dy": 14.22,
    "pvp": 0.88,
    "vm": 1877050000.0,
    "liq": 7989560.0,
-   "var": 1.945525291828809
+   "var": 1.1673151750972721
   },
   {
    "papel": "IRIM11",
    "segmento": "Multicategoria",
-   "cotacao": 52.9,
+   "cotacao": 53.4,
    "dy": 18.44,
    "pvp": 0.65,
    "vm": 1869790000.0,
    "liq": 3801830.0,
-   "var": -0.33911077618689056
+   "var": 0.6028636021100153
   },
   {
    "papel": "BRCO11",
    "segmento": "Logística",
-   "cotacao": 103.82,
+   "cotacao": 103.45,
    "dy": 10.66,
    "pvp": 0.9,
    "vm": 1856190000.0,
    "liq": 7409100.0,
-   "var": 0.7961165048543606
+   "var": 0.43689320388349273
   },
   {
    "papel": "KNCA11",
@@ -1008,12 +1020,12 @@
   {
    "papel": "HSML11",
    "segmento": "Shoppings",
-   "cotacao": 78.62,
+   "cotacao": 77.85,
    "dy": 11.03,
    "pvp": 0.79,
    "vm": 1679740000.0,
    "liq": 5403380.0,
-   "var": -0.16507936507935694
+   "var": -1.1428571428571455
   },
   {
    "papel": "LVBI11",
@@ -1028,52 +1040,52 @@
   {
    "papel": "KNHF11",
    "segmento": "Multicategoria",
-   "cotacao": 84.84,
+   "cotacao": 84.7,
    "dy": 14.33,
    "pvp": 0.85,
    "vm": 1628120000.0,
    "liq": 5834880.0,
-   "var": 2.4637681159420444
+   "var": 2.2946859903381744
   },
   {
    "papel": "PVBI11",
    "segmento": "Escritórios",
-   "cotacao": 58.13,
+   "cotacao": 58.49,
    "dy": 8.39,
    "pvp": 0.55,
    "vm": 1552110000.0,
    "liq": 6568210.0,
-   "var": 1.6081104701975102
+   "var": 2.2373710889704634
   },
   {
    "papel": "ALZR11",
    "segmento": "Multicategoria",
-   "cotacao": 9.46,
+   "cotacao": 9.41,
    "dy": 10.52,
    "pvp": 0.87,
    "vm": 1544050000.0,
    "liq": 3611970.0,
-   "var": 0.6382978723404209
+   "var": 0.10638297872340718
   },
   {
    "papel": "BTHF11",
    "segmento": "Outros",
-   "cotacao": 7.5,
+   "cotacao": 7.46,
    "dy": 16.22,
    "pvp": 0.8,
    "vm": 1525330000.0,
    "liq": 4628300.0,
-   "var": 1.2145748987854255
+   "var": 0.6747638326585648
   },
   {
    "papel": "SNEL11",
    "segmento": "Outros",
-   "cotacao": 6.36,
+   "cotacao": 6.33,
    "dy": 18.55,
    "pvp": 0.78,
    "vm": 1428050000.0,
    "liq": 22332900.0,
-   "var": 1.1128775834658322
+   "var": 0.6359300476947549
   },
   {
    "papel": "MALL11",
@@ -1127,42 +1139,42 @@
   {
    "papel": "HGCR11",
    "segmento": "Outros",
-   "cotacao": 84.1,
+   "cotacao": 83.9,
    "dy": 14.23,
    "pvp": 0.83,
    "vm": 1253490000.0,
    "liq": 2982260.0,
-   "var": 3.444034440344401
+   "var": 3.1980319803198043
   },
   {
    "papel": "MCLO11",
    "segmento": "Logística",
-   "cotacao": 10.0,
+   "cotacao": 10.21,
    "dy": 9.85,
    "pvp": 0.72,
    "vm": 1246430000.0,
    "liq": 4184400.0,
-   "var": 0.0
+   "var": 2.100000000000013
   },
   {
    "papel": "RBVA11",
    "segmento": "Varejo",
-   "cotacao": 7.57,
+   "cotacao": 7.43,
    "dy": 14.64,
    "pvp": 0.69,
    "vm": 1206460000.0,
    "liq": 2316590.0,
-   "var": 3.698630136986303
+   "var": 1.7808219178082174
   },
   {
    "papel": "RECR11",
    "segmento": "Multicategoria",
-   "cotacao": 50.0,
+   "cotacao": 50.42,
    "dy": 23.68,
    "pvp": 0.51,
    "vm": 1191200000.0,
    "liq": 4464400.0,
-   "var": 10.987791342952292
+   "var": 11.920088790233073
   },
   {
    "papel": "JSRE11",
@@ -1177,32 +1189,32 @@
   {
    "papel": "HGRE11",
    "segmento": "Escritórios",
-   "cotacao": 99.76,
+   "cotacao": 100.4,
    "dy": 11.49,
    "pvp": 0.66,
    "vm": 1172090000.0,
    "liq": 2623230.0,
-   "var": 0.5847953216374213
+   "var": 1.2300867110304425
   },
   {
    "papel": "HFOF11",
    "segmento": "Multicategoria",
-   "cotacao": 5.41,
+   "cotacao": 5.46,
    "dy": 13.18,
    "pvp": 0.74,
    "vm": 1169070000.0,
    "liq": 2741160.0,
-   "var": 0.5576208178438735
+   "var": 1.486988847583648
   },
   {
    "papel": "RZTR11",
    "segmento": "Outros",
-   "cotacao": 63.96,
+   "cotacao": 65.0,
    "dy": 17.85,
    "pvp": 0.62,
    "vm": 1169000000.0,
    "liq": 4508880.0,
-   "var": 3.1446540880503138
+   "var": 4.8218029350104885
   },
   {
    "papel": "GSFI11",
@@ -1237,32 +1249,32 @@
   {
    "papel": "PCIP11",
    "segmento": "Outros",
-   "cotacao": 63.32,
+   "cotacao": 63.9,
    "dy": 16.4,
    "pvp": 0.67,
    "vm": 1064590000.0,
    "liq": 5034750.0,
-   "var": 1.182486417385742
+   "var": 2.1093000958772867
   },
   {
    "papel": "VGIR11",
    "segmento": "Multicategoria",
-   "cotacao": 7.53,
+   "cotacao": 7.59,
    "dy": 20.33,
    "pvp": 0.76,
    "vm": 1049010000.0,
    "liq": 5988690.0,
-   "var": 4.874651810584973
+   "var": 5.710306406685239
   },
   {
    "papel": "BRCR11",
    "segmento": "Multicategoria",
-   "cotacao": 39.29,
+   "cotacao": 39.27,
    "dy": 12.44,
    "pvp": 0.5,
    "vm": 1043150000.0,
    "liq": 1902900.0,
-   "var": 0.33197139938714315
+   "var": 0.2808988764045006
   },
   {
    "papel": "RBRR11",
@@ -1287,12 +1299,12 @@
   {
    "papel": "VRTA11",
    "segmento": "Outros",
-   "cotacao": 61.3,
+   "cotacao": 61.69,
    "dy": 16.72,
    "pvp": 0.72,
    "vm": 939444000.0,
    "liq": 1975000.0,
-   "var": 1.742738589211612
+   "var": 2.3900414937759296
   },
   {
    "papel": "HSLG11",
@@ -1336,12 +1348,12 @@
   {
    "papel": "RBRY11",
    "segmento": "Multicategoria",
-   "cotacao": 69.69,
+   "cotacao": 70.22,
    "dy": 18.04,
    "pvp": 0.69,
    "vm": 876755000.0,
    "liq": 4146760.0,
-   "var": 1.500145645208284
+   "var": 2.272065249053301
   },
   {
    "papel": "RBRX11",
@@ -1376,12 +1388,12 @@
   {
    "papel": "BTCI11",
    "segmento": "Outros",
-   "cotacao": 7.39,
+   "cotacao": 7.44,
    "dy": 15.64,
    "pvp": 0.74,
    "vm": 726505000.0,
    "liq": 2256570.0,
-   "var": 1.2328767123287676
+   "var": 1.9178082191780854
   },
   {
    "papel": "MCRE11",
@@ -1436,12 +1448,12 @@
   {
    "papel": "TGAR11",
    "segmento": "Multicategoria",
-   "cotacao": 28.29,
+   "cotacao": 28.03,
    "dy": 29.49,
    "pvp": 0.26,
    "vm": 659903000.0,
    "liq": 3190800.0,
-   "var": 1.0357142857142732
+   "var": 0.1071428571428612
   },
   {
    "papel": "BROF11",
@@ -1465,22 +1477,22 @@
   {
    "papel": "XPCI11",
    "segmento": "Outros",
-   "cotacao": 72.54,
+   "cotacao": 73.15,
    "dy": 14.8,
    "pvp": 0.8,
    "vm": 613546000.0,
    "liq": 1874500.0,
-   "var": 2.8790242518791587
+   "var": 3.7441497659906453
   },
   {
    "papel": "BPML11",
    "segmento": "Multicategoria",
-   "cotacao": 81.28,
+   "cotacao": 80.01,
    "dy": 13.21,
    "pvp": 0.69,
    "vm": 608288000.0,
    "liq": 706835.0,
-   "var": -0.5627599706386044
+   "var": -2.1164668460973646
   },
   {
    "papel": "CPLG11",
@@ -1495,12 +1507,12 @@
   {
    "papel": "VGHF11",
    "segmento": "Outros",
-   "cotacao": 3.67,
+   "cotacao": 3.7,
    "dy": 20.87,
    "pvp": 0.46,
    "vm": 604529000.0,
    "liq": 2470100.0,
-   "var": 0.0
+   "var": 0.8174386920980936
   },
   {
    "papel": "KORE11",
@@ -1535,22 +1547,22 @@
   {
    "papel": "SNAG11",
    "segmento": "Multicategoria",
-   "cotacao": 9.25,
+   "cotacao": 9.27,
    "dy": 0.0,
    "pvp": 0.9,
    "vm": 564278000.0,
    "liq": 2136140.0,
-   "var": -0.43057050592033574
+   "var": -0.21528525296016232
   },
   {
    "papel": "RZAK11",
    "segmento": "Multicategoria",
-   "cotacao": 62.52,
+   "cotacao": 63.9,
    "dy": 19.85,
    "pvp": 0.71,
    "vm": 553135000.0,
    "liq": 1582640.0,
-   "var": -0.44585987261145377
+   "var": 1.7515923566878921
   },
   {
    "papel": "ADSH11",
@@ -1565,12 +1577,12 @@
   {
    "papel": "RBRP11",
    "segmento": "Outros",
-   "cotacao": 44.13,
+   "cotacao": 43.65,
    "dy": 10.12,
    "pvp": 0.57,
    "vm": 543192000.0,
    "liq": 894519.0,
-   "var": -1.053811659192827
+   "var": -2.130044843049339
   },
   {
    "papel": "TJKB11",
@@ -1749,9 +1761,6 @@
   }
  },
  "erros": [
-  "moedas (awesomeapi): HTTP Error 429: Too Many Requests",
-  "Selic: Expecting value: line 1 column 1 (char 0)",
-  "IPCA 12m: Expecting value: line 1 column 1 (char 0)",
-  "fiis: <urlopen error timed out>"
+  "moedas (awesomeapi): HTTP Error 429: Too Many Requests"
  ]
 }
