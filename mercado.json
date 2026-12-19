@@ -1,5 +1,5 @@
 {
- "atualizado_utc": "2026-12-19T18:16:47Z",
+ "atualizado_utc": "2026-12-19T21:16:00Z",
  "indicadores": [
   {
    "nome": "Ibovespa",
@@ -21,8 +21,8 @@
   },
   {
    "nome": "Bitcoin",
-   "valor": 265006.761162,
-   "var": 2.118429249193654,
+   "valor": 268196.944268,
+   "var": 3.3477431216909714,
    "tipo": "brl"
   },
   {
@@ -1755,7 +1755,6 @@
   }
  },
  "erros": [
-  "moedas (awesomeapi): HTTP Error 429: Too Many Requests",
-  "fiis: <urlopen error timed out>"
+  "moedas (awesomeapi): HTTP Error 429: Too Many Requests"
  ]
 }
