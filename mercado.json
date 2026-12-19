@@ -1,5 +1,5 @@
 {
- "atualizado_utc": "2026-12-19T21:17:18Z",
+ "atualizado_utc": "2026-12-19T23:55:04Z",
  "indicadores": [
   {
    "nome": "Ibovespa",
@@ -21,9 +21,21 @@
   },
   {
    "nome": "Bitcoin",
-   "valor": 268136.35787400004,
-   "var": 3.3243965951267995,
+   "valor": 267297.46060600004,
+   "var": 3.001133630310493,
    "tipo": "brl"
+  },
+  {
+   "nome": "Selic",
+   "valor": 13.75,
+   "var": null,
+   "tipo": "pct"
+  },
+  {
+   "nome": "IPCA 12m",
+   "valor": 4.82,
+   "var": null,
+   "tipo": "pct"
   }
  ],
  "acoes": [
@@ -1743,9 +1755,6 @@
   }
  },
  "erros": [
-  "moedas (awesomeapi): HTTP Error 429: Too Many Requests",
-  "Selic: Expecting value: line 1 column 1 (char 0)",
-  "IPCA 12m: Expecting value: line 1 column 1 (char 0)",
-  "fiis: <urlopen error timed out>"
+  "moedas (awesomeapi): HTTP Error 429: Too Many Requests"
  ]
 }
