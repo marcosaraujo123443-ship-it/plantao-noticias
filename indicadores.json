@@ -1,5 +1,5 @@
 {
- "atualizado_utc": "2026-12-20T17:03:48Z",
+ "atualizado_utc": "2026-12-20T18:40:29Z",
  "fonte": "Banco Central (SGS)",
  "series": {
   "ipca": {
@@ -959,5 +959,14 @@
    "variacao": 0.0
   }
  ],
- "erros": []
+ "erros": [
+  "ipca: Expecting value: line 1 column 1 (char 0)",
+  "ipca15: Expecting value: line 1 column 1 (char 0)",
+  "igpm: Expecting value: line 1 column 1 (char 0)",
+  "igpdi: Expecting value: line 1 column 1 (char 0)",
+  "inpc: Expecting value: line 1 column 1 (char 0)",
+  "desemprego: Expecting value: line 1 column 1 (char 0)",
+  "cdi: Expecting value: line 1 column 1 (char 0)",
+  "copom: Expecting value: line 1 column 1 (char 0)"
+ ]
 }
