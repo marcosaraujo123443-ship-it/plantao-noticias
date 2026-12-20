@@ -1,5 +1,5 @@
 {
- "atualizado_utc": "2026-12-20T18:45:17Z",
+ "atualizado_utc": "2026-12-20T21:52:06Z",
  "itens": {
   "caged": {
    "id": "caged",
@@ -1411,16 +1411,12 @@
   }
  },
  "erros": [
-  "caged: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "inadimplencia: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "contas_externas: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "incc: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "focus: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
   "fed: ValueError('not enough values to unpack (expected 2, got 1)')",
   "bce: ValueError('not enough values to unpack (expected 2, got 1)')",
   "payroll: ValueError('not enough values to unpack (expected 2, got 1)')",
   "cpi_eua: ValueError('not enough values to unpack (expected 2, got 1)')",
   "pce_eua: ValueError('not enough values to unpack (expected 2, got 1)')",
-  "pib_eua: ValueError('not enough values to unpack (expected 2, got 1)')"
+  "pib_eua: ValueError('not enough values to unpack (expected 2, got 1)')",
+  "juros10_eua: ValueError('not enough values to unpack (expected 2, got 1)')"
  ]
 }
