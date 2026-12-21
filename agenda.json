@@ -1,15 +1,40 @@
 {
  "data": "2026-12-21",
- "atualizado": "2026-12-21T01:04:09-0300",
- "itens": [],
+ "atualizado": "2026-12-21T02:07:52-0300",
+ "itens": [
+  {
+   "hora": "10:00",
+   "tipo": "politica",
+   "rotulo": "Câmara",
+   "titulo": "Sessão Deliberativa no Plenário",
+   "detalhe": [
+    "REQ 4705/2026: Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para coibir a…",
+    "REQ 4708/2026: Requer regime de urgência na apreciação do PRC 63/2026.",
+    "OBJ 2/2026: Eleição dos Membros da Câmara dos Deputados que comporão a Comissão Representativa do Congresso Nacional para…"
+   ],
+   "link": "https://www.camara.leg.br/agenda",
+   "estado": "Convocada"
+  }
+ ],
  "outros_jogos": 4,
  "fontes": {
-  "camara": [],
+  "camara": [
+   {
+    "hora": "10:00",
+    "tipo": "politica",
+    "rotulo": "Câmara",
+    "titulo": "Sessão Deliberativa no Plenário",
+    "detalhe": [
+     "REQ 4705/2026: Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para coibir a…",
+     "REQ 4708/2026: Requer regime de urgência na apreciação do PRC 63/2026.",
+     "OBJ 2/2026: Eleição dos Membros da Câmara dos Deputados que comporão a Comissão Representativa do Congresso Nacional para…"
+    ],
+    "link": "https://www.camara.leg.br/agenda",
+    "estado": "Convocada"
+   }
+  ],
   "senado": [],
   "copom": []
  },
- "erros": [
-  "camara: URLError(TimeoutError('timed out'))",
-  "senado: URLError(TimeoutError('timed out'))"
- ]
+ "erros": []
 }
