@@ -1,5 +1,5 @@
 {
- "atualizado_utc": "2026-12-21T02:44:04Z",
+ "atualizado_utc": "2026-12-21T20:57:07Z",
  "itens": {
   "caged": {
    "id": "caged",
@@ -529,15 +529,15 @@
    "tag": "Brasil · Expectativas",
    "titulo": "Boletim Focus",
    "sub": "Mercado espera inflação de 2026 de",
-   "ref": "2026-12-11",
-   "ref_txt": "divulgado em 14/12",
+   "ref": "2026-12-18",
+   "ref_txt": "divulgado em 21/12",
    "valor": "5,20%",
    "cor": "ruim",
    "selo": [
-    "▲ 3ª ALTA SEGUIDA",
+    "▲ 4ª ALTA SEGUIDA",
     "ruim"
    ],
-   "frase": "para o IPCA de 2026, ante 5,18% na semana anterior. A meta de inflação é de 3%, com tolerância até 4,5%.",
+   "frase": "para o IPCA de 2026, ante 5,20% na semana anterior. A meta de inflação é de 3%, com tolerância até 4,5%.",
    "apoio": [
     [
      "Selic no fim do ano",
@@ -546,21 +546,17 @@
     ],
     [
      "PIB",
-     "+1,70%",
+     "+1,69%",
      "crescimento em 2026"
     ],
     [
      "Dólar no fim do ano",
-     "R$ 5,60",
+     "R$ 5,68",
      "mediana"
     ]
    ],
    "graf_tit": "IPCA 2026 esperado nas últimas semanas · %",
    "graf": [
-    [
-     "30/10",
-     5.2166
-    ],
     [
      "06/11",
      5.2195
@@ -580,6 +576,10 @@
     [
      "11/12",
      5.2
+    ],
+    [
+     "18/12",
+     5.2028
     ]
    ],
    "graf_fmt": "num2",
@@ -1410,15 +1410,5 @@
    "tags": "#treasury #juros #eua"
   }
  },
- "erros": [
-  "industria: <HTTPError 403: 'Forbidden'>",
-  "varejo: <HTTPError 403: 'Forbidden'>",
-  "fed: ValueError('not enough values to unpack (expected 2, got 1)')",
-  "bce: ValueError('not enough values to unpack (expected 2, got 1)')",
-  "payroll: ValueError('not enough values to unpack (expected 2, got 1)')",
-  "cpi_eua: ValueError('not enough values to unpack (expected 2, got 1)')",
-  "pce_eua: ValueError('not enough values to unpack (expected 2, got 1)')",
-  "pib_eua: ValueError('not enough values to unpack (expected 2, got 1)')",
-  "juros10_eua: ValueError('not enough values to unpack (expected 2, got 1)')"
- ]
+ "erros": []
 }
