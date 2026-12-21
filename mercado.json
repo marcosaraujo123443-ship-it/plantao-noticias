@@ -1,28 +1,28 @@
 {
- "atualizado_utc": "2026-12-21T13:01:47Z",
+ "atualizado_utc": "2026-12-21T13:16:54Z",
  "indicadores": [
   {
    "nome": "Ibovespa",
-   "valor": 165061.4,
-   "var": 0.021451165270924832,
+   "valor": 165288.56,
+   "var": 0.13762151538760925,
    "tipo": "pts"
   },
   {
    "nome": "Dólar",
-   "valor": 5.6822,
-   "var": 0.07044485928637823,
+   "valor": 5.6731,
+   "var": -0.08981719559015833,
    "tipo": "brl"
   },
   {
    "nome": "Euro",
-   "valor": 6.0868,
-   "var": 0.8432876621547791,
+   "valor": 6.0725,
+   "var": 0.6063718749482305,
    "tipo": "brl"
   },
   {
    "nome": "Bitcoin",
-   "valor": 256117.096276,
-   "var": -2.870260749039877,
+   "valor": 255795.710713,
+   "var": -2.836536327343675,
    "tipo": "brl"
   },
   {
@@ -43,85 +43,85 @@
    "ticker": "PETR4",
    "nome": "Petrobras",
    "preco": 40.69,
-   "var": 1.4966325767024058
+   "var": 0.0
   },
   {
    "ticker": "VALE3",
    "nome": "Vale",
    "preco": 55.02,
-   "var": -0.14519056261342866
+   "var": 0.0
   },
   {
    "ticker": "ITUB4",
    "nome": "Itaú",
-   "preco": 38.39,
-   "var": 0.20882276168101566
+   "preco": 38.62,
+   "var": 0.5991143526960174
   },
   {
    "ticker": "BBDC4",
    "nome": "Bradesco",
    "preco": 14.2,
-   "var": 0.7092198581560183
+   "var": 0.0
   },
   {
    "ticker": "BBAS3",
    "nome": "Banco do Brasil",
    "preco": 15.13,
-   "var": -0.2636783124587927
+   "var": 0.0
   },
   {
    "ticker": "B3SA3",
    "nome": "B3",
    "preco": 15.23,
-   "var": 0.9946949602122057
+   "var": 0.0
   },
   {
    "ticker": "ABEV3",
    "nome": "Ambev",
-   "preco": 14.88,
-   "var": -0.4988431653136671
+   "preco": 14.92,
+   "var": 0.26881720430107503
   },
   {
    "ticker": "WEGE3",
    "nome": "WEG",
    "preco": 47.31,
-   "var": 0.6595744680851112
+   "var": 0.1530557160911883
   },
   {
    "ticker": "ITSA4",
    "nome": "Itaúsa",
    "preco": 12.68,
-   "var": 0.0789265982636067
+   "var": 0.0
   },
   {
    "ticker": "BPAC11",
    "nome": "BTG Pactual",
-   "preco": 54.15,
-   "var": -0.2762430939226457
+   "preco": 54.7,
+   "var": 1.0156971375808066
   },
   {
    "ticker": "SUZB3",
    "nome": "Suzano",
    "preco": 47.5,
-   "var": 1.7784443968287933
+   "var": 0.0
   },
   {
    "ticker": "PRIO3",
    "nome": "PRIO",
    "preco": 55.35,
-   "var": -1.4247551202137054
+   "var": 0.0
   },
   {
    "ticker": "RENT3",
    "nome": "Localiza",
    "preco": 28.52,
-   "var": -0.17500875043752195
+   "var": 0.0
   },
   {
    "ticker": "EMBJ3",
    "nome": "Embraer",
    "preco": 111.65,
-   "var": 0.6490579644821137
+   "var": 0.0
   },
   {
    "ticker": "GGBR4",
@@ -133,225 +133,315 @@
    "ticker": "RADL3",
    "nome": "Raia Drogasil",
    "preco": 15.98,
-   "var": -3.3272837265577726
+   "var": 0.0
   },
   {
    "ticker": "LREN3",
    "nome": "Renner",
    "preco": 8.95,
-   "var": 2.2857142857142687
+   "var": 0.0
   },
   {
    "ticker": "MGLU3",
    "nome": "Magazine Luiza",
    "preco": 8.95,
-   "var": 1.7045454545454364
+   "var": 0.0
   },
   {
    "ticker": "AXIA3",
    "nome": "Axia (Eletrobras)",
    "preco": 48.42,
-   "var": -1.183673469387747
+   "var": 0.0
   },
   {
    "ticker": "CMIG4",
    "nome": "Cemig",
    "preco": 11.22,
-   "var": -0.08904719501335867
+   "var": 0.0
   }
  ],
  "ibov": [
   {
+   "ticker": "ABEV3",
+   "nome": "Ambev",
+   "preco": 14.92,
+   "var": 0.26881720430107503
+  },
+  {
+   "ticker": "BBDC3",
+   "nome": "Bradesco",
+   "preco": 13.02,
+   "var": 0.8520526723470034
+  },
+  {
+   "ticker": "BRAP4",
+   "nome": "Bradespar",
+   "preco": 14.98,
+   "var": 0.33489618218351946
+  },
+  {
+   "ticker": "BRAV3",
+   "nome": "Brava",
+   "preco": 10.57,
+   "var": 0.6666666666666599
+  },
+  {
+   "ticker": "BPAC11",
+   "nome": "BTG Pactual",
+   "preco": 54.7,
+   "var": 1.0156971375808066
+  },
+  {
+   "ticker": "CPLE3",
+   "nome": "Copel",
+   "preco": 14.91,
+   "var": 0.20161290322580072
+  },
+  {
+   "ticker": "CURY3",
+   "nome": "Cury",
+   "preco": 26.6,
+   "var": 0.3016591251885359
+  },
+  {
+   "ticker": "EGIE3",
+   "nome": "Engie",
+   "preco": 26.05,
+   "var": 0.4240555127216661
+  },
+  {
+   "ticker": "GOAU4",
+   "nome": "Gerdau Met.",
+   "preco": 10.97,
+   "var": 0.2742230347349217
+  },
+  {
+   "ticker": "IGTI11",
+   "nome": "Iguatemi",
+   "preco": 22.85,
+   "var": 0.4837291116974729
+  },
+  {
+   "ticker": "IRBR3",
+   "nome": "IRB",
+   "preco": 62.68,
+   "var": 0.9502335319697242
+  },
+  {
+   "ticker": "ITUB4",
+   "nome": "Itaú",
+   "preco": 38.66,
+   "var": 0.7033081531648833
+  },
+  {
+   "ticker": "MULT3",
+   "nome": "Multiplan",
+   "preco": 27.79,
+   "var": 0.6154960173787138
+  },
+  {
+   "ticker": "RDOR3",
+   "nome": "Rede D'Or",
+   "preco": 36.36,
+   "var": 0.5809128630705374
+  },
+  {
+   "ticker": "RAIL3",
+   "nome": "Rumo",
+   "preco": 15.9,
+   "var": 0.37878787878788955
+  },
+  {
+   "ticker": "SANB11",
+   "nome": "Santander",
+   "preco": 26.09,
+   "var": 0.23050326546292244
+  },
+  {
+   "ticker": "SLCE3",
+   "nome": "SLC Agrícola",
+   "preco": 17.3,
+   "var": 0.4645760743321903
+  },
+  {
+   "ticker": "VIVT3",
+   "nome": "Telefônica Vivo",
+   "preco": 35.5,
+   "var": 0.56657223796035
+  },
+  {
+   "ticker": "TIMS3",
+   "nome": "TIM",
+   "preco": 21.55,
+   "var": 0.41938490214352697
+  },
+  {
+   "ticker": "VBBR3",
+   "nome": "Vibra",
+   "preco": 32.0,
+   "var": 0.21922956467272936
+  },
+  {
+   "ticker": "MOTV3",
+   "nome": "Motiva",
+   "preco": 15.85,
+   "var": 0.9554140127388644
+  },
+  {
+   "ticker": "MBRF3",
+   "nome": "MBRF (BRF+Marfrig)",
+   "preco": 18.97,
+   "var": 0.26427061310780875
+  },
+  {
+   "ticker": "EZTC3",
+   "nome": "EZTec",
+   "preco": 9.38,
+   "var": 0.5359056806002238
+  },
+  {
    "ticker": "ALOS3",
    "nome": "Allos",
    "preco": 27.17,
-   "var": 0.03681885125184081
-  },
-  {
-   "ticker": "ABEV3",
-   "nome": "Ambev",
-   "preco": 14.88,
-   "var": -0.4988431653136671
+   "var": 1.0863903564253263
   },
   {
    "ticker": "ASAI3",
    "nome": "Assaí",
    "preco": 10.99,
-   "var": 6.137428171326476
+   "var": 0.0
   },
   {
    "ticker": "AURE3",
    "nome": "Auren",
    "preco": 11.88,
-   "var": 0.33783783783785104
+   "var": 0.0
   },
   {
    "ticker": "AZZA3",
    "nome": "Azzas 2154",
    "preco": 13.9,
-   "var": 0.07199424046075986
+   "var": 0.0
   },
   {
    "ticker": "B3SA3",
    "nome": "B3",
    "preco": 15.23,
-   "var": 0.9946949602122057
+   "var": 0.0
   },
   {
    "ticker": "BBSE3",
    "nome": "BB Seguridade",
    "preco": 35.85,
-   "var": 0.8722566122678632
-  },
-  {
-   "ticker": "BBDC3",
-   "nome": "Bradesco",
-   "preco": 12.91,
-   "var": 0.46692607003890885
+   "var": 0.0
   },
   {
    "ticker": "BBDC4",
    "nome": "Bradesco",
    "preco": 14.2,
-   "var": 0.7092198581560183
-  },
-  {
-   "ticker": "BRAP4",
-   "nome": "Bradespar",
-   "preco": 14.93,
-   "var": -0.20053475935829512
+   "var": 0.0
   },
   {
    "ticker": "BBAS3",
    "nome": "Banco do Brasil",
    "preco": 15.13,
-   "var": -0.2636783124587927
+   "var": 0.0
   },
   {
    "ticker": "BRKM5",
    "nome": "Braskem",
    "preco": 1.75,
-   "var": -0.5681818181818232
-  },
-  {
-   "ticker": "BRAV3",
-   "nome": "Brava",
-   "preco": 10.5,
-   "var": -0.09514747859181716
-  },
-  {
-   "ticker": "BPAC11",
-   "nome": "BTG Pactual",
-   "preco": 54.15,
-   "var": -0.2762430939226457
+   "var": 0.0
   },
   {
    "ticker": "CXSE3",
    "nome": "Caixa Seguridade",
    "preco": 18.65,
-   "var": -0.3206841261357729
+   "var": 0.0
   },
   {
    "ticker": "CEAB3",
    "nome": "C&A",
    "preco": 7.84,
-   "var": 1.8181818181818077
+   "var": 0.0
   },
   {
    "ticker": "CMIG4",
    "nome": "Cemig",
    "preco": 11.22,
-   "var": -0.08904719501335867
+   "var": 0.0
   },
   {
    "ticker": "COGN3",
    "nome": "Cogna",
    "preco": 1.74,
-   "var": -1.6949152542372947
-  },
-  {
-   "ticker": "CPLE3",
-   "nome": "Copel",
-   "preco": 14.88,
-   "var": -0.4682274247491569
+   "var": 0.0
   },
   {
    "ticker": "CSAN3",
    "nome": "Cosan",
    "preco": 3.21,
-   "var": 1.904761904761898
+   "var": 0.0
   },
   {
    "ticker": "CPFE3",
    "nome": "CPFL",
    "preco": 42.03,
-   "var": -1.1988716502115637
+   "var": 0.0
   },
   {
    "ticker": "CMIN3",
    "nome": "CSN Mineração",
    "preco": 4.9,
-   "var": -2.195608782435121
-  },
-  {
-   "ticker": "CURY3",
-   "nome": "Cury",
-   "preco": 26.52,
-   "var": -1.7049666419570064
+   "var": 0.0
   },
   {
    "ticker": "CVCB3",
    "nome": "CVC",
    "preco": 0.61,
-   "var": -3.1746031746031744
+   "var": 0.0
   },
   {
    "ticker": "CYRE3",
    "nome": "Cyrela",
    "preco": 19.94,
-   "var": -2.826510721247555
+   "var": 0.0
   },
   {
    "ticker": "DIRR3",
    "nome": "Direcional",
    "preco": 9.34,
-   "var": -2.5052192066805867
+   "var": 0.0
   },
   {
    "ticker": "AXIA3",
    "nome": "Axia (Eletrobras)",
    "preco": 48.42,
-   "var": -1.183673469387747
+   "var": 0.0
   },
   {
    "ticker": "EMBJ3",
    "nome": "Embraer",
    "preco": 111.65,
-   "var": 0.6490579644821137
+   "var": 0.0
   },
   {
    "ticker": "ENGI11",
    "nome": "Energisa",
    "preco": 50.13,
-   "var": -0.7523262720253276
+   "var": 0.0
   },
   {
    "ticker": "ENEV3",
    "nome": "Eneva",
    "preco": 26.86,
-   "var": -0.8124076809453484
-  },
-  {
-   "ticker": "EGIE3",
-   "nome": "Engie",
-   "preco": 25.94,
-   "var": 0.037793769427163504
+   "var": 0.0
   },
   {
    "ticker": "EQTL3",
    "nome": "Equatorial",
    "preco": 34.9,
-   "var": -0.9085746734809774
+   "var": 0.0
   },
   {
    "ticker": "FLRY3",
@@ -363,12 +453,6 @@
    "ticker": "GGBR4",
    "nome": "Gerdau",
    "preco": 24.31,
-   "var": 0.0
-  },
-  {
-   "ticker": "GOAU4",
-   "nome": "Gerdau Met.",
-   "preco": 10.94,
    "var": 0.0
   },
   {
@@ -384,58 +468,40 @@
    "var": 0.0
   },
   {
-   "ticker": "IGTI11",
-   "nome": "Iguatemi",
-   "preco": 22.74,
-   "var": 0.04399472063352228
-  },
-  {
-   "ticker": "IRBR3",
-   "nome": "IRB",
-   "preco": 62.09,
-   "var": -0.9570904450470485
-  },
-  {
    "ticker": "ISAE4",
    "nome": "ISA Energia",
    "preco": 25.92,
-   "var": -0.917431192660545
+   "var": 0.0
   },
   {
    "ticker": "ITSA4",
    "nome": "Itaúsa",
    "preco": 12.68,
-   "var": 0.0789265982636067
-  },
-  {
-   "ticker": "ITUB4",
-   "nome": "Itaú",
-   "preco": 38.39,
-   "var": 0.20882276168101566
+   "var": 0.0
   },
   {
    "ticker": "KLBN11",
    "nome": "Klabin",
    "preco": 13.73,
-   "var": -0.7230657989877098
+   "var": 0.0
   },
   {
    "ticker": "RENT3",
    "nome": "Localiza",
    "preco": 28.52,
-   "var": -0.17500875043752195
+   "var": 0.0
   },
   {
    "ticker": "LREN3",
    "nome": "Renner",
    "preco": 8.95,
-   "var": 2.2857142857142687
+   "var": 0.0
   },
   {
    "ticker": "MGLU3",
    "nome": "Magazine Luiza",
    "preco": 8.95,
-   "var": 1.7045454545454364
+   "var": 0.0
   },
   {
    "ticker": "POMO4",
@@ -447,61 +513,55 @@
    "ticker": "MRVE3",
    "nome": "MRV",
    "preco": 4.77,
-   "var": -6.835937500000011
-  },
-  {
-   "ticker": "MULT3",
-   "nome": "Multiplan",
-   "preco": 27.62,
-   "var": -1.145311381531855
+   "var": 0.0
   },
   {
    "ticker": "NATU3",
    "nome": "Natura",
    "preco": 4.23,
-   "var": 4.187192118226624
+   "var": 0.0
   },
   {
    "ticker": "PCAR3",
    "nome": "GPA",
    "preco": 4.04,
-   "var": -3.809523809523818
+   "var": 0.0
   },
   {
    "ticker": "PETR3",
    "nome": "Petrobras",
    "preco": 45.86,
-   "var": 1.6626025271558431
+   "var": 0.0
   },
   {
    "ticker": "PETR4",
    "nome": "Petrobras",
    "preco": 40.69,
-   "var": 1.4966325767024058
+   "var": 0.0
   },
   {
    "ticker": "RECV3",
    "nome": "PetroReconcavo",
    "preco": 9.44,
-   "var": -2.2774327122153326
+   "var": 0.0
   },
   {
    "ticker": "PRIO3",
    "nome": "PRIO",
    "preco": 55.35,
-   "var": -1.4247551202137054
+   "var": 0.0
   },
   {
    "ticker": "PSSA3",
    "nome": "Porto Seguro",
    "preco": 39.94,
-   "var": -2.0117762512266935
+   "var": 0.0
   },
   {
    "ticker": "RADL3",
    "nome": "Raia Drogasil",
    "preco": 15.98,
-   "var": -3.3272837265577726
+   "var": 0.0
   },
   {
    "ticker": "RAIZ4",
@@ -510,148 +570,88 @@
    "var": 0.0
   },
   {
-   "ticker": "RDOR3",
-   "nome": "Rede D'Or",
-   "preco": 36.15,
-   "var": 0.590744538465171
-  },
-  {
-   "ticker": "RAIL3",
-   "nome": "Rumo",
-   "preco": 15.84,
-   "var": 1.4734144778987934
-  },
-  {
    "ticker": "SBSP3",
    "nome": "Sabesp",
    "preco": 27.67,
-   "var": -0.4676258992805771
-  },
-  {
-   "ticker": "SANB11",
-   "nome": "Santander",
-   "preco": 26.03,
-   "var": 0.6963249516440895
+   "var": 0.0
   },
   {
    "ticker": "SMTO3",
    "nome": "São Martinho",
    "preco": 16.07,
-   "var": -0.6184291898577721
+   "var": 0.0
   },
   {
    "ticker": "CSNA3",
    "nome": "CSN",
    "preco": 2.77,
-   "var": 3.3582089552238736
-  },
-  {
-   "ticker": "SLCE3",
-   "nome": "SLC Agrícola",
-   "preco": 17.22,
-   "var": -1.4874141876430325
+   "var": 0.0
   },
   {
    "ticker": "SMFT3",
    "nome": "Smart Fit",
    "preco": 19.1,
-   "var": -2.3017902813299185
+   "var": 0.0
   },
   {
    "ticker": "SUZB3",
    "nome": "Suzano",
    "preco": 47.5,
-   "var": 1.7784443968287933
+   "var": 0.0
   },
   {
    "ticker": "TAEE11",
    "nome": "Taesa",
    "preco": 38.35,
-   "var": -1.5909674108288363
-  },
-  {
-   "ticker": "VIVT3",
-   "nome": "Telefônica Vivo",
-   "preco": 35.3,
-   "var": 0.11344299489506326
-  },
-  {
-   "ticker": "TIMS3",
-   "nome": "TIM",
-   "preco": 21.46,
-   "var": -0.09310986964617962
+   "var": 0.0
   },
   {
    "ticker": "TOTS3",
    "nome": "Totvs",
    "preco": 31.56,
-   "var": -0.598425196850394
+   "var": 0.0
   },
   {
    "ticker": "UGPA3",
    "nome": "Ultrapar",
    "preco": 31.55,
-   "var": -1.8051665110488724
+   "var": 0.0
   },
   {
    "ticker": "USIM5",
    "nome": "Usiminas",
    "preco": 4.49,
-   "var": -2.813852813852813
+   "var": 0.0
   },
   {
    "ticker": "VALE3",
    "nome": "Vale",
    "preco": 55.02,
-   "var": -0.14519056261342866
+   "var": 0.0
   },
   {
    "ticker": "VAMO3",
    "nome": "Vamos",
    "preco": 2.66,
-   "var": -0.3745318352059823
-  },
-  {
-   "ticker": "VBBR3",
-   "nome": "Vibra",
-   "preco": 31.93,
-   "var": -3.2424242424242466
+   "var": 0.0
   },
   {
    "ticker": "VIVA3",
    "nome": "Vivara",
    "preco": 14.29,
-   "var": -1.107266435986165
+   "var": 0.0
   },
   {
    "ticker": "WEGE3",
    "nome": "WEG",
    "preco": 47.31,
-   "var": 0.6595744680851112
+   "var": 0.1530557160911883
   },
   {
    "ticker": "YDUQ3",
    "nome": "Yduqs",
    "preco": 9.81,
-   "var": -3.0996266224144975
-  },
-  {
-   "ticker": "MOTV3",
-   "nome": "Motiva",
-   "preco": 15.7,
-   "var": 0.25542784163472554
-  },
-  {
-   "ticker": "MBRF3",
-   "nome": "MBRF (BRF+Marfrig)",
-   "preco": 18.92,
-   "var": 1.0144153764015007
-  },
-  {
-   "ticker": "EZTC3",
-   "nome": "EZTec",
-   "preco": 9.33,
-   "var": -3.5160289555325686
+   "var": 0.0
   }
  ],
  "maiores": [
@@ -659,140 +659,140 @@
    "ticker": "PETR4",
    "nome": "Petrobras",
    "preco": 40.69,
-   "var": 1.4966325767024058,
+   "var": 0.0,
    "vm": 524443000000.0
   },
   {
    "ticker": "ITUB4",
    "nome": "Itaú",
-   "preco": 38.39,
-   "var": 0.20882276168101566,
-   "vm": 423322000000.0
+   "preco": 38.66,
+   "var": 0.7033081531648833,
+   "vm": 426299258140.1406
   },
   {
    "ticker": "VALE3",
    "nome": "Vale",
    "preco": 55.02,
-   "var": -0.14519056261342866,
+   "var": 0.0,
    "vm": 244243000000.0
   },
   {
    "ticker": "ABEV3",
    "nome": "Ambev",
-   "preco": 14.88,
-   "var": -0.4988431653136671,
-   "vm": 230412000000.0
+   "preco": 14.92,
+   "var": 0.26881720430107503,
+   "vm": 231031387096.7742
   },
   {
    "ticker": "BPAC11",
    "nome": "BTG Pactual",
-   "preco": 54.15,
-   "var": -0.2762430939226457,
-   "vm": 210645000000.0
+   "preco": 54.7,
+   "var": 1.0156971375808066,
+   "vm": 212784515235.4571
   },
   {
    "ticker": "WEGE3",
    "nome": "WEG",
    "preco": 47.31,
-   "var": 0.6595744680851112,
+   "var": 0.1530557160911883,
    "vm": 198575000000.0
   },
   {
    "ticker": "BBDC4",
    "nome": "Bradesco",
    "preco": 14.2,
-   "var": 0.7092198581560183,
+   "var": 0.0,
    "vm": 158995000000.0
   },
   {
    "ticker": "ITSA4",
    "nome": "Itaúsa",
    "preco": 12.68,
-   "var": 0.0789265982636067,
+   "var": 0.0,
    "vm": 142190000000.0
   },
   {
    "ticker": "AXIA3",
    "nome": "Axia (Eletrobras)",
    "preco": 48.42,
-   "var": -1.183673469387747,
+   "var": 0.0,
    "vm": 130298000000.0
   },
   {
    "ticker": "VIVT3",
    "nome": "Telefônica Vivo",
-   "preco": 35.3,
-   "var": 0.11344299489506326,
-   "vm": 113897000000.0
+   "preco": 35.5,
+   "var": 0.56657223796035,
+   "vm": 114542308781.8697
+  },
+  {
+   "ticker": "SANB11",
+   "nome": "Santander",
+   "preco": 26.09,
+   "var": 0.23050326546292244,
+   "vm": 97818355973.8763
   },
   {
    "ticker": "SBSP3",
    "nome": "Sabesp",
    "preco": 27.67,
-   "var": -0.4676258992805771,
+   "var": 0.0,
    "vm": 97797100000.0
-  },
-  {
-   "ticker": "SANB11",
-   "nome": "Santander",
-   "preco": 26.03,
-   "var": 0.6963249516440895,
-   "vm": 97593400000.0
   },
   {
    "ticker": "BBAS3",
    "nome": "Banco do Brasil",
    "preco": 15.13,
-   "var": -0.2636783124587927,
+   "var": 0.0,
    "vm": 86707500000.0
   },
   {
    "ticker": "EMBJ3",
    "nome": "Embraer",
    "preco": 111.65,
-   "var": 0.6490579644821137,
+   "var": 0.0,
    "vm": 82672900000.0
   },
   {
    "ticker": "RDOR3",
    "nome": "Rede D'Or",
-   "preco": 36.15,
-   "var": 0.590744538465171,
-   "vm": 80986600000.0
+   "preco": 36.36,
+   "var": 0.5809128630705374,
+   "vm": 81457061576.76349
   },
   {
    "ticker": "B3SA3",
    "nome": "B3",
    "preco": 15.23,
-   "var": 0.9946949602122057,
+   "var": 0.0,
    "vm": 76858200000.0
   },
   {
    "ticker": "BBSE3",
    "nome": "BB Seguridade",
    "preco": 35.85,
-   "var": 0.8722566122678632,
+   "var": 0.0,
    "vm": 69599200000.0
   },
   {
    "ticker": "SUZB3",
    "nome": "Suzano",
    "preco": 47.5,
-   "var": 1.7784443968287933,
+   "var": 0.0,
    "vm": 60045600000.0
   },
   {
    "ticker": "CXSE3",
    "nome": "Caixa Seguridade",
    "preco": 18.65,
-   "var": -0.3206841261357729,
+   "var": 0.0,
    "vm": 55950000000.0
   },
   {
    "ticker": "ENEV3",
    "nome": "Eneva",
    "preco": 26.86,
-   "var": -0.8124076809453484,
+   "var": 0.0,
    "vm": 52226300000.0
   }
  ],
@@ -1761,6 +1761,7 @@
   }
  },
  "erros": [
-  "moedas (awesomeapi): HTTP Error 429: Too Many Requests"
+  "moedas (awesomeapi): HTTP Error 429: Too Many Requests",
+  "fiis: <urlopen error timed out>"
  ]
 }
