@@ -1,5 +1,5 @@
 {
- "atualizado_utc": "2026-12-20T21:52:06Z",
+ "atualizado_utc": "2026-12-21T02:44:04Z",
  "itens": {
   "caged": {
    "id": "caged",
@@ -1411,6 +1411,8 @@
   }
  },
  "erros": [
+  "industria: <HTTPError 403: 'Forbidden'>",
+  "varejo: <HTTPError 403: 'Forbidden'>",
   "fed: ValueError('not enough values to unpack (expected 2, got 1)')",
   "bce: ValueError('not enough values to unpack (expected 2, got 1)')",
   "payroll: ValueError('not enough values to unpack (expected 2, got 1)')",
