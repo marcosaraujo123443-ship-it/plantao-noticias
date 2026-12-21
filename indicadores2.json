@@ -1,5 +1,5 @@
 {
- "atualizado_utc": "2026-12-21T20:57:07Z",
+ "atualizado_utc": "2026-12-21T22:10:21Z",
  "itens": {
   "caged": {
    "id": "caged",
@@ -1326,9 +1326,9 @@
    "tag": "EUA · Mercado",
    "titulo": "Juro de 10 anos dos EUA",
    "sub": "Rendimento do título do Tesouro americano",
-   "ref": "2026-12-17",
-   "ref_txt": "17/12/2026",
-   "valor": "4,99%",
+   "ref": "2026-12-18",
+   "ref_txt": "18/12/2026",
+   "valor": "4,98%",
    "cor": "neutro",
    "selo": [
     "▼ CAI",
@@ -1338,7 +1338,7 @@
    "apoio": [
     [
      "Anterior",
-     "5,10%",
+     "5,07%",
      "há 1 mês"
     ],
     [
@@ -1400,7 +1400,7 @@
     ],
     [
      "dez/26",
-     4.99
+     4.98
     ]
    ],
    "graf_fmt": "num1",
@@ -1410,5 +1410,8 @@
    "tags": "#treasury #juros #eua"
   }
  },
- "erros": []
+ "erros": [
+  "industria: <HTTPError 403: 'Forbidden'>",
+  "varejo: <HTTPError 403: 'Forbidden'>"
+ ]
 }
