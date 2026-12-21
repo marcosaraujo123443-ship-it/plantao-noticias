@@ -1,7 +1,20 @@
 {
  "data": "2026-12-21",
- "atualizado": "2026-12-21T13:47:32-0300",
+ "atualizado": "2026-12-21T14:01:30-0300",
  "itens": [
+  {
+   "hora": "10:00",
+   "tipo": "politica",
+   "rotulo": "Câmara",
+   "titulo": "Sessão Deliberativa no Plenário",
+   "detalhe": [
+    "REQ 4705/2026: Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para coibir a…",
+    "REQ 4708/2026: Requer regime de urgência na apreciação do PRC 63/2026.",
+    "OBJ 2/2026: Eleição dos Membros da Câmara dos Deputados que comporão a Comissão Representativa do Congresso Nacional para…"
+   ],
+   "link": "https://www.camara.leg.br/agenda",
+   "estado": "Convocada"
+  },
   {
    "hora": "12:00",
    "tipo": "tempo",
@@ -14,24 +27,24 @@
    "estado": ""
   },
   {
-   "hora": "13:01",
+   "hora": "14:00",
    "tipo": "politica",
-   "rotulo": "Câmara",
-   "titulo": "Sessão Deliberativa no Plenário",
+   "rotulo": "Senado",
+   "titulo": "Sessão deliberativa ordinária no Plenário",
    "detalhe": [
-    "REQ 4705/2026: Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para coibir a…",
-    "REQ 4708/2026: Requer regime de urgência na apreciação do PRC 63/2026.",
-    "OBJ 2/2026: Eleição dos Membros da Câmara dos Deputados que comporão a Comissão Representativa do Congresso Nacional para…"
+    "PL 1290/2022: Altera a Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, para…",
+    "PL 1893/2026: Dispõe sobre a negociação das relações de trabalho no setor público e a representação sindical dos servidores…",
+    "PL 533/2024: Institui a Política Nacional Mais Cultura nas Escolas."
    ],
-   "link": "https://www.youtube.com/watch?v=TxGqBtP6X2M",
-   "estado": "Em Andamento"
+   "link": "https://www25.senado.leg.br/web/atividade/plenario",
+   "estado": "Agendada"
   }
  ],
  "outros_jogos": 4,
  "fontes": {
   "camara": [
    {
-    "hora": "13:01",
+    "hora": "10:00",
     "tipo": "politica",
     "rotulo": "Câmara",
     "titulo": "Sessão Deliberativa no Plenário",
@@ -40,14 +53,26 @@
      "REQ 4708/2026: Requer regime de urgência na apreciação do PRC 63/2026.",
      "OBJ 2/2026: Eleição dos Membros da Câmara dos Deputados que comporão a Comissão Representativa do Congresso Nacional para…"
     ],
-    "link": "https://www.youtube.com/watch?v=TxGqBtP6X2M",
-    "estado": "Em Andamento"
+    "link": "https://www.camara.leg.br/agenda",
+    "estado": "Convocada"
    }
   ],
-  "senado": [],
+  "senado": [
+   {
+    "hora": "14:00",
+    "tipo": "politica",
+    "rotulo": "Senado",
+    "titulo": "Sessão deliberativa ordinária no Plenário",
+    "detalhe": [
+     "PL 1290/2022: Altera a Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, para…",
+     "PL 1893/2026: Dispõe sobre a negociação das relações de trabalho no setor público e a representação sindical dos servidores…",
+     "PL 533/2024: Institui a Política Nacional Mais Cultura nas Escolas."
+    ],
+    "link": "https://www25.senado.leg.br/web/atividade/plenario",
+    "estado": "Agendada"
+   }
+  ],
   "copom": []
  },
- "erros": [
-  "senado: URLError(TimeoutError('timed out'))"
- ]
+ "erros": []
 }
