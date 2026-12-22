@@ -1,77 +1,23 @@
 {
- "data": "2026-12-21",
- "atualizado": "2026-12-21T23:01:26-0300",
+ "data": "2026-12-22",
+ "atualizado": "2026-12-22T01:01:23-0300",
  "itens": [
   {
-   "hora": "12:00",
+   "hora": "00:00",
    "tipo": "tempo",
    "rotulo": "Alerta INMET",
-   "titulo": "Tempestade (perigo) em MG, RJ, SP",
+   "titulo": "Tempestade (perigo) em MS, PR, RS, SC",
    "detalhe": [
     "Chuva entre 30 e 60 mm/h ou 50 e 100 mm/dia, ventos intensos (60-100 km/h), e queda de granizo. Risco de corte de energia elétrica,…"
    ],
    "link": "#tempo",
    "estado": ""
-  },
-  {
-   "hora": "13:01",
-   "tipo": "politica",
-   "rotulo": "Câmara",
-   "titulo": "Sessão Deliberativa no Plenário",
-   "detalhe": [
-    "REQ 4705/2026: Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para coibir a…",
-    "REQ 4708/2026: Requer regime de urgência na apreciação do PRC 63/2026.",
-    "OBJ 2/2026: Eleição dos Membros da Câmara dos Deputados que comporão a Comissão Representativa do Congresso Nacional para…"
-   ],
-   "link": "https://www.youtube.com/watch?v=TxGqBtP6X2M",
-   "estado": "Encerrada"
-  },
-  {
-   "hora": "14:00",
-   "tipo": "politica",
-   "rotulo": "Senado",
-   "titulo": "Sessão deliberativa ordinária no Plenário",
-   "detalhe": [
-    "PL 6502/2026: Cria quarenta e oito cargos de Desembargador Federal nos Tribunais Regionais Federais da 1ª à 5ª Região;…",
-    "PL 1290/2022: Altera a Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, para…",
-    "PL 1893/2026: Dispõe sobre a negociação das relações de trabalho no setor público e a representação sindical dos servidores…"
-   ],
-   "link": "https://www25.senado.leg.br/web/atividade/plenario",
-   "estado": "Encerrada"
   }
  ],
- "outros_jogos": 4,
+ "outros_jogos": 2,
  "fontes": {
-  "camara": [
-   {
-    "hora": "13:01",
-    "tipo": "politica",
-    "rotulo": "Câmara",
-    "titulo": "Sessão Deliberativa no Plenário",
-    "detalhe": [
-     "REQ 4705/2026: Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para coibir a…",
-     "REQ 4708/2026: Requer regime de urgência na apreciação do PRC 63/2026.",
-     "OBJ 2/2026: Eleição dos Membros da Câmara dos Deputados que comporão a Comissão Representativa do Congresso Nacional para…"
-    ],
-    "link": "https://www.youtube.com/watch?v=TxGqBtP6X2M",
-    "estado": "Encerrada"
-   }
-  ],
-  "senado": [
-   {
-    "hora": "14:00",
-    "tipo": "politica",
-    "rotulo": "Senado",
-    "titulo": "Sessão deliberativa ordinária no Plenário",
-    "detalhe": [
-     "PL 6502/2026: Cria quarenta e oito cargos de Desembargador Federal nos Tribunais Regionais Federais da 1ª à 5ª Região;…",
-     "PL 1290/2022: Altera a Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, para…",
-     "PL 1893/2026: Dispõe sobre a negociação das relações de trabalho no setor público e a representação sindical dos servidores…"
-    ],
-    "link": "https://www25.senado.leg.br/web/atividade/plenario",
-    "estado": "Encerrada"
-   }
-  ],
+  "camara": [],
+  "senado": [],
   "copom": []
  },
  "erros": []
