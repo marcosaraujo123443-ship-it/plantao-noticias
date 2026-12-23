@@ -1,6 +1,6 @@
 {
  "data": "2026-12-23",
- "atualizado": "2026-12-23T12:05:28-0300",
+ "atualizado": "2026-12-23T13:01:24-0300",
  "itens": [
   {
    "hora": "00:00",
@@ -14,10 +14,10 @@
    "estado": ""
   },
   {
-   "hora": "09:00",
+   "hora": "12:25",
    "tipo": "tempo",
    "rotulo": "Alerta INMET",
-   "titulo": "Onda de Calor (grande perigo) em AL, BA, CE, ES, GO, MA…",
+   "titulo": "Onda de Calor (grande perigo) em AL, BA, CE, DF, ES, GO…",
    "detalhe": [
     "Risco à saúde. Temperatura 5ºC acima da média por período maior do que 5 dias."
    ],
@@ -31,8 +31,5 @@
   "senado": [],
   "copom": []
  },
- "erros": [
-  "camara: URLError(TimeoutError('timed out'))",
-  "senado: URLError(TimeoutError('timed out'))"
- ]
+ "erros": []
 }
