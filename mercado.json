@@ -1,5 +1,5 @@
 {
- "atualizado_utc": "2026-12-23T01:23:30Z",
+ "atualizado_utc": "2026-12-23T03:16:29Z",
  "indicadores": [
   {
    "nome": "Ibovespa",
@@ -15,14 +15,14 @@
   },
   {
    "nome": "Euro",
-   "valor": 6.0557,
-   "var": 0.18363497998212797,
+   "valor": 6.0524,
+   "var": 0.12904079674418423,
    "tipo": "brl"
   },
   {
    "nome": "Bitcoin",
-   "valor": 268703.558104,
-   "var": -1.0304645209408214,
+   "valor": 267291.141646,
+   "var": -1.5506891198913797,
    "tipo": "brl"
   },
   {
@@ -1761,6 +1761,7 @@
   }
  },
  "erros": [
-  "moedas (awesomeapi): HTTP Error 429: Too Many Requests"
+  "moedas (awesomeapi): HTTP Error 429: Too Many Requests",
+  "fiis: <urlopen error _ssl.c:1063: The handshake operation timed out>"
  ]
 }
