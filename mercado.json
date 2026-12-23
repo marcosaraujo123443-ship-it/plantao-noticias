@@ -1,5 +1,5 @@
 {
- "atualizado_utc": "2026-12-23T12:46:06Z",
+ "atualizado_utc": "2026-12-23T13:01:06Z",
  "indicadores": [
   {
    "nome": "Ibovespa",
@@ -15,14 +15,14 @@
   },
   {
    "nome": "Euro",
-   "valor": 6.0289,
-   "var": -0.25973596267743204,
+   "valor": 6.0202,
+   "var": -0.4036660821228888,
    "tipo": "brl"
   },
   {
    "nome": "Bitcoin",
-   "valor": 267354.86862,
-   "var": -1.2935055200255285,
+   "valor": 266704.73172,
+   "var": -1.5335338189763514,
    "tipo": "brl"
   },
   {
@@ -61,19 +61,19 @@
    "ticker": "BBDC4",
    "nome": "Bradesco",
    "preco": 14.06,
-   "var": -0.9859154929577341
+   "var": 0.0
   },
   {
    "ticker": "BBAS3",
    "nome": "Banco do Brasil",
    "preco": 14.5,
-   "var": -2.8801071667783007
+   "var": 0.0
   },
   {
    "ticker": "B3SA3",
    "nome": "B3",
    "preco": 15.31,
-   "var": -0.5844155844155874
+   "var": 0.0
   },
   {
    "ticker": "ABEV3",
@@ -151,7 +151,7 @@
    "ticker": "AXIA3",
    "nome": "Axia (Eletrobras)",
    "preco": 49.1,
-   "var": -1.741044626776056
+   "var": 0.0
   },
   {
    "ticker": "CMIG4",
@@ -177,43 +177,43 @@
    "ticker": "ASAI3",
    "nome": "Assaí",
    "preco": 9.97,
-   "var": -3.7644787644787514
+   "var": 0.0
   },
   {
    "ticker": "AURE3",
    "nome": "Auren",
    "preco": 12.02,
-   "var": -0.41425020712511085
+   "var": 0.0
   },
   {
    "ticker": "AZZA3",
    "nome": "Azzas 2154",
    "preco": 13.85,
-   "var": -1.493598862019918
+   "var": 0.0
   },
   {
    "ticker": "B3SA3",
    "nome": "B3",
    "preco": 15.31,
-   "var": -0.5844155844155874
+   "var": 0.0
   },
   {
    "ticker": "BBSE3",
    "nome": "BB Seguridade",
    "preco": 35.82,
-   "var": -0.5000000000000004
+   "var": 0.0
   },
   {
    "ticker": "BBDC3",
    "nome": "Bradesco",
    "preco": 12.94,
-   "var": -0.9188361408882129
+   "var": 0.0
   },
   {
    "ticker": "BBDC4",
    "nome": "Bradesco",
    "preco": 14.06,
-   "var": -0.9859154929577341
+   "var": 0.0
   },
   {
    "ticker": "BRAP4",
@@ -225,7 +225,7 @@
    "ticker": "BBAS3",
    "nome": "Banco do Brasil",
    "preco": 14.5,
-   "var": -2.8801071667783007
+   "var": 0.0
   },
   {
    "ticker": "BRKM5",
@@ -321,7 +321,7 @@
    "ticker": "AXIA3",
    "nome": "Axia (Eletrobras)",
    "preco": 49.1,
-   "var": -1.741044626776056
+   "var": 0.0
   },
   {
    "ticker": "EMBJ3",
@@ -646,6 +646,12 @@
    "nome": "EZTec",
    "preco": 9.41,
    "var": -1.465968586387445
+  },
+  {
+   "ticker": "RAIZ4",
+   "nome": "Raízen",
+   "preco": 0.3,
+   "var": 0.0
   }
  ],
  "maiores": [
@@ -695,7 +701,7 @@
    "ticker": "BBDC4",
    "nome": "Bradesco",
    "preco": 14.06,
-   "var": -0.9859154929577341,
+   "var": 0.0,
    "vm": 157427443661.97186
   },
   {
@@ -709,7 +715,7 @@
    "ticker": "AXIA3",
    "nome": "Axia (Eletrobras)",
    "preco": 49.1,
-   "var": -1.741044626776056,
+   "var": 0.0,
    "vm": 132127834700.82051
   },
   {
@@ -737,7 +743,7 @@
    "ticker": "BBAS3",
    "nome": "Banco do Brasil",
    "preco": 14.5,
-   "var": -2.8801071667783007,
+   "var": 0.0,
    "vm": 83097139986.60416
   },
   {
@@ -758,14 +764,14 @@
    "ticker": "B3SA3",
    "nome": "B3",
    "preco": 15.31,
-   "var": -0.5844155844155874,
+   "var": 0.0,
    "vm": 77261915000.0
   },
   {
    "ticker": "BBSE3",
    "nome": "BB Seguridade",
    "preco": 35.82,
-   "var": -0.5000000000000004,
+   "var": 0.0,
    "vm": 69540948000.0
   },
   {
