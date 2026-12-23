@@ -1,5 +1,5 @@
 {
- "atualizado_utc": "2026-12-22T23:41:27Z",
+ "atualizado_utc": "2026-12-23T00:17:05Z",
  "indicadores": [
   {
    "nome": "Ibovespa",
@@ -10,19 +10,19 @@
   {
    "nome": "Dólar",
    "valor": 5.6594,
-   "var": 0.3101791949520649,
+   "var": 0.3030678978430901,
    "tipo": "brl"
   },
   {
    "nome": "Euro",
-   "valor": 6.0561,
-   "var": 0.2898022720498217,
+   "valor": 6.0557,
+   "var": 0.18363497998212797,
    "tipo": "brl"
   },
   {
    "nome": "Bitcoin",
-   "valor": 271268.794342,
-   "var": 6.555072207797874,
+   "valor": 270427.12837399996,
+   "var": -0.39563500773657223,
    "tipo": "brl"
   },
   {
@@ -1596,7 +1596,7 @@
   }
  ],
  "vm_cache": {
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "vm": {
    "PETR4": {
     "vm": 535785000000.0,
@@ -1761,7 +1761,6 @@
   }
  },
  "erros": [
-  "moedas (awesomeapi): HTTP Error 429: Too Many Requests",
-  "fiis: <urlopen error timed out>"
+  "moedas (awesomeapi): HTTP Error 429: Too Many Requests"
  ]
 }
