@@ -1,5 +1,5 @@
 {
- "atualizado_utc": "2026-12-23T03:39:19Z",
+ "atualizado_utc": "2026-12-23T18:52:05Z",
  "itens": {
   "caged": {
    "id": "caged",
@@ -902,24 +902,24 @@
    "tag": "Zona do euro · Juros",
    "titulo": "Juros na zona do euro",
    "sub": "Taxa de depósito do BCE",
-   "ref": "2026-12-17",
-   "ref_txt": "decisão de 17/12",
-   "valor": "2,50%",
+   "ref": "2026-12-23",
+   "ref_txt": "em vigor desde 23/12",
+   "valor": "2,75%",
    "cor": "neutro",
    "selo": [
-    "= MANTIDOS",
+    "▲ ALTA DE 0,25 P.P.",
     "neutro"
    ],
-   "frase": "ao ano. A taxa segue no mesmo nível desde setembro de 2026.",
+   "frase": "ao ano. Os juros foram elevados na última reunião.",
    "apoio": [
     [
      "Última mudança",
-     "16/09/26",
+     "23/12/26",
      "taxa de depósito"
     ],
     [
      "Taxa anterior",
-     "2,25%",
+     "2,50%",
      "antes da última mudança"
     ],
     [
@@ -930,10 +930,6 @@
    ],
    "graf_tit": "Taxa a cada mudança · % ao ano",
    "graf": [
-    [
-     "jun/24",
-     3.75
-    ],
     [
      "set/24",
      3.5
@@ -969,6 +965,10 @@
     [
      "set/26",
      2.5
+    ],
+    [
+     "dez/26",
+     2.75
     ]
    ],
    "graf_fmt": "num2",
@@ -1158,9 +1158,9 @@
    "tag": "EUA · Inflação",
    "titulo": "PCE núcleo",
    "sub": "A inflação preferida do Fed · BEA",
-   "ref": "2026-10",
-   "ref_txt": "outubro de 2026",
-   "valor": "3,3%",
+   "ref": "2026-11",
+   "ref_txt": "novembro de 2026",
+   "valor": "3,4%",
    "cor": "ruim",
    "selo": [
     "▲ ACELERA",
@@ -1170,26 +1170,22 @@
    "apoio": [
     [
      "Anterior",
-     "3,14%",
+     "3,32%",
      "período anterior"
     ],
     [
      "No mês",
-     "+0,3%",
+     "+0,2%",
      "variação mensal"
     ],
     [
      "Um ano antes",
-     "2,70%",
-     "out/25"
+     "2,72%",
+     "nov/25"
     ]
    ],
    "graf_tit": "Últimos 12 meses · %",
    "graf": [
-    [
-     "nov/25",
-     2.7212091395204308
-    ],
     [
      "dez/25",
      2.8720269247491936
@@ -1220,19 +1216,23 @@
     ],
     [
      "jul/26",
-     2.9953388254473134
+     2.9992956799062886
     ],
     [
      "ago/26",
-     3.0470761018903003
+     3.0557617295453365
     ],
     [
      "set/26",
-     3.1424294942492548
+     3.180242634315422
     ],
     [
      "out/26",
-     3.26111744583808
+     3.3200959383478112
+    ],
+    [
+     "nov/26",
+     3.4130791517159587
     ]
    ],
    "graf_fmt": "num1",
