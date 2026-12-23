@@ -1,28 +1,28 @@
 {
- "atualizado_utc": "2026-12-23T16:46:07Z",
+ "atualizado_utc": "2026-12-23T17:01:09Z",
  "indicadores": [
   {
    "nome": "Ibovespa",
-   "valor": 166574.89,
-   "var": 0.3796501585345835,
+   "valor": 166740.3,
+   "var": 0.4793278346400198,
    "tipo": "pts"
   },
   {
    "nome": "Dólar",
-   "valor": 5.6485,
-   "var": 0.10988426705422771,
+   "valor": 5.651,
+   "var": 0.15419243925349768,
    "tipo": "brl"
   },
   {
    "nome": "Euro",
-   "valor": 6.0278,
-   "var": -0.2779340237567429,
+   "valor": 6.0318,
+   "var": -0.21175925619562053,
    "tipo": "brl"
   },
   {
    "nome": "Bitcoin",
-   "valor": 264037.09904,
-   "var": -2.561559493979082,
+   "valor": 263886.72485,
+   "var": -2.6601347285199806,
    "tipo": "brl"
   },
   {
@@ -42,44 +42,44 @@
   {
    "ticker": "PETR4",
    "nome": "Petrobras",
-   "preco": 41.03,
-   "var": 0.5637254901960986
+   "preco": 41.1,
+   "var": 0.7352941176470784
   },
   {
    "ticker": "VALE3",
    "nome": "Vale",
-   "preco": 54.86,
-   "var": -0.14561339643246463
+   "preco": 54.94,
+   "var": 0.0
   },
   {
    "ticker": "ITUB4",
    "nome": "Itaú",
-   "preco": 39.01,
-   "var": 0.3860010293360805
+   "preco": 39.09,
+   "var": 0.5918682449820079
   },
   {
    "ticker": "BBDC4",
    "nome": "Bradesco",
-   "preco": 14.1,
-   "var": 0.2844950213371167
+   "preco": 14.12,
+   "var": 0.426742532005675
   },
   {
    "ticker": "BBAS3",
    "nome": "Banco do Brasil",
-   "preco": 14.48,
-   "var": -0.13793103448275223
+   "preco": 14.5,
+   "var": 0.0
   },
   {
    "ticker": "B3SA3",
    "nome": "B3",
-   "preco": 15.31,
-   "var": 0.0
+   "preco": 15.37,
+   "var": 0.39190071848465013
   },
   {
    "ticker": "ABEV3",
    "nome": "Ambev",
-   "preco": 15.01,
-   "var": 0.8059100067159042
+   "preco": 15.0,
+   "var": 0.738750839489577
   },
   {
    "ticker": "WEGE3",
@@ -90,38 +90,38 @@
   {
    "ticker": "ITSA4",
    "nome": "Itaúsa",
-   "preco": 12.74,
-   "var": 0.31496062992126816
+   "preco": 12.76,
+   "var": 0.47244094488190225
   },
   {
    "ticker": "BPAC11",
    "nome": "BTG Pactual",
-   "preco": 54.63,
-   "var": 0.7004608294930881
+   "preco": 54.67,
+   "var": 0.7741935483871032
   },
   {
    "ticker": "SUZB3",
    "nome": "Suzano",
-   "preco": 48.07,
-   "var": 0.8391021606880544
+   "preco": 48.15,
+   "var": 1.0069225928256653
   },
   {
    "ticker": "PRIO3",
    "nome": "PRIO",
-   "preco": 56.33,
-   "var": -0.7400881057268771
+   "preco": 56.35,
+   "var": -0.7048458149779724
   },
   {
    "ticker": "RENT3",
    "nome": "Localiza",
-   "preco": 29.04,
-   "var": 0.0689179875947632
+   "preco": 29.08,
+   "var": 0.2067539627842896
   },
   {
    "ticker": "EMBJ3",
    "nome": "Embraer",
-   "preco": 114.24,
-   "var": 2.319749216300937
+   "preco": 114.42,
+   "var": 2.4809673085535167
   },
   {
    "ticker": "GGBR4",
@@ -132,8 +132,8 @@
   {
    "ticker": "RADL3",
    "nome": "Raia Drogasil",
-   "preco": 16.2,
-   "var": -0.3076923076923088
+   "preco": 16.16,
+   "var": -0.5538461538461492
   },
   {
    "ticker": "LREN3",
@@ -144,46 +144,46 @@
   {
    "ticker": "MGLU3",
    "nome": "Magazine Luiza",
-   "preco": 8.78,
-   "var": 1.1520737327188835
+   "preco": 8.8,
+   "var": 1.382488479262678
   },
   {
    "ticker": "AXIA3",
    "nome": "Axia (Eletrobras)",
-   "preco": 49.64,
-   "var": 1.0997963340122263
+   "preco": 49.65,
+   "var": 1.1201629327902252
   },
   {
    "ticker": "CMIG4",
    "nome": "Cemig",
-   "preco": 10.94,
-   "var": 0.8062658373646725
+   "preco": 10.92,
+   "var": 0.621976503109889
   }
  ],
  "ibov": [
   {
    "ticker": "ALOS3",
    "nome": "Allos",
-   "preco": 27.38,
-   "var": 1.4825796886582587
+   "preco": 27.42,
+   "var": 1.630837657524098
   },
   {
    "ticker": "ABEV3",
    "nome": "Ambev",
-   "preco": 15.01,
-   "var": 0.8059100067159042
+   "preco": 15.0,
+   "var": 0.738750839489577
   },
   {
    "ticker": "ASAI3",
    "nome": "Assaí",
-   "preco": 9.82,
-   "var": -1.5045135406218657
+   "preco": 9.8,
+   "var": -1.7051153460381108
   },
   {
    "ticker": "AURE3",
    "nome": "Auren",
-   "preco": 12.06,
-   "var": 0.33277870216306127
+   "preco": 12.08,
+   "var": 0.4991680532445919
   },
   {
    "ticker": "AZZA3",
@@ -194,38 +194,38 @@
   {
    "ticker": "B3SA3",
    "nome": "B3",
-   "preco": 15.31,
-   "var": 0.0
+   "preco": 15.37,
+   "var": 0.39190071848465013
   },
   {
    "ticker": "BBSE3",
    "nome": "BB Seguridade",
-   "preco": 36.19,
-   "var": 1.0329424902289164
+   "preco": 36.27,
+   "var": 1.2562814070351758
   },
   {
    "ticker": "BBDC3",
    "nome": "Bradesco",
-   "preco": 12.99,
-   "var": 0.3863987635239541
+   "preco": 13.0,
+   "var": 0.46367851622874934
   },
   {
    "ticker": "BBDC4",
    "nome": "Bradesco",
-   "preco": 14.1,
-   "var": 0.2844950213371167
+   "preco": 14.12,
+   "var": 0.426742532005675
   },
   {
    "ticker": "BRAP4",
    "nome": "Bradespar",
-   "preco": 14.82,
-   "var": 0.0
+   "preco": 14.83,
+   "var": 0.06747638326585204
   },
   {
    "ticker": "BBAS3",
    "nome": "Banco do Brasil",
-   "preco": 14.48,
-   "var": -0.13793103448275223
+   "preco": 14.5,
+   "var": 0.0
   },
   {
    "ticker": "BRKM5",
@@ -236,20 +236,20 @@
   {
    "ticker": "BRAV3",
    "nome": "Brava",
-   "preco": 10.69,
-   "var": -2.2851919561243106
+   "preco": 10.71,
+   "var": -2.102376599634359
   },
   {
    "ticker": "BPAC11",
    "nome": "BTG Pactual",
-   "preco": 54.63,
-   "var": 0.7004608294930881
+   "preco": 54.67,
+   "var": 0.7741935483871032
   },
   {
    "ticker": "CXSE3",
    "nome": "Caixa Seguridade",
-   "preco": 18.76,
-   "var": 0.7518796992481258
+   "preco": 18.81,
+   "var": 1.0204081632652962
   },
   {
    "ticker": "CEAB3",
@@ -260,8 +260,8 @@
   {
    "ticker": "CMIG4",
    "nome": "Cemig",
-   "preco": 10.94,
-   "var": 0.8062658373646725
+   "preco": 10.92,
+   "var": 0.621976503109889
   },
   {
    "ticker": "COGN3",
@@ -272,20 +272,20 @@
   {
    "ticker": "CPLE3",
    "nome": "Copel",
-   "preco": 15.17,
-   "var": 0.7304116865869847
+   "preco": 15.18,
+   "var": 0.7968127490039834
   },
   {
    "ticker": "CSAN3",
    "nome": "Cosan",
-   "preco": 3.15,
-   "var": 0.31847133757960666
+   "preco": 3.17,
+   "var": 0.9554140127388422
   },
   {
    "ticker": "CPFE3",
    "nome": "CPFL",
-   "preco": 42.31,
-   "var": 1.3170498084291271
+   "preco": 42.33,
+   "var": 1.3649425287356243
   },
   {
    "ticker": "CMIN3",
@@ -308,56 +308,56 @@
   {
    "ticker": "CYRE3",
    "nome": "Cyrela",
-   "preco": 20.29,
-   "var": 1.3993003498250722
+   "preco": 20.31,
+   "var": 1.4992503748125774
   },
   {
    "ticker": "DIRR3",
    "nome": "Direcional",
-   "preco": 9.42,
-   "var": 2.280130293159588
+   "preco": 9.43,
+   "var": 2.3887079261671884
   },
   {
    "ticker": "AXIA3",
    "nome": "Axia (Eletrobras)",
-   "preco": 49.64,
-   "var": 1.0997963340122263
+   "preco": 49.65,
+   "var": 1.1201629327902252
   },
   {
    "ticker": "EMBJ3",
    "nome": "Embraer",
-   "preco": 114.24,
-   "var": 2.319749216300937
+   "preco": 114.42,
+   "var": 2.4809673085535167
   },
   {
    "ticker": "ENGI11",
    "nome": "Energisa",
-   "preco": 49.93,
-   "var": 0.5032206119162552
+   "preco": 49.88,
+   "var": 0.40257648953301306
   },
   {
    "ticker": "ENEV3",
    "nome": "Eneva",
-   "preco": 27.21,
-   "var": 0.44296788482836025
+   "preco": 27.23,
+   "var": 0.5167958656330685
   },
   {
    "ticker": "EGIE3",
    "nome": "Engie",
-   "preco": 26.13,
-   "var": 0.538668718737978
+   "preco": 26.14,
+   "var": 0.5771450557906954
   },
   {
    "ticker": "EQTL3",
    "nome": "Equatorial",
-   "preco": 35.09,
-   "var": 0.48682703321878407
+   "preco": 35.11,
+   "var": 0.5441008018327587
   },
   {
    "ticker": "FLRY3",
    "nome": "Fleury",
-   "preco": 21.96,
-   "var": -0.09099181073702889
+   "preco": 21.94,
+   "var": -0.18198362147406888
   },
   {
    "ticker": "GGBR4",
@@ -374,56 +374,56 @@
   {
    "ticker": "HAPV3",
    "nome": "Hapvida",
-   "preco": 5.51,
-   "var": 2.7985074626865503
+   "preco": 5.53,
+   "var": 3.171641791044766
   },
   {
    "ticker": "HYPE3",
    "nome": "Hypera",
-   "preco": 22.82,
-   "var": 1.2422360248447228
+   "preco": 22.84,
+   "var": 1.3309671694764935
   },
   {
    "ticker": "IGTI11",
    "nome": "Iguatemi",
-   "preco": 22.89,
-   "var": 1.5978695073235683
+   "preco": 22.9,
+   "var": 1.6422547714158853
   },
   {
    "ticker": "IRBR3",
    "nome": "IRB",
-   "preco": 58.3,
-   "var": -1.653171390013497
+   "preco": 58.26,
+   "var": -1.7206477732793601
   },
   {
    "ticker": "ISAE4",
    "nome": "ISA Energia",
-   "preco": 25.96,
-   "var": 0.07710100231301809
+   "preco": 25.94,
+   "var": 0.0
   },
   {
    "ticker": "ITSA4",
    "nome": "Itaúsa",
-   "preco": 12.74,
-   "var": 0.31496062992126816
+   "preco": 12.76,
+   "var": 0.47244094488190225
   },
   {
    "ticker": "ITUB4",
    "nome": "Itaú",
-   "preco": 39.01,
-   "var": 0.3860010293360805
+   "preco": 39.08,
+   "var": 0.5661348430262558
   },
   {
    "ticker": "KLBN11",
    "nome": "Klabin",
-   "preco": 13.81,
-   "var": 1.994091580502233
+   "preco": 13.84,
+   "var": 2.215657311669128
   },
   {
    "ticker": "RENT3",
    "nome": "Localiza",
-   "preco": 29.04,
-   "var": 0.0689179875947632
+   "preco": 29.08,
+   "var": 0.2067539627842896
   },
   {
    "ticker": "LREN3",
@@ -434,20 +434,20 @@
   {
    "ticker": "MGLU3",
    "nome": "Magazine Luiza",
-   "preco": 8.78,
-   "var": 1.1520737327188835
+   "preco": 8.8,
+   "var": 1.382488479262678
   },
   {
    "ticker": "POMO4",
    "nome": "Marcopolo",
-   "preco": 3.1,
-   "var": 3.3333333333333437
+   "preco": 3.09,
+   "var": 3.0000000000000027
   },
   {
    "ticker": "MRVE3",
    "nome": "MRV",
-   "preco": 4.72,
-   "var": 1.2875536480686511
+   "preco": 4.73,
+   "var": 1.5021459227467782
   },
   {
    "ticker": "MULT3",
@@ -464,74 +464,74 @@
   {
    "ticker": "PCAR3",
    "nome": "GPA",
-   "preco": 3.81,
-   "var": -0.2617801047120394
+   "preco": 3.87,
+   "var": 1.308900523560208
   },
   {
    "ticker": "PETR3",
    "nome": "Petrobras",
-   "preco": 46.29,
-   "var": 0.08648648648648116
+   "preco": 46.38,
+   "var": 0.28108108108109153
   },
   {
    "ticker": "PETR4",
    "nome": "Petrobras",
-   "preco": 41.03,
-   "var": 0.5637254901960986
+   "preco": 41.1,
+   "var": 0.7352941176470784
   },
   {
    "ticker": "RECV3",
    "nome": "PetroReconcavo",
-   "preco": 9.99,
-   "var": -0.3988035892322994
+   "preco": 10.0,
+   "var": -0.29910269192422456
   },
   {
    "ticker": "PRIO3",
    "nome": "PRIO",
-   "preco": 56.33,
-   "var": -0.7400881057268771
+   "preco": 56.35,
+   "var": -0.7048458149779724
   },
   {
    "ticker": "PSSA3",
    "nome": "Porto Seguro",
-   "preco": 40.36,
-   "var": 0.7237334664337292
+   "preco": 40.4,
+   "var": 0.8235587721487247
   },
   {
    "ticker": "RADL3",
    "nome": "Raia Drogasil",
-   "preco": 16.2,
-   "var": -0.3076923076923088
+   "preco": 16.16,
+   "var": -0.5538461538461492
   },
   {
    "ticker": "RDOR3",
    "nome": "Rede D'Or",
-   "preco": 36.72,
-   "var": 0.990099009900991
+   "preco": 36.75,
+   "var": 1.0726072607260662
   },
   {
    "ticker": "RAIL3",
    "nome": "Rumo",
-   "preco": 15.89,
-   "var": 1.3392857142857206
+   "preco": 15.92,
+   "var": 1.5306122448979664
   },
   {
    "ticker": "SBSP3",
    "nome": "Sabesp",
-   "preco": 27.49,
-   "var": 0.3284671532846728
+   "preco": 27.5,
+   "var": 0.36496350364965124
   },
   {
    "ticker": "SANB11",
    "nome": "Santander",
-   "preco": 26.95,
-   "var": -0.11119347664937385
+   "preco": 26.98,
+   "var": 0.0
   },
   {
    "ticker": "SMTO3",
    "nome": "São Martinho",
-   "preco": 16.76,
-   "var": 2.0085209981740793
+   "preco": 16.78,
+   "var": 2.1302495435179702
   },
   {
    "ticker": "CSNA3",
@@ -542,50 +542,50 @@
   {
    "ticker": "SLCE3",
    "nome": "SLC Agrícola",
-   "preco": 17.03,
-   "var": 0.5906674542232704
+   "preco": 17.05,
+   "var": 0.7088009450679333
   },
   {
    "ticker": "SMFT3",
    "nome": "Smart Fit",
-   "preco": 19.94,
-   "var": 1.4242115971515812
+   "preco": 19.98,
+   "var": 1.6276703967446515
   },
   {
    "ticker": "SUZB3",
    "nome": "Suzano",
-   "preco": 48.06,
-   "var": 0.8181246066708558
+   "preco": 48.15,
+   "var": 1.0069225928256653
   },
   {
    "ticker": "TAEE11",
    "nome": "Taesa",
-   "preco": 39.15,
-   "var": 0.7203498842294875
+   "preco": 39.16,
+   "var": 0.7460766658091034
   },
   {
    "ticker": "VIVT3",
    "nome": "Telefônica Vivo",
-   "preco": 36.05,
-   "var": 0.4458066313736353
+   "preco": 36.04,
+   "var": 0.4179437169127942
   },
   {
    "ticker": "TIMS3",
    "nome": "TIM",
-   "preco": 21.73,
-   "var": 0.23062730627305683
+   "preco": 21.72,
+   "var": 0.18450184501843658
   },
   {
    "ticker": "TOTS3",
    "nome": "Totvs",
-   "preco": 31.11,
-   "var": -0.9551098376313294
+   "preco": 31.09,
+   "var": -1.0187838268067462
   },
   {
    "ticker": "UGPA3",
    "nome": "Ultrapar",
-   "preco": 31.85,
-   "var": -1.332094175960341
+   "preco": 31.87,
+   "var": -1.2701363073110317
   },
   {
    "ticker": "USIM5",
@@ -596,20 +596,20 @@
   {
    "ticker": "VALE3",
    "nome": "Vale",
-   "preco": 54.86,
-   "var": -0.14561339643246463
+   "preco": 54.92,
+   "var": -0.036403349108116156
   },
   {
    "ticker": "VAMO3",
    "nome": "Vamos",
-   "preco": 2.99,
-   "var": 4.181184668989557
+   "preco": 3.0,
+   "var": 4.529616724738683
   },
   {
    "ticker": "VBBR3",
    "nome": "Vibra",
-   "preco": 32.03,
-   "var": -0.21806853582554409
+   "preco": 32.06,
+   "var": -0.12461059190030932
   },
   {
    "ticker": "VIVA3",
@@ -626,20 +626,20 @@
   {
    "ticker": "YDUQ3",
    "nome": "Yduqs",
-   "preco": 9.95,
-   "var": -0.7976071784646099
+   "preco": 9.99,
+   "var": -0.3988035892322994
   },
   {
    "ticker": "MOTV3",
    "nome": "Motiva",
-   "preco": 15.76,
-   "var": 1.546391752577314
+   "preco": 15.77,
+   "var": 1.6108247422680355
   },
   {
    "ticker": "MBRF3",
    "nome": "MBRF (BRF+Marfrig)",
-   "preco": 18.21,
-   "var": 0.38588754134509795
+   "preco": 18.31,
+   "var": 0.9371554575523522
   },
   {
    "ticker": "EZTC3",
@@ -658,37 +658,37 @@
   {
    "ticker": "PETR4",
    "nome": "Petrobras",
-   "preco": 41.03,
-   "var": 0.5637254901960986,
-   "vm": 528825079384.17126
+   "preco": 41.1,
+   "var": 0.7352941176470784,
+   "vm": 529727291315.85284
   },
   {
    "ticker": "ITUB4",
    "nome": "Itaú",
-   "preco": 39.01,
-   "var": 0.3860010293360805,
-   "vm": 430157702833.80133
+   "preco": 39.08,
+   "var": 0.5661348430262558,
+   "vm": 430929582844.01324
   },
   {
    "ticker": "VALE3",
    "nome": "Vale",
-   "preco": 54.86,
-   "var": -0.14561339643246463,
-   "vm": 243532150313.90134
+   "preco": 54.92,
+   "var": -0.036403349108116156,
+   "vm": 243798499730.9417
   },
   {
    "ticker": "ABEV3",
    "nome": "Ambev",
-   "preco": 15.01,
-   "var": 0.8059100067159042,
-   "vm": 232424460771.2766
+   "preco": 15.0,
+   "var": 0.738750839489577,
+   "vm": 232269614361.70215
   },
   {
    "ticker": "BPAC11",
    "nome": "BTG Pactual",
-   "preco": 54.63,
-   "var": 0.7004608294930881,
-   "vm": 212511689673.91306
+   "preco": 54.67,
+   "var": 0.7741935483871032,
+   "vm": 212667290398.55072
   },
   {
    "ticker": "WEGE3",
@@ -700,202 +700,202 @@
   {
    "ticker": "BBDC4",
    "nome": "Bradesco",
-   "preco": 14.1,
-   "var": 0.2844950213371167,
-   "vm": 157875316901.40845
+   "preco": 14.12,
+   "var": 0.426742532005675,
+   "vm": 158099253521.12677
   },
   {
    "ticker": "ITSA4",
    "nome": "Itaúsa",
-   "preco": 12.74,
-   "var": 0.31496062992126816,
-   "vm": 142861951900.6982
+   "preco": 12.76,
+   "var": 0.47244094488190225,
+   "vm": 143086224980.6051
   },
   {
    "ticker": "AXIA3",
    "nome": "Axia (Eletrobras)",
-   "preco": 49.64,
-   "var": 1.0997963340122263,
-   "vm": 133580971783.06984
+   "preco": 49.65,
+   "var": 1.1201629327902252,
+   "vm": 133607881729.03741
   },
   {
    "ticker": "VIVT3",
    "nome": "Telefônica Vivo",
-   "preco": 36.05,
-   "var": 0.4458066313736353,
-   "vm": 116317515328.87401
+   "preco": 36.04,
+   "var": 0.4179437169127942,
+   "vm": 116285249721.29318
   },
   {
    "ticker": "SANB11",
    "nome": "Santander",
-   "preco": 26.95,
-   "var": -0.11119347664937385,
-   "vm": 101042695833.33333
+   "preco": 26.98,
+   "var": 0.0,
+   "vm": 101155173787.87878
   },
   {
    "ticker": "SBSP3",
    "nome": "Sabesp",
-   "preco": 27.49,
-   "var": 0.3284671532846728,
-   "vm": 97160904118.91116
+   "preco": 27.5,
+   "var": 0.36496350364965124,
+   "vm": 97196248209.16905
   },
   {
    "ticker": "EMBJ3",
    "nome": "Embraer",
-   "preco": 114.24,
-   "var": 2.319749216300937,
-   "vm": 84590703949.84326
+   "preco": 114.42,
+   "var": 2.4809673085535167,
+   "vm": 84723987622.03314
   },
   {
    "ticker": "BBAS3",
    "nome": "Banco do Brasil",
-   "preco": 14.48,
-   "var": -0.13793103448275223,
-   "vm": 82982523241.79504
+   "preco": 14.5,
+   "var": 0.0,
+   "vm": 83097139986.60416
   },
   {
    "ticker": "RDOR3",
    "nome": "Rede D'Or",
-   "preco": 36.72,
-   "var": 0.990099009900991,
-   "vm": 82263561899.59294
+   "preco": 36.75,
+   "var": 1.0726072607260662,
+   "vm": 82330770691.99457
   },
   {
    "ticker": "B3SA3",
    "nome": "B3",
-   "preco": 15.31,
-   "var": 0.0,
-   "vm": 77261915000.0
+   "preco": 15.37,
+   "var": 0.39190071848465013,
+   "vm": 77564705000.0
   },
   {
    "ticker": "BBSE3",
    "nome": "BB Seguridade",
-   "preco": 36.19,
-   "var": 1.0329424902289164,
-   "vm": 70259266000.0
+   "preco": 36.27,
+   "var": 1.2562814070351758,
+   "vm": 70414578000.0
   },
   {
    "ticker": "SUZB3",
    "nome": "Suzano",
-   "preco": 48.06,
-   "var": 0.8181246066708558,
-   "vm": 60753482306.24609
+   "preco": 48.15,
+   "var": 1.0069225928256653,
+   "vm": 60867252872.36265
   },
   {
    "ticker": "CXSE3",
    "nome": "Caixa Seguridade",
-   "preco": 18.76,
-   "var": 0.7518796992481258,
-   "vm": 56280000000.0
+   "preco": 18.81,
+   "var": 1.0204081632652962,
+   "vm": 56429999999.99999
   },
   {
    "ticker": "ENEV3",
    "nome": "Eneva",
-   "preco": 27.21,
-   "var": 0.44296788482836025,
-   "vm": 52906889978.13411
+   "preco": 27.23,
+   "var": 0.5167958656330685,
+   "vm": 52945777806.122444
   }
  ],
  "fiis": [
   {
    "papel": "KNCR11",
    "segmento": "Multicategoria",
-   "cotacao": 103.9,
+   "cotacao": 103.94,
    "dy": 13.03,
    "pvp": 1.01,
    "vm": 12693600000.0,
    "liq": 29249000.0,
-   "var": 0.8737864077669855
+   "var": 0.9126213592232979
   },
   {
    "papel": "KNIP11",
    "segmento": "Multicategoria",
-   "cotacao": 89.18,
+   "cotacao": 89.26,
    "dy": 11.77,
    "pvp": 0.94,
    "vm": 7054890000.0,
    "liq": 11394200.0,
-   "var": 1.2258796821793538
+   "var": 1.3166855845630154
   },
   {
    "papel": "BTLG11",
    "segmento": "Multicategoria",
-   "cotacao": 97.39,
+   "cotacao": 97.31,
    "dy": 9.83,
    "pvp": 0.91,
    "vm": 6846790000.0,
    "liq": 23459900.0,
-   "var": 0.9222797927461057
+   "var": 0.8393782383419701
   },
   {
    "papel": "HGLG11",
    "segmento": "Multicategoria",
-   "cotacao": 148.2,
+   "cotacao": 148.26,
    "dy": 9.15,
    "pvp": 0.89,
    "vm": 6816400000.0,
    "liq": 17266000.0,
-   "var": 0.8780886256891884
+   "var": 0.9189299571165988
   },
   {
    "papel": "XPML11",
    "segmento": "Shoppings",
-   "cotacao": 89.9,
+   "cotacao": 90.06,
    "dy": 12.23,
    "pvp": 0.84,
    "vm": 5949570000.0,
    "liq": 25320500.0,
-   "var": 2.543629519790125
+   "var": 2.726132086232469
   },
   {
    "papel": "MXRF11",
    "segmento": "Logística",
-   "cotacao": 8.79,
+   "cotacao": 8.78,
    "dy": 13.59,
    "pvp": 0.94,
    "vm": 4889320000.0,
    "liq": 23557000.0,
-   "var": 1.9721577726218076
+   "var": 1.8561484918793614
   },
   {
    "papel": "KNRI11",
    "segmento": "Multicategoria",
-   "cotacao": 157.6,
+   "cotacao": 157.52,
    "dy": 8.57,
    "pvp": 0.95,
    "vm": 4377270000.0,
    "liq": 7340320.0,
-   "var": 1.546391752577314
+   "var": 1.4948453608247592
   },
   {
    "papel": "XPLG11",
    "segmento": "Logística",
-   "cotacao": 85.6,
+   "cotacao": 85.62,
    "dy": 11.69,
    "pvp": 0.8,
    "vm": 4285930000.0,
    "liq": 7836000.0,
-   "var": 2.637889688249384
+   "var": 2.661870503597119
   },
   {
    "papel": "VISC11",
    "segmento": "Shoppings",
-   "cotacao": 104.5,
+   "cotacao": 104.51,
    "dy": 9.72,
    "pvp": 0.88,
    "vm": 2954650000.0,
    "liq": 7209220.0,
-   "var": 1.9611669431164103
+   "var": 1.97092399258465
   },
   {
    "papel": "TRXF11",
    "segmento": "Multicategoria",
-   "cotacao": 47.45,
+   "cotacao": 47.48,
    "dy": 24.78,
    "pvp": 0.49,
    "vm": 2933620000.0,
    "liq": 50243600.0,
-   "var": 0.9789316875931098
+   "var": 1.0427750585230822
   },
   {
    "papel": "KNHY11",
@@ -910,52 +910,52 @@
   {
    "papel": "HGRU11",
    "segmento": "Outros",
-   "cotacao": 118.03,
+   "cotacao": 118.07,
    "dy": 10.19,
    "pvp": 0.89,
    "vm": 2875300000.0,
    "liq": 6137230.0,
-   "var": 1.9433408187942591
+   "var": 1.9778891000172605
   },
   {
    "papel": "GGRC11",
    "segmento": "Multicategoria",
-   "cotacao": 8.32,
+   "cotacao": 8.33,
    "dy": 14.38,
    "pvp": 0.73,
    "vm": 2849170000.0,
    "liq": 12692600.0,
-   "var": 0.848484848484854
+   "var": 0.9696969696969759
   },
   {
    "papel": "HGBS11",
    "segmento": "Shoppings",
-   "cotacao": 17.8,
+   "cotacao": 17.81,
    "dy": 11.3,
    "pvp": 0.85,
    "vm": 2729800000.0,
    "liq": 6617840.0,
-   "var": 1.0215664018161208
+   "var": 1.0783200908058843
   },
   {
    "papel": "KNUQ11",
    "segmento": "Multicategoria",
-   "cotacao": 97.04,
+   "cotacao": 97.2,
    "dy": 14.62,
    "pvp": 0.96,
    "vm": 2443410000.0,
    "liq": 6299540.0,
-   "var": 1.2943632567849805
+   "var": 1.4613778705636848
   },
   {
    "papel": "CPTS11",
    "segmento": "Outros",
-   "cotacao": 6.77,
+   "cotacao": 6.76,
    "dy": 15.94,
    "pvp": 0.78,
    "vm": 2399120000.0,
    "liq": 7713480.0,
-   "var": 2.5757575757575646
+   "var": 2.4242424242424176
   },
   {
    "papel": "GARE11",
@@ -980,72 +980,72 @@
   {
    "papel": "IRIM11",
    "segmento": "Multicategoria",
-   "cotacao": 56.11,
+   "cotacao": 56.16,
    "dy": 17.68,
    "pvp": 0.68,
    "vm": 1950110000.0,
    "liq": 3782860.0,
-   "var": 1.3547687861271696
+   "var": 1.4450867052023142
   },
   {
    "papel": "PMLL11",
    "segmento": "Shoppings",
-   "cotacao": 98.14,
+   "cotacao": 98.2,
    "dy": 12.23,
    "pvp": 0.81,
    "vm": 1930410000.0,
    "liq": 5177480.0,
-   "var": 2.22916666666666
+   "var": 2.2916666666666696
   },
   {
    "papel": "BRCO11",
    "segmento": "Logística",
-   "cotacao": 106.18,
+   "cotacao": 106.22,
    "dy": 10.41,
    "pvp": 0.92,
    "vm": 1901250000.0,
    "liq": 7297580.0,
-   "var": 0.6445497630331865
+   "var": 0.6824644549763059
   },
   {
    "papel": "KNCA11",
    "segmento": "Títulos e Val. Mob.",
-   "cotacao": 84.97,
+   "cotacao": 85.09,
    "dy": 0.0,
    "pvp": 0.82,
    "vm": 1824980000.0,
    "liq": 3408520.0,
-   "var": 0.5681145697715717
+   "var": 0.7101432122144757
   },
   {
    "papel": "HSML11",
    "segmento": "Shoppings",
-   "cotacao": 82.67,
+   "cotacao": 82.7,
    "dy": 10.72,
    "pvp": 0.81,
    "vm": 1727730000.0,
    "liq": 5308260.0,
-   "var": 2.061728395061735
+   "var": 2.0987654320987703
   },
   {
    "papel": "KNHF11",
    "segmento": "Multicategoria",
-   "cotacao": 87.65,
+   "cotacao": 87.79,
    "dy": 13.65,
    "pvp": 0.89,
    "vm": 1708740000.0,
    "liq": 5976700.0,
-   "var": 0.8630609896432606
+   "var": 1.024165707710023
   },
   {
    "papel": "PVBI11",
    "segmento": "Escritórios",
-   "cotacao": 63.12,
+   "cotacao": 63.0,
    "dy": 7.83,
    "pvp": 0.58,
    "vm": 1663340000.0,
    "liq": 6580850.0,
-   "var": 2.952210079921702
+   "var": 2.756483444788782
   },
   {
    "papel": "LVBI11",
@@ -1060,42 +1060,42 @@
   {
    "papel": "BTHF11",
    "segmento": "Outros",
-   "cotacao": 7.86,
+   "cotacao": 7.88,
    "dy": 15.37,
    "pvp": 0.84,
    "vm": 1609720000.0,
    "liq": 4779520.0,
-   "var": 0.5115089514066584
+   "var": 0.7672634271099765
   },
   {
    "papel": "ALZR11",
    "segmento": "Multicategoria",
-   "cotacao": 9.74,
+   "cotacao": 9.75,
    "dy": 10.35,
    "pvp": 0.89,
    "vm": 1570330000.0,
    "liq": 3642720.0,
-   "var": 1.882845188284521
+   "var": 1.987447698744771
   },
   {
    "papel": "MCCI11",
    "segmento": "Multicategoria",
-   "cotacao": 90.3,
+   "cotacao": 90.35,
    "dy": 13.34,
    "pvp": 0.94,
    "vm": 1491130000.0,
    "liq": 6871940.0,
-   "var": 2.7070063694267565
+   "var": 2.763876251137387
   },
   {
    "papel": "SNEL11",
    "segmento": "Outros",
-   "cotacao": 6.54,
+   "cotacao": 6.53,
    "dy": 18.23,
    "pvp": 0.79,
    "vm": 1453020000.0,
    "liq": 25924800.0,
-   "var": 2.1874999999999867
+   "var": 2.0312499999999956
   },
   {
    "papel": "MALL11",
@@ -1109,42 +1109,42 @@
   {
    "papel": "RECR11",
    "segmento": "Multicategoria",
-   "cotacao": 53.22,
+   "cotacao": 53.36,
    "dy": 20.47,
    "pvp": 0.59,
    "vm": 1377610000.0,
    "liq": 4890880.0,
-   "var": 2.149712092130507
+   "var": 2.41842610364682
   },
   {
    "papel": "VILG11",
    "segmento": "Logística",
-   "cotacao": 91.2,
+   "cotacao": 91.19,
    "dy": 10.55,
    "pvp": 0.84,
    "vm": 1372260000.0,
    "liq": 2968850.0,
-   "var": -0.3278688524590123
+   "var": -0.33879781420764754
   },
   {
    "papel": "HGCR11",
    "segmento": "Outros",
-   "cotacao": 90.85,
+   "cotacao": 90.84,
    "dy": 13.46,
    "pvp": 0.88,
    "vm": 1325960000.0,
    "liq": 3216860.0,
-   "var": 5.639534883720931
+   "var": 5.627906976744179
   },
   {
    "papel": "SNME11",
    "segmento": "Multicategoria",
-   "cotacao": 8.14,
+   "cotacao": 8.13,
    "dy": 17.45,
    "pvp": 0.86,
    "vm": 1295880000.0,
    "liq": 1993390.0,
-   "var": -0.7317073170731603
+   "var": -0.8536585365853444
   },
   {
    "papel": "TVRI11",
@@ -1169,42 +1169,42 @@
   {
    "papel": "RBVA11",
    "segmento": "Varejo",
-   "cotacao": 7.82,
+   "cotacao": 7.84,
    "dy": 13.91,
    "pvp": 0.72,
    "vm": 1269260000.0,
    "liq": 2283050.0,
-   "var": 1.822916666666674
+   "var": 2.083333333333326
   },
   {
    "papel": "RZTR11",
    "segmento": "Outros",
-   "cotacao": 67.83,
+   "cotacao": 67.93,
    "dy": 16.65,
    "pvp": 0.66,
    "vm": 1253640000.0,
    "liq": 4314370.0,
-   "var": 2.0000000000000018
+   "var": 2.150375939849636
   },
   {
    "papel": "HGRE11",
    "segmento": "Escritórios",
-   "cotacao": 109.3,
+   "cotacao": 109.49,
    "dy": 10.83,
    "pvp": 0.7,
    "vm": 1243700000.0,
    "liq": 2683050.0,
-   "var": 3.8578487267198813
+   "var": 4.038388445458008
   },
   {
    "papel": "JSRE11",
    "segmento": "Multicategoria",
-   "cotacao": 59.69,
+   "cotacao": 59.8,
    "dy": 9.9,
    "pvp": 0.58,
    "vm": 1219250000.0,
    "liq": 4640220.0,
-   "var": 1.6692215976835234
+   "var": 1.8565832055867704
   },
   {
    "papel": "GSFI11",
@@ -1219,22 +1219,22 @@
   {
    "papel": "HFOF11",
    "segmento": "Multicategoria",
-   "cotacao": 5.54,
+   "cotacao": 5.56,
    "dy": 12.87,
    "pvp": 0.75,
    "vm": 1197320000.0,
    "liq": 2845100.0,
-   "var": 0.5444646098003769
+   "var": 0.9074410163339319
   },
   {
    "papel": "RURA11",
    "segmento": "Títulos e Val. Mob.",
-   "cotacao": 7.29,
+   "cotacao": 7.33,
    "dy": 0.0,
    "pvp": 0.71,
    "vm": 1157520000.0,
    "liq": 2799950.0,
-   "var": 0.8298755186721962
+   "var": 1.3831258644536604
   },
   {
    "papel": "VGIR11",
@@ -1259,22 +1259,22 @@
   {
    "papel": "PCIP11",
    "segmento": "Outros",
-   "cotacao": 68.43,
+   "cotacao": 68.57,
    "dy": 15.54,
    "pvp": 0.71,
    "vm": 1123620000.0,
    "liq": 5455620.0,
-   "var": 3.6033308099924444
+   "var": 3.815291445874336
   },
   {
    "papel": "BRCR11",
    "segmento": "Multicategoria",
-   "cotacao": 40.25,
+   "cotacao": 40.33,
    "dy": 12.08,
    "pvp": 0.51,
    "vm": 1074050000.0,
    "liq": 1514030.0,
-   "var": -0.17361111111111605
+   "var": 0.024801587301581662
   },
   {
    "papel": "RBRR11",
@@ -1289,22 +1289,22 @@
   {
    "papel": "VRTA11",
    "segmento": "Outros",
-   "cotacao": 65.02,
+   "cotacao": 65.0,
    "dy": 15.92,
    "pvp": 0.76,
    "vm": 986845000.0,
    "liq": 2020520.0,
-   "var": 2.733449202085625
+   "var": 2.7018486332754055
   },
   {
    "papel": "HSLG11",
    "segmento": "Logística",
-   "cotacao": 78.12,
+   "cotacao": 78.13,
    "dy": 11.05,
    "pvp": 0.7,
    "vm": 980902000.0,
    "liq": 1577120.0,
-   "var": 0.826019617965934
+   "var": 0.8389261744966348
   },
   {
    "papel": "TRXB11",
@@ -1319,12 +1319,12 @@
   {
    "papel": "RBRX11",
    "segmento": "Multicategoria",
-   "cotacao": 6.42,
+   "cotacao": 6.43,
    "dy": 16.4,
    "pvp": 0.69,
    "vm": 930813000.0,
    "liq": 2606810.0,
-   "var": 0.943396226415083
+   "var": 1.1006289308175932
   },
   {
    "papel": "VCJR11",
@@ -1339,22 +1339,22 @@
   {
    "papel": "RBRY11",
    "segmento": "Multicategoria",
-   "cotacao": 73.16,
+   "cotacao": 73.22,
    "dy": 17.23,
    "pvp": 0.72,
    "vm": 918000000.0,
    "liq": 4057940.0,
-   "var": 1.766587842537204
+   "var": 1.850048685491723
   },
   {
    "papel": "GTWR11",
    "segmento": "Escritórios",
-   "cotacao": 76.71,
+   "cotacao": 76.63,
    "dy": 13.98,
    "pvp": 0.76,
    "vm": 916680000.0,
    "liq": 1047940.0,
-   "var": 0.41890299777456175
+   "var": 0.31417724833091576
   },
   {
    "papel": "CVBI11",
@@ -1388,32 +1388,32 @@
   {
    "papel": "BTCI11",
    "segmento": "Outros",
-   "cotacao": 7.83,
+   "cotacao": 7.85,
    "dy": 14.68,
    "pvp": 0.79,
    "vm": 774275000.0,
    "liq": 2208640.0,
-   "var": 0.6426735218509005
+   "var": 0.8997429305912519
   },
   {
    "papel": "MCRE11",
    "segmento": "Multicategoria",
-   "cotacao": 6.76,
+   "cotacao": 6.75,
    "dy": 18.62,
    "pvp": 0.69,
    "vm": 745481000.0,
    "liq": 4153170.0,
-   "var": 1.1976047904191711
+   "var": 1.0479041916167775
   },
   {
    "papel": "VGIP11",
    "segmento": "Multicategoria",
-   "cotacao": 64.21,
+   "cotacao": 64.42,
    "dy": 15.7,
    "pvp": 0.7,
    "vm": 743775000.0,
    "liq": 2212150.0,
-   "var": 1.7591125198098245
+   "var": 2.091917591125192
   },
   {
    "papel": "BROF11",
@@ -1438,22 +1438,22 @@
   {
    "papel": "VGIA11",
    "segmento": "Outros",
-   "cotacao": 8.08,
+   "cotacao": 8.05,
    "dy": 0.0,
    "pvp": 0.82,
    "vm": 685589000.0,
    "liq": 1705440.0,
-   "var": 1.8915510718789497
+   "var": 1.513240857503173
   },
   {
    "papel": "TGAR11",
    "segmento": "Multicategoria",
-   "cotacao": 29.71,
+   "cotacao": 29.72,
    "dy": 28.52,
    "pvp": 0.27,
    "vm": 682293000.0,
    "liq": 3040120.0,
-   "var": 2.625215889464605
+   "var": 2.659758203799645
   },
   {
    "papel": "CPOF11",
@@ -1468,32 +1468,32 @@
   {
    "papel": "XPCI11",
    "segmento": "Outros",
-   "cotacao": 74.37,
+   "cotacao": 74.39,
    "dy": 14.32,
    "pvp": 0.83,
    "vm": 634256000.0,
    "liq": 1964400.0,
-   "var": 2.0304568527918843
+   "var": 2.0578954589106857
   },
   {
    "papel": "VGHF11",
    "segmento": "Outros",
-   "cotacao": 3.92,
+   "cotacao": 3.94,
    "dy": 20.05,
    "pvp": 0.48,
    "vm": 629237000.0,
    "liq": 2432350.0,
-   "var": 2.617801047120416
+   "var": 3.141361256544495
   },
   {
    "papel": "KORE11",
    "segmento": "Outros",
-   "cotacao": 64.45,
+   "cotacao": 64.49,
    "dy": 12.11,
    "pvp": 0.6,
    "vm": 617251000.0,
    "liq": 1764760.0,
-   "var": 0.49898643380634766
+   "var": 0.56135973803213
   },
   {
    "papel": "RVBI11",
@@ -1517,22 +1517,22 @@
   {
    "papel": "BPML11",
    "segmento": "Multicategoria",
-   "cotacao": 80.01,
+   "cotacao": 80.03,
    "dy": 13.17,
    "pvp": 0.69,
    "vm": 610223000.0,
    "liq": 714589.0,
-   "var": -2.426829268292674
+   "var": -2.402439024390246
   },
   {
    "papel": "FATN11",
    "segmento": "Multicategoria",
-   "cotacao": 79.08,
+   "cotacao": 79.13,
    "dy": 12.03,
    "pvp": 0.81,
    "vm": 598441000.0,
    "liq": 2058930.0,
-   "var": 0.10126582278480178
+   "var": 0.16455696202530845
   },
   {
    "papel": "PQDP11",
@@ -1547,32 +1547,32 @@
   {
    "papel": "RZAK11",
    "segmento": "Multicategoria",
-   "cotacao": 67.22,
+   "cotacao": 67.4,
    "dy": 18.98,
    "pvp": 0.75,
    "vm": 578502000.0,
    "liq": 1649250.0,
-   "var": 2.3447015834348273
+   "var": 2.618757612667477
   },
   {
    "papel": "RBRP11",
    "segmento": "Outros",
-   "cotacao": 47.76,
+   "cotacao": 47.71,
    "dy": 9.68,
    "pvp": 0.59,
    "vm": 568159000.0,
    "liq": 736857.0,
-   "var": 2.3794212218649413
+   "var": 2.2722400857449143
   },
   {
    "papel": "SNAG11",
    "segmento": "Multicategoria",
-   "cotacao": 9.32,
+   "cotacao": 9.33,
    "dy": 0.0,
    "pvp": 0.89,
    "vm": 560026000.0,
    "liq": 2063750.0,
-   "var": 1.0845986984815648
+   "var": 1.193058568329719
   },
   {
    "papel": "ADSH11",
