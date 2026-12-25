@@ -1,6 +1,6 @@
 {
  "data": "2026-12-25",
- "atualizado": "2026-12-25T18:03:16-0300",
+ "atualizado": "2026-12-25T19:04:10-0300",
  "itens": [
   {
    "hora": "09:00",
@@ -42,5 +42,8 @@
   "senado": [],
   "copom": []
  },
- "erros": []
+ "erros": [
+  "camara: URLError(TimeoutError('timed out'))",
+  "senado: URLError(TimeoutError('timed out'))"
+ ]
 }
