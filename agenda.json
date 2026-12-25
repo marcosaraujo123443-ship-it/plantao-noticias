@@ -1,6 +1,6 @@
 {
  "data": "2026-12-25",
- "atualizado": "2026-12-25T07:02:54-0300",
+ "atualizado": "2026-12-25T08:03:31-0300",
  "itens": [
   {
    "hora": "00:00",
@@ -31,5 +31,7 @@
   "senado": [],
   "copom": []
  },
- "erros": []
+ "erros": [
+  "copom: <HTTPError 304: 'Not Modified'>"
+ ]
 }
