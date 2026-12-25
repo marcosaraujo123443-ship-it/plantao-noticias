@@ -1,6 +1,6 @@
 {
  "data": "2026-12-25",
- "atualizado": "2026-12-25T09:01:32-0300",
+ "atualizado": "2026-12-25T10:04:02-0300",
  "itens": [
   {
    "hora": "00:00",
@@ -31,5 +31,9 @@
   "senado": [],
   "copom": []
  },
- "erros": []
+ "erros": [
+  "camara: URLError(TimeoutError('timed out'))",
+  "senado: URLError(TimeoutError('timed out'))",
+  "copom: <HTTPError 403: 'Forbidden'>"
+ ]
 }
