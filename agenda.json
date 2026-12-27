@@ -1,6 +1,6 @@
 {
  "data": "2026-12-27",
- "atualizado": "2026-12-27T17:02:07-0300",
+ "atualizado": "2026-12-27T18:07:37-0300",
  "itens": [
   {
    "hora": "08:45",
@@ -21,6 +21,8 @@
   "copom": []
  },
  "erros": [
-  "senado: URLError(TimeoutError('timed out'))"
+  "camara: URLError(TimeoutError('timed out'))",
+  "senado: URLError(TimeoutError('timed out'))",
+  "copom: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
  ]
 }
