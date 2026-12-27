@@ -1,6 +1,6 @@
 {
  "data": "2026-12-26",
- "atualizado": "2026-12-26T20:04:10-0300",
+ "atualizado": "2026-12-26T21:01:28-0300",
  "itens": [
   {
    "hora": "",
@@ -21,7 +21,6 @@
   "copom": []
  },
  "erros": [
-  "camara: URLError(TimeoutError('timed out'))",
-  "senado: URLError(TimeoutError('timed out'))"
+  "copom: <HTTPError 304: 'Not Modified'>"
  ]
 }
