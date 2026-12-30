@@ -1,5 +1,5 @@
 {
- "atualizado_utc": "2026-12-30T19:15:24Z",
+ "atualizado_utc": "2026-12-30T20:50:01Z",
  "fonte": "Banco Central (SGS)",
  "series": {
   "ipca": {
@@ -963,5 +963,7 @@
    "variacao": 0.0
   }
  ],
- "erros": []
+ "erros": [
+  "cdi: HTTP Error 304: Not Modified"
+ ]
 }
