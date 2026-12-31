@@ -1,5 +1,5 @@
 {
- "atualizado_utc": "2026-12-31T03:16:03Z",
+ "atualizado_utc": "2026-12-31T06:16:02Z",
  "indicadores": [
   {
    "nome": "Ibovespa",
@@ -15,19 +15,25 @@
   },
   {
    "nome": "Euro",
-   "valor": 6.0581,
-   "var": 0.14547137685352318,
+   "valor": 6.0555,
+   "var": 0.10249119732863576,
    "tipo": "brl"
   },
   {
    "nome": "Bitcoin",
-   "valor": 290274.39037200005,
-   "var": 1.6781148055031059,
+   "valor": 292901.01900800003,
+   "var": 2.5981775353235648,
    "tipo": "brl"
   },
   {
    "nome": "Selic",
    "valor": 13.75,
+   "var": null,
+   "tipo": "pct"
+  },
+  {
+   "nome": "IPCA 12m",
+   "valor": 4.82,
    "var": null,
    "tipo": "pct"
   }
@@ -1755,7 +1761,6 @@
   }
  },
  "erros": [
-  "moedas (awesomeapi): HTTP Error 429: Too Many Requests",
-  "IPCA 12m: HTTP Error 304: Not Modified"
+  "moedas (awesomeapi): HTTP Error 429: Too Many Requests"
  ]
 }
