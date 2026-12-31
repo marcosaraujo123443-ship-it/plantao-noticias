@@ -1,5 +1,5 @@
 {
- "atualizado_utc": "2026-12-31T14:16:04Z",
+ "atualizado_utc": "2026-12-31T14:31:16Z",
  "indicadores": [
   {
    "nome": "Ibovespa",
@@ -21,21 +21,9 @@
   },
   {
    "nome": "Bitcoin",
-   "valor": 290604.149622,
-   "var": 1.989881692776052,
+   "valor": 291067.313994,
+   "var": 2.1524329831345446,
    "tipo": "brl"
-  },
-  {
-   "nome": "Selic",
-   "valor": 13.75,
-   "var": null,
-   "tipo": "pct"
-  },
-  {
-   "nome": "IPCA 12m",
-   "valor": 4.82,
-   "var": null,
-   "tipo": "pct"
   }
  ],
  "acoes": [
@@ -1755,6 +1743,8 @@
   }
  },
  "erros": [
-  "moedas (awesomeapi): HTTP Error 429: Too Many Requests"
+  "moedas (awesomeapi): HTTP Error 429: Too Many Requests",
+  "Selic: HTTP Error 403: Forbidden",
+  "IPCA 12m: HTTP Error 403: Forbidden"
  ]
 }
