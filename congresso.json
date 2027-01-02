@@ -1,5 +1,5 @@
 {
- "atualizado_utc": "2027-01-02T15:32:42Z",
+ "atualizado_utc": "2027-01-02T19:07:38Z",
  "votacoes": [
   {
    "casa": "Câmara",
@@ -158,5 +158,8 @@
    "link": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172921"
   }
  ],
- "erros": []
+ "erros": [
+  "Câmara: URLError(TimeoutError('timed out'))",
+  "Senado: URLError(TimeoutError('timed out'))"
+ ]
 }
